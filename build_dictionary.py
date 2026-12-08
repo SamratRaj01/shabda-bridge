@@ -29,6 +29,7 @@ SEED = "data/ne_en_seed.txt"
 AUDIT = "dictionary/sources/seed_audit.tsv"
 VERBS = "dictionary/sources/verbs_draft.tsv"
 PILOT = "dictionary/sources/pilot_pairs.tsv"
+# sorted by batch number (as text, batch10 would come before batch2)
 BATCHES = sorted(glob.glob("dictionary/sources/batches/batch*_pairs.tsv"), key=lambda p: int("".join(c for c in os.path.basename(p) if c.isdigit())))   # later expansion batches (source "expand"), same columns as the pilot file
 OUT = "dictionary/pairs.tsv"
 SPLIT_SEED = 0
@@ -123,7 +124,7 @@ def main():
         by_source[collections.Counter(r["source"] for r in rs).most_common(1)[0][0]].append(g)
     rng = random.Random(SPLIT_SEED)
     for src, gs in sorted(by_source.items()):
-        gs.sort(key=str)
+        gs.sort(key=str)                    # fixed order before shuffling, so the split is reproducible
         rng.shuffle(gs)
         n = len(gs)
         n_test, n_dev = round(n * FRACTIONS[2][1]), round(n * FRACTIONS[1][1])

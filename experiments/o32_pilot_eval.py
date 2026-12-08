@@ -39,7 +39,6 @@ print("\nPilot pairs scored by an alignment trained on the existing clean seed (
 stat(np.ones(len(pil), bool), "all")
 stat(conf == "h", "confidence high"); stat(conf == "m", "confidence medium")
 for lo, hi in ((0, 1000), (1000, 3000), (3000, 6000), (6000, 10000)): stat((rk >= lo) & (rk < hi), f"ne rank {lo}-{hi}")
-# neighbours check
 Xn = NE0 / np.linalg.norm(NE0, axis=1, keepdims=True); nmask = np.array(ne_mask(ne_words)[0])
 def nbrs(i, k=7):
     s = Xn @ Xn[i]; s[~nmask] = -9; s[i] = -9

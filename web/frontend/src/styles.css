@@ -1,4 +1,3 @@
-/* Design tokens and styles of the translator demo (light theme, monospace, small corners). */
 /* Latin: Consolas when installed, else Inconsolata (open-source, modelled on Consolas). Devanagari: Mukta. */
 @font-face { font-family: "Inconsolata"; font-style: normal; font-display: swap; font-weight: 400;
   src: url(/fonts/inconsolata-latin-400-normal.woff2) format("woff2"); }

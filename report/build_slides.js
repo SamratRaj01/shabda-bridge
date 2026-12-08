@@ -36,7 +36,7 @@ pres.title = "CS680 Project 2: Nepali-English Word Translation";
 pres.author = "Samrat Raj Sharma";
 pres.subject = "Cross-lingual word-embedding alignment";
 const C = pres.SchemeColor;
-const NE = C.accent1, EN = C.accent2; // Nepali words crimson, English words blue
+const NE = C.accent1, EN = C.accent2;
 const L = 0.6, W = 12.13;             // left margin, content width
 
 // ---------------------------------------------------------------- helpers

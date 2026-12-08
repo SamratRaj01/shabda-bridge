@@ -2,12 +2,12 @@
 """
 O1.2: convert the top-N lines of a .vec text file into a fast binary cache.
 
-  python cache_vectors.py --vec en_news.vec --out cache/en --max-words 200000
+  python -m core.cache_vectors --vec data/embeddings/en_news.vec --out cache/en --max-words 200000
 
 Writes <out>.npy (float32, N x dim) and <out>.words.txt (one word per line, same order).
 Parsing rules match load_vec() in align_ne_en.py: skip malformed lines and duplicate words.
 
-In code:  from cache_vectors import load_cached;  words, X = load_cached("cache/en", 100000)
+In code:  from core.cache_vectors import load_cached;  words, X = load_cached("cache/en", 100000)
 """
 import argparse
 import os
@@ -50,7 +50,7 @@ def load_cached(out, max_words=None):
         words = f.read().split("\n")[:-1]
     if max_words is not None:
         words, X = words[:max_words], X[:max_words]
-    return words, np.array(X)
+    return words, np.array(X)      # a copy in memory: the file is opened read-only and normalize() writes in place
 
 
 def main():

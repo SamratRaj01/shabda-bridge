@@ -523,6 +523,7 @@ User request: port the deck to `report/INS-Modern .pptx` (its theme, layouts and
 - 2026-11-13: Order of work: O1 -> baseline -> O2 -> O3 -> rest of O4 -> O5 -> O6 -> O7.
 
 ## Work log
+- 2026-12-08 Comments: added where the code was not self-explanatory, outdated ones corrected, redundant ones removed; no code changed.
 - 2026-12-08 Git: added `.gitignore` (leaves out `data/embeddings/`, `cache/`, experiment pickles, slide backups, `.venv`, `node_modules`) and re-staged. A git clone has no `cache/`, so the translator needs it copied or rebuilt (README section 5).
 - 2026-12-01 R27: RCSLS-trained map (unconstrained, 20-step, rotation-only) vs least squares under the R21 cross-fit; no gain after the re-ranker, least squares kept. O8 opened with re-ranker upgrades as a to-do.
 - 2026-11-16 R26: 16-slide PowerPoint deck for the class presentation (`report/`).

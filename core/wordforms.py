@@ -56,7 +56,7 @@ def group(words, lang):
         for g, k in zip(groups, keys):
             if st & k:
                 g.append(w)
-                k |= st
+                k |= st                                 # later words may match any form already in the group
                 break
         else:
             groups.append([w])

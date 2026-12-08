@@ -96,7 +96,6 @@ for d in ("ne->en", "en->ne"):
         se = (sum((x - mu) ** 2 for x in diff) / len(diff)) ** 0.5 / len(diff) ** 0.5
         print(f"  paired {d} P@{k}: fastText minus IEEE = {100*mu:+.1f} points (95% CI {100*(mu-1.96*se):+.1f} to {100*(mu+1.96*se):+.1f}), n={len(common)}")
 
-# examples: same Nepali queries, both embeddings
 print("\nExamples (ne->en top-1, IEEE vs fastText):")
 A = {r["q"]: r for r in summary[names[0]][0]["ne->en"]}
 B = {r["q"]: r for r in summary[names[1]][0]["ne->en"]}

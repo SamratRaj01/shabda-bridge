@@ -26,12 +26,14 @@ VIRAMA = "्"
 ALLOWED_SINGLE = {"म"}
 ALLOWED_VIRAMA_AFTER = {"न", "त"}
 EXT_MIN = 10   # gap measured on the top-200k vocab: real words <= 3 extensions, truncated stems >= 38 (one outlier at 3)
+# signs that cannot start a word: U+0900-0903 (nasal signs, visarga) and U+093A-094F (vowel signs, nukta, virama)
 _MATRA_START = {chr(c) for c in range(0x0900, 0x0904)} | {chr(c) for c in range(0x093a, 0x0950)} - {"ऽ"}
 _DOUBLE_MATRA = re.compile("[ा-ौ]{2}")
 REASONS = ["non_devanagari", "digit", "danda", "single_char", "starts_matra", "double_matra", "ends_virama", "zw_duplicate"]
 
 
 def reject_reason(w):
+    # the quoted strings that look empty hold invisible zero-width joiners (U+200D, U+200C)
     if any(not ("ऀ" <= c <= "ॿ" or c in "‍‌") for c in w):
         return "non_devanagari"
     if any("०" <= c <= "९" for c in w):
@@ -54,6 +56,7 @@ def candidate_mask(words):
     """(mask, {reason: count}); mask[i] True = words[i] may be a translation candidate.
     Extension counts are taken within `words`, so pass the same vocabulary the alignment uses."""
     srt = sorted(words)
+    # how many other words start with w (they are neighbours in the sorted list)
     ext = lambda w: bisect.bisect_left(srt, w + "\U0010ffff") - bisect.bisect_left(srt, w) - 1
     mask, counts, best = [], {}, {}
     for w in words:

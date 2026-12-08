@@ -7,6 +7,7 @@ from evaluate import train_pairs
 from core.ne_filter import candidate_mask as ne_mask
 raw = sys.argv[1]
 TH = int(sys.argv[2]) if len(sys.argv) > 2 else 5      # review pairs ranked worse than this
+# trained on all splits on purpose: this only flags doubtful drafts for review, no accuracy is reported from it
 m = Model(mapping="procrustes")
 tr, _ = train_pairs(m, {"train", "dev", "test"})
 m.fit(tr); print("trained on", len(tr), "existing pairs")

@@ -13,7 +13,7 @@ How it works
      English -> Nepali uses W.T, because W is orthogonal (its inverse is its transpose).
 
 Usage
-  python align_ne_en.py --ne cc.ne.300.vec --en cc.en.300.vec --dict ne_en_seed.txt
+  python -m core.align_ne_en --ne cc.ne.300.vec --en cc.en.300.vec --dict ne_en_seed.txt
 
   Seed dictionary: one pair per line, "nepali_word english_word" (tab or space separated).
   A few thousand pairs is ideal; a few hundred can work.
@@ -52,6 +52,7 @@ def load_vec(path, max_words):
 
 
 def normalize(X):
+    """Unit length, subtract the mean, unit length again. Changes X in place: pass a copy to keep the raw vectors."""
     X /= np.linalg.norm(X, axis=1, keepdims=True) + 1e-8
     X -= X.mean(axis=0, keepdims=True)
     X /= np.linalg.norm(X, axis=1, keepdims=True) + 1e-8
@@ -90,6 +91,7 @@ def mutual_nn(S, T, n, k, batch=1024):
     rs, rt = topk_mean(Sn, Tn, k), topk_mean(Tn, Sn, k)
     fwd = np.empty(len(Sn), dtype=np.int64)
     for i in range(0, len(Sn), batch):
+        # full CSLS also subtracts the query's own term; it is the same for every candidate, so argmax can skip it
         fwd[i:i + batch] = (2 * Sn[i:i + batch] @ Tn.T - rt[None, :]).argmax(axis=1)
     bwd = np.empty(len(Tn), dtype=np.int64)
     for j in range(0, len(Tn), batch):

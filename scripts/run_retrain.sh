@@ -1,4 +1,6 @@
 #!/bin/bash
+# R16: retrain, refit the re-ranker and score the test split. Kept as a record, do not rerun: train.py now defaults to
+# least squares (R22), so it would replace models/current and overwrite the rotation model's v2 test scores.
 cd "$(dirname "$0")/.."   # run from the project folder
 set -e
 .venv/bin/python train.py > results/experiments/retrain_train.log 2>&1

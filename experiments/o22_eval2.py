@@ -2,6 +2,7 @@ import sys
 sys.path.insert(0, ".")
 from core.cache_vectors import load_cached
 from core.ne_normalize import NepaliNormalizer
+# runs the setup part of o22_eval.py (from its last import to its main loop) to get words, seed and HAND
 exec(open("experiments/o22_eval.py").read().split("for T in")[0].split("from core.ne_normalize import NepaliNormalizer")[1])
 for T, ratio in ((20000, 1e9), (20000, 5), (20000, 20), (20000, 100), (50000, 20)):
     n = NepaliNormalizer(words, good_rank=T, variant_ratio=ratio)

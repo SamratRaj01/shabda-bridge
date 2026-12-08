@@ -11,6 +11,7 @@ export function useTranslation(text, k = 5) {
       setState({ status: "idle", entries: [] });
       return;
     }
+    // keep the previous answer on screen while the next one loads
     setState((s) => ({ ...s, status: s.entries.length ? s.status : "loading" }));
     const ctrl = new AbortController();
     const timer = setTimeout(async () => {
@@ -23,6 +24,7 @@ export function useTranslation(text, k = 5) {
         if (err.name !== "AbortError") setState({ status: "error", entries: [] });
       }
     }, 180);
+    // on the next keystroke: cancel, so a slow old answer cannot replace a newer one
     return () => {
       clearTimeout(timer);
       ctrl.abort();

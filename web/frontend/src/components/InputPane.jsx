@@ -1,7 +1,6 @@
 import { forwardRef } from "react";
 import { EXAMPLES } from "../constants.js";
 
-// Left panel: the text box, a clear button and example words.
 const InputPane = forwardRef(function InputPane({ text, fromNepali, onChange, onPick }, ref) {
   return (
     <div className="pane in">

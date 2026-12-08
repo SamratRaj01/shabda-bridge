@@ -1,4 +1,4 @@
-"""Apply the neighbour-based review of a batch -> dictionary/sources/batches/batch3_pairs.tsv, then check fixes against the model."""
+"""Apply the neighbour-based review of a batch -> dictionary/sources/batches/batchN_pairs.tsv (usage: o33_batch_finalize.py N), then check fixes against the model."""
 import sys, collections, numpy as np
 sys.path.insert(0, ".")
 from core.nn_core import Model

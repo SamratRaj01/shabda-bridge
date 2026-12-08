@@ -1,3 +1,4 @@
+# usage: o21_suffix_probe.py WORDLIST   (one Nepali word per line, most frequent first); same for o21_suffix_probe2.py
 import statistics, sys
 words = open(sys.argv[1], encoding="utf-8").read().split("\n")[:-1]
 rank = {w: i + 1 for i, w in enumerate(words)}

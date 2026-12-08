@@ -24,15 +24,12 @@ for i, w in enumerate(words):
     if len(ex[c]) < 12 and i > 200: ex[c].append(f"{w}({i})")
 print("top-100k English tokens by category:")
 for c, n in count.most_common(): print(f"  {c:34} {n:>6}  e.g. " + " ".join(ex[c]))
-# capitalized: how many have a lowercase twin in the 100k?
 cap = [w for w in words if cat(w) == "Capitalized_alpha"]
 twin = [w for w in cap if w.lower() in lower_set]
 print(f"\nCapitalized alpha: {len(cap)}; with a lowercase twin in vocab: {len(twin)} ({len(twin)/len(cap):.0%}); no twin: {len(cap)-len(twin)}")
 print("  no-twin examples (ranks 2000-2100):", " ".join(w for w in cap if w.lower() not in lower_set and 2000 <= rk[w] < 2400)[:300])
-# lowercase alpha that also look like junk: very short
 short = [w for w in words if re.fullmatch(r"[a-z]{1,2}", w)]
 print(f"lowercase alpha of length <=2: {len(short)}: " + " ".join(f"{w}({rk[w]})" for w in short[:40]))
-# seed targets
 sc = collections.Counter(); bad = []
 for w in seed_en:
     c = "NOT_IN_TOP100K" if w not in rk else cat(w)

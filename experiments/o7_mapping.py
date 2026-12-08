@@ -34,6 +34,8 @@ def score(mapfn, queries):
 def ridge(X, Y, lam):
     return np.linalg.solve(X.T @ X + lam * np.eye(X.shape[1]), X.T @ Y)
 
+# f(x) = x W0 + tanh(x A + a) B, where W0 is the fixed rotation and B starts at 0, so training starts from the rotation.
+# Loss = 1 - cosine; Adam written out by hand; stops after 5 validation checks without improvement.
 def train_mlp(X, Y, W0, Xv, Yv, hidden=256, wd=1e-3, lr=1e-3, epochs=400, seed=0):
     rng = np.random.default_rng(seed)
     A = rng.normal(0, 0.05, (X.shape[1], hidden)); a = np.zeros(hidden); B = np.zeros((hidden, Y.shape[1]))
@@ -43,6 +45,7 @@ def train_mlp(X, Y, W0, Xv, Yv, hidden=256, wd=1e-3, lr=1e-3, epochs=400, seed=0
     best, best_p, bad = vloss(), [p.copy() for p in params], 0
     for ep in range(1, epochs + 1):
         yh, H = fwd(X); n = np.linalg.norm(yh, axis=1, keepdims=True) + 1e-9
+        # gradient of the mean of 1 - cos(yh, Y) with respect to yh (Y is unit length)
         g = -(Y / n - ((yh * Y).sum(1, keepdims=True)) * yh / n ** 3) / len(X)
         dB = H.T @ g + wd * B; dpre = (g @ B.T) * (1 - H ** 2)
         grads = [X.T @ dpre + wd * A, dpre.sum(0), dB]

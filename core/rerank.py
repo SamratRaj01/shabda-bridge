@@ -11,7 +11,7 @@ candidates by similarity alone; this model also uses
   - gaps to the best candidate
 
 It is trained on OUT-OF-FOLD candidates only (alignment fitted without the query's pair), so the features look
-the way they do at translation time. Training data: results/crossfit/o7_crossfit.pkl, made by experiments/o7_crossfit.py.
+the way they do at translation time. Training data: see train_reranker.py.
 """
 import difflib
 import json
@@ -20,9 +20,12 @@ import re
 import numpy as np
 from scipy.optimize import minimize
 
+# Names of the columns of features(), in the same order. rerank.json stores one weight per column, so after any change to
+# the features (including the transliteration rules below) refit with train_reranker.py.
 FEATURES = ["cos", "csls", "log fwd rank", "log rev rank", "cos gap", "csls gap", "is top1", "is mutual-best",
             "capitalized / case-marker ending", "plural-like", "phrase", "log length", "log candidate freq rank",
             "log query freq rank", "transliteration sim"]
+# Transliteration: both words are reduced to a rough consonant skeleton (no vowels, aspirated = plain) and compared.
 _C = {"क": "k", "ख": "k", "ग": "g", "घ": "g", "ङ": "n", "च": "c", "छ": "c", "ज": "j", "झ": "j", "ञ": "n", "ट": "t", "ठ": "t",
       "ड": "d", "ढ": "d", "ण": "n", "त": "t", "थ": "t", "द": "d", "ध": "d", "न": "n", "प": "p", "फ": "f", "ब": "b", "भ": "b",
       "म": "m", "य": "y", "र": "r", "ल": "l", "व": "v", "श": "s", "ष": "s", "स": "s", "ह": "h"}
@@ -55,6 +58,7 @@ def features(direction, row, ne_words, en_words, en_set):
                      np.log(1 + len(w)), np.log(1 + c), np.log(1 + q), translit_sim(qw, w)]
         else:
             w, qw = ne_words[c], en_words[q]
+            # plural and phrase are English-only features: 0.0 keeps the columns aligned
             extra = [float(w.endswith(MARK)), 0.0, 0.0, np.log(1 + len(w)), np.log(1 + c), np.log(1 + q), translit_sim(w, qw)]
         out.append([cos[i], sc[i], np.log(1 + i), np.log(rev[i]), cos[i] - cos.max(), sc[i] - sc.max(),
                     float(i == 0), float(rev[i] == 1)] + extra)
@@ -62,6 +66,7 @@ def features(direction, row, ne_words, en_words, en_set):
 
 
 def fit_logistic(X, y, l2=1.0):
+    """L2-regularised logistic regression; returns the weights with the (unregularised) intercept last."""
     def f(w):
         p = 1 / (1 + np.exp(-(X @ w[:-1] + w[-1])))
         loss = -(y * np.log(p + 1e-9) + (1 - y) * np.log(1 - p + 1e-9)).mean() + l2 * (w[:-1] ** 2).sum() / len(y)
@@ -79,6 +84,7 @@ class Reranker:
     def order(self, direction, F):
         """Indices of candidates, best first, for a feature matrix F (candidates x features)."""
         d = self.p[direction]
+        # [:-1] leaves out the intercept, which shifts every candidate equally
         s = ((F - np.array(d["mu"])) / np.array(d["sd"])) @ np.array(d["w"])[:-1]
         return np.argsort(-s), s
 

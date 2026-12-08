@@ -47,6 +47,7 @@ def hp(r):
     similarity sets the position inside its third, so the fill and the colour always agree."""
     hi, lo = T.CUT[r["direction"]]
     s = r["results"][0][1]
+    # 0.25 and 0.85: the similarities drawn as an empty and a full bar
     clip = lambda x: max(0.0, min(1.0, x))
     if s < lo:
         return round(0.04 + 0.29 * clip((s - 0.25) / (lo - 0.25)), 3)
@@ -70,7 +71,7 @@ def translate(q, k):
         return []
     with lock:
         entries = T.translate_text(model, q, k, True)
-    for r in entries:                                   # translate_text sets the direction only on phrases
+    for r in entries:
         r.setdefault("direction", "ne->en" if T.has_devanagari(r["input"]) else "en->ne")
     return [to_json(r) for r in entries]
 
@@ -112,6 +113,7 @@ class Handler(BaseHTTPRequestHandler):
             return self._json({"mapping": model.cfg["mapping"], "train_pairs": model.meta.get("train_pairs")})
         rel = "index.html" if url.path in ("", "/") else urllib.parse.unquote(url.path).lstrip("/")
         path = os.path.realpath(os.path.join(STATIC, rel))
+        # serve files inside dist/ only (blocks ../ in the URL)
         if not path.startswith(os.path.realpath(STATIC) + os.sep) or not os.path.isfile(path):
             return self._json({"error": "not found"}, 404)
         ctype = mimetypes.guess_type(path)[0] or "application/octet-stream"

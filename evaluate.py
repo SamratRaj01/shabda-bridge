@@ -127,6 +127,7 @@ def summarize(rows, label, out=print):
         res[k] = (h / n, lo, hi)
     unreach = sum(1 for r in rows if not r["reachable"])
     out(f"  {label:34} n={n:>4}  P@1 {res[1][0]:5.1%} [{res[1][1]:4.0%}-{res[1][2]:4.0%}]  P@5 {res[5][0]:5.1%}  P@10 {res[10][0]:5.1%}  unreachable {unreach}")
+    # labels that start with a space are breakdowns (per source, loanwords): no merged-forms line for those
     if not label.startswith(" ") and all("grank" in r for r in rows):
         g = {k: sum(1 for r in rows if r["grank"] is not None and r["grank"] <= k) for k in (1, 5, 10)}
         lo, hi = wilson(g[5], n)

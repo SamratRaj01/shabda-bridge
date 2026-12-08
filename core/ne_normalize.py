@@ -24,6 +24,7 @@ CASE_MARKERS = sorted(["को", "का", "की", "ले", "मा", "ला
                       key=len, reverse=True)
 PLURALS = ["हरू", "हरु"]
 VARIANT_PAIRS = [("ि", "ी"), ("ु", "ू"), ("ँ", "ं")]
+# three invisible characters: zero-width joiner U+200D, non-joiner U+200C, space U+200B
 ZW = "‍‌​"
 
 
@@ -42,7 +43,6 @@ class NepaliNormalizer:
         self.variant_ratio = variant_ratio
         self.variant_min_rank = variant_min_rank
 
-    # -- candidate generation -------------------------------------------------
     def _peel(self, w):
         """The word plus every form reachable by removing one case marker, then optionally a plural."""
         out = [(w, "as_typed")]
@@ -82,7 +82,6 @@ class NepaliNormalizer:
         seen.discard(w)
         return list(seen)
 
-    # -- public ---------------------------------------------------------------
     def resolve(self, word):
         w = clean(word)
         if not w:

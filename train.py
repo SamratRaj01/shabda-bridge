@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """
-Train the alignment on dictionary/pairs.tsv and save it to model/.
+Train the alignment on dictionary/pairs.tsv and save it to models/current/. Run train_reranker.py afterwards.
 
   python train.py                     # trains on the train+dev groups; the test groups stay unseen
-  python train.py --splits train,dev,test --out model_all     # final model on every pair (nothing left to test on)
+  python train.py --splits train,dev,test --out models/all     # final model on every pair (nothing left to test on)
 
 Settings follow the dev-split experiments recorded in PROGRESS.md.
 """

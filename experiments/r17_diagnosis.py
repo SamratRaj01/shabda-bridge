@@ -1,4 +1,5 @@
 # Diagnosis on cross-fitted (out-of-fold) train+dev candidates only. Test split untouched.
+# usage: r17_diagnosis.py OUT.pkl   (where to save the per-query results)
 import pickle, random, collections, sys
 import numpy as np
 sys.path.insert(0, ".")
@@ -16,6 +17,7 @@ def cpl(a, b):
         n += 1
     return n
 
+# same word up to its ending (vaccine ~ vaccines): the shared beginning covers about 80% of the shorter word
 def variant(a, b, minlen):
     a, b = a.lower(), b.lower()
     if a == b: return True

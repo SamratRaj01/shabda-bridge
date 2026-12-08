@@ -1,6 +1,5 @@
 import ConfidenceBar from "./ConfidenceBar.jsx";
 
-// One translated word: the top answer large, its confidence bar, then alternatives 2-5 with their similarities.
 // Clicking any answer calls onPick(word), which translates it back.
 export default function ResultEntry({ entry, showAsked, onPick }) {
   if (!entry.found) {
@@ -34,6 +33,7 @@ export default function ResultEntry({ entry, showAsked, onPick }) {
 
       <ConfidenceBar level={entry.confidence} fill={entry.hp} score={top.similarity} />
 
+      {/* the key changes with the answer, which restarts the .reveal animation */}
       {alternatives.length > 0 && (
         <ul className="alts reveal" key={entry.input + top.word}>
           {alternatives.map((alt, i) => (

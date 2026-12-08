@@ -19,9 +19,11 @@ print("seed pairs used for training:", len(seed))
 vp = []
 for vid, v in enumerate(VERBS):
     for k, f in enumerate(FORMS):
+        # second spelling: an invisible zero-width joiner (U+200D) after the virama
         w = v[1 + k]; hit = next((c for c in (w, w.replace("्य", "्‍य")) if c in ne2i), None)
         if hit and ne2i[hit] < N: vp.append((ne2i[hit], en2i[v[5 + k]], vid, f))
 print("verb pairs available:", len(vp), dict(collections.Counter(f for *_, f in vp)))
+# "lenient" scoring below: any English form of the same verb counts as correct
 lemma_forms = {vid: {en2i[x] for x in v[5:]} for vid, v in enumerate(VERBS)}
 fit = lambda p: procrustes(NE[[a for a, _ in p]], EN[[b for _, b in p]])
 def train(pairs, rounds=3):
@@ -43,10 +45,8 @@ def report(title, W, test):
         l = lambda k: np.mean([bool(lemma_forms[test[i][2]] & set(tops[i][:k])) for i in idx])
         print(f"  {f:6} {len(idx):>3} | {s(1):9.1%} {s(5):4.0%} {s(10):5.0%} | {l(1):10.1%} {l(5):4.0%} {l(10):5.0%}")
     return tops
-# A: alignment trained on the existing (verb-free) seed only
 W0 = train(seed)
 topsA = report("A. trained on the existing seed only, tested on ALL verb pairs", W0, vp)
-# B: group 5-fold over verbs: train = seed + verbs not in the fold
 random.seed(0); vids = list(range(len(VERBS))); random.shuffle(vids); fold = {v: i % 5 for i, v in enumerate(vids)}
 allB = []; topsB = {}
 for f in range(5):

@@ -6,7 +6,7 @@ Devanagari -> English, Latin letters -> Nepali.
   python translate.py                     # interactive prompt
   python translate.py घरमा school पानी     # translate the words given
   python translate.py --batch words.txt   # one word per line -> input, direction, resolved form, confidence, candidates
-  python translate.py -k 10 --model model
+  python translate.py -k 10 --model models/v2_procrustes
   python translate.py --no-group खोप       # raw list, without merging word forms
 
 The top 5 are 5 different words: forms of one word (vaccine, vaccines, vaccination) share one slot and are listed
@@ -51,7 +51,7 @@ STOPWORDS = {"the", "a", "an", "of", "in", "on", "to", "and", "or", "for", "with
 # about 70% of the time and the right word in the 5 slots about 88%; LOW = first answer right about 30%, in the list about half.
 CUTS = {"lstsq": {"ne->en": (0.60, 0.43), "en->ne": (0.64, 0.50)},
         "procrustes": {"ne->en": (0.55, 0.45), "en->ne": (0.55, 0.45)}}
-CUT = CUTS["lstsq"]
+CUT = CUTS["lstsq"]   # replaced by the loaded model's cut-offs in main() and web/server.py
 NOTE = ("(Forms of one word share a slot (also: ...). Candidates are re-ordered by a small trained re-ranker (it prefers common base "
         "forms), so the similarities are not strictly decreasing. Confidence comes from the top similarity, measured on held-out "
         "training words: high = first answer right about 70% of the time, right word in the list about 88%; medium = about 47% / 70%; "
@@ -91,6 +91,7 @@ def fold(r, k, merge=True):
         r["results"] = r["results"][:k]
         return r
     lang = "en" if r["direction"] == "ne->en" else "ne"
+    # reversed: if a word occurs twice, its better-ranked entry wins
     info = {w: (cos, sc) for w, cos, sc in reversed(r["results"])}
     r["results"] = [(g[0], *info[g[0]], g[1:]) for g in group([w for w, _, _ in r["results"]], lang)[:k]]
     return r
@@ -104,6 +105,7 @@ def translate_text(model, text, topn, merge=True):
     n = max(topn, POOL) if merge else topn
     if not has_devanagari(text) and " " in text and text.split()[0].lower() not in STOPWORDS:
         r = model.translate_en(text, n)
+        # all-caps phrases in GoogleNews are mostly headline fragments (THIS_IS, IN_THE): translate those word by word
         if r["resolved"] is not None and not r["resolved"].isupper():
             r["direction"] = "en->ne"
             return [fold(r, topn, merge)]

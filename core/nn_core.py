@@ -57,7 +57,6 @@ class Model:
         self.k = k
         self.pool = pool
 
-    # ---- candidate sets -----------------------------------------------------------------------------------
     def set_candidates(self, use_filters=True, allow_phrases=False):
         self.cfg.update(use_filters=use_filters, allow_phrases=allow_phrases)
         if use_filters:
@@ -67,11 +66,11 @@ class Model:
             self.sel_ne, self.sel_en = np.arange(len(self.ne_words)), np.arange(len(self.en_words))
         self.sel_ne_pos = {int(v): i for i, v in enumerate(self.sel_ne)}
         self.sel_en_pos = {int(v): i for i, v in enumerate(self.sel_en)}
+        # the hubness terms belong to one candidate set, so they are recomputed when it changes
         self.r_en = self.r_ne = None
         if self.W is not None:
             self.prepare()
 
-    # ---- learning -----------------------------------------------------------------------------------------
     def fit(self, pairs, rounds=3, refine_vocab=15000):
         """pairs: list of (ne_index, en_index). Learns W; returns the number of induced pairs in the last round."""
         fit1 = lambda p: procrustes(self.NE[[a for a, _ in p]], self.EN[[b for _, b in p]])
@@ -111,11 +110,12 @@ class Model:
         self.r_en = topk_mean(self.EN[self.sel_en], NEm, k)
         self.r_ne = topk_mean(self.NE[self.sel_ne], ENm, k)
 
-    # ---- retrieval ----------------------------------------------------------------------------------------
     def _top(self, Q, T, r, topn, batch=256):
         out = []
         for i in range(0, len(Q), batch):
             cos = Q[i:i + batch] @ T.T
+            # CSLS without the query's own hubness term: it is equal for all candidates, so the order is the same, but
+            # scores of different queries are not comparable (confidence labels use the cosine instead)
             score = 2 * cos - r[None, :] if self.csls else cos
             idx = np.argpartition(-score, topn, axis=1)[:, :topn]
             order = np.argsort(-np.take_along_axis(score, idx, axis=1), axis=1)
@@ -132,7 +132,6 @@ class Model:
         res = self._top(self.to_ne(self.EN[en_indices]), self.NE[self.sel_ne], self.r_ne, topn)
         return [[(int(self.sel_ne[c]), cs, sc) for c, cs, sc in row] for row in res]
 
-    # ---- reverse ranks and re-ranking ---------------------------------------------------------------------
     def _rev_ranks(self, direction, cands, query):
         """Rank (1 = best) of the query among the other language's candidates, seen from each candidate."""
         if direction == "ne2en":
@@ -141,6 +140,7 @@ class Model:
         else:
             T, pos, r, A = self.EN[self.sel_en], self.sel_en_pos.get(query), self.r_en, self.to_en
             src = self.NE[cands]
+        # pos is None when the query is not a candidate itself (removed by the filter): give it a very bad rank
         out = []
         for i in range(0, len(cands), 256):
             cos = A(src[i:i + 256]) @ T.T
@@ -173,7 +173,6 @@ class Model:
             return self._rerank("en2ne", en_indices, self._en_to_ne_base, topn)
         return self._en_to_ne_base(en_indices, topn)
 
-    # ---- user-facing --------------------------------------------------------------------------------------
     def translate_ne(self, word, topn=5):
         resolved, how, _ = self.normalizer.resolve(word)
         if resolved is None:
@@ -195,8 +194,8 @@ class Model:
         r["direction"] = "ne->en" if has_devanagari(word) else "en->ne"
         return r
 
-    # ---- persistence --------------------------------------------------------------------------------------
     def save(self, directory, info=None):
+        """Does not write rerank.json: after retraining into an existing folder the old re-ranker stays until train_reranker.py runs."""
         os.makedirs(directory, exist_ok=True)
         np.save(os.path.join(directory, "W.npy"), self.W)
         if self.cfg["mapping"] == "lstsq":

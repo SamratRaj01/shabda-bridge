@@ -1,5 +1,3 @@
-// Text and settings shared by the components.
-
 export const EXAMPLES = ["पानी", "घरमा", "सरकार", "हिमाल", "river", "school", "mother"];
 
 // confidence label -> [short label, explanation]; rates measured on held-out training words (PROGRESS.md R22)

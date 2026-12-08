@@ -1,6 +1,5 @@
 import ResultEntry from "./ResultEntry.jsx";
 
-// Right panel: empty state, loading, server error, or one ResultEntry per word.
 export default function ResultPane({ text, status, entries, onPick }) {
   let content;
   if (status === "error") {

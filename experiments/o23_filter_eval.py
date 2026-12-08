@@ -47,6 +47,5 @@ for use in (False, True):
         bad = [(en_words[q] if False else q, [ne_words[x] for x in r[:5]]) for q, r in zip(qs, res) if any(not mask[x] for x in r[:5])]
         print("   examples of junk in unfiltered top-5:", [(b[0], b[1]) for b in bad[:6]])
     else:
-        # what remains that looks bad? list top-5 Nepali that are very short or high-rank oddities
         flat = collections.Counter(ne_words[x] for r in res for x in r[:5])
         print("   most frequently returned Nepali candidates (hubs):", flat.most_common(12))

@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """
-Fit the re-ranker (rerank.py) on all out-of-fold candidates and save it to model/rerank.json.
+Fit the re-ranker (rerank.py) on all out-of-fold candidates and save it to models/current/rerank.json.
 
 Needs 5-fold cross-fitted top-20 candidates over the train+dev pairs, made with the same mapping as the model:
   mapping lstsq (default since R22): results/crossfit/r21_crossfit_lstsq.pkl  <- experiments/r21_lstsq_rerank.py (about 25 minutes)
   mapping procrustes:                results/crossfit/o7_crossfit.pkl          <- experiments/o7_crossfit.py (about 7 minutes)
-If the file is missing it is made. The test split is never used.
+If the file is missing it is made. It is not remade when the dictionary changes: delete it first. The test split is never used.
 """
 import argparse
 import json

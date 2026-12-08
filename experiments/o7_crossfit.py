@@ -47,7 +47,6 @@ for f in range(K):
     tr = [(r["ne_i"], r["en_i"]) for r in pairs if r["fold"] != f]
     m.fit(tr, rounds=3)
     te = [r for r in pairs if r["fold"] == f]
-    # ne -> en
     g = collections.defaultdict(list)
     for r in te: g[r["ne_i"]].append(r)
     qs = list(g); top = m.ne_to_en_idx(qs, N)
@@ -56,7 +55,6 @@ for f in range(K):
         rr = rev_ranks_for_en_candidates(cands, q)
         data["ne2en"].append(dict(q=q, fold=f, source=g[q][0]["source"], gold={r["en_tok"].lower() for r in g[q]},
                                   cand=cands, cos=[c for _, c, _ in row], score=[s for _, _, s in row], rev=rr))
-    # en -> ne
     g = collections.defaultdict(list)
     for r in te: g[r["en_tok"].lower()].append(r)
     qs = [(k, rs[0]["en_i"]) for k, rs in g.items()]; top = m.en_to_ne_idx([q for _, q in qs], N)
