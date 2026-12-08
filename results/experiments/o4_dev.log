@@ -1,0 +1,10 @@
+EN vocab 200k, rounds=0, CSLS, filters         ne->en P@1 40.5% P@5 63.7% P@10 71.6% (unr 0) | en->ne P@1 32.7% P@5 63.9% P@10 70.7% (unr 1) | n=215/205
+EN vocab 200k, rounds=1, CSLS, filters         ne->en P@1 42.8% P@5 67.4% P@10 74.4% (unr 0) | en->ne P@1 41.0% P@5 69.3% P@10 75.6% (unr 1) | n=215/205
+EN vocab 200k, rounds=3, CSLS, filters         ne->en P@1 44.7% P@5 70.7% P@10 76.7% (unr 0) | en->ne P@1 47.3% P@5 70.2% P@10 75.6% (unr 1) | n=215/205
+EN vocab 200k, rounds=3, plain NN (no CSLS), filters ne->en P@1 43.7% P@5 67.4% P@10 75.8% (unr 0) | en->ne P@1 45.9% P@5 69.3% P@10 76.1% (unr 1) | n=215/205
+EN vocab 200k, rounds=3, CSLS, NO filters      ne->en P@1 43.7% P@5 67.4% P@10 73.5% (unr 0) | en->ne P@1 47.3% P@5 69.3% P@10 76.1% (unr 0) | n=215/205
+EN vocab 200k, rounds=3, CSLS, filters + phrases allowed ne->en P@1 43.7% P@5 68.4% P@10 74.0% (unr 0) | en->ne P@1 47.3% P@5 69.8% P@10 76.1% (unr 1) | n=215/205
+EN vocab 200k, rounds=5, CSLS, filters         ne->en P@1 45.6% P@5 67.9% P@10 75.8% (unr 0) | en->ne P@1 46.8% P@5 71.2% P@10 76.6% (unr 1) | n=215/205
+EN vocab 200k, rounds=3, CSLS k=5              ne->en P@1 45.1% P@5 69.3% P@10 76.7% (unr 0) | en->ne P@1 46.8% P@5 71.7% P@10 77.1% (unr 1) | n=215/205
+EN vocab 200k, rounds=3, CSLS k=20             ne->en P@1 44.2% P@5 68.8% P@10 75.8% (unr 0) | en->ne P@1 44.9% P@5 69.3% P@10 77.1% (unr 1) | n=215/205
+EN vocab 100k, rounds=3, CSLS, filters         ne->en P@1 49.1% P@5 68.7% P@10 79.4% (unr 0) | en->ne P@1 44.1% P@5 70.6% P@10 76.0% (unr 1) | n=214/204

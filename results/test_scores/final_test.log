@@ -1,0 +1,14 @@
+loaded model/ (trained on splits train,dev, 1302 pairs)
+
+split=test (235 pairs, 0 skipped)
+  ne->en (exact word)                n= 220  P@1 48.6% [ 42%- 55%]  P@5 69.5%  P@10 76.4%  unreachable 0
+     source=seed                     n= 146  P@1 52.1% [ 44%- 60%]  P@5 74.0%  P@10 79.5%  unreachable 0
+     source=verb                     n=  17  P@1 58.8% [ 36%- 78%]  P@5 70.6%  P@10 76.5%  unreachable 0
+     source=pilot                    n=  57  P@1 36.8% [ 26%- 50%]  P@5 57.9%  P@10 68.4%  unreachable 0
+     seed loanwords                  n=  15  P@1 86.7% [ 62%- 96%]  P@5 93.3%  P@10 93.3%  unreachable 0
+     seed native words               n= 131  P@1 48.1% [ 40%- 57%]  P@5 71.8%  P@10 77.9%  unreachable 0
+  ne->en (via normalizer)            n= 220  P@1 48.6% [ 42%- 55%]  P@5 69.5%  P@10 76.4%  unreachable 0
+  en->ne                             n= 212  P@1 54.2% [ 48%- 61%]  P@5 70.8%  P@10 76.4%  unreachable 1
+     source=seed                     n= 145  P@1 59.3% [ 51%- 67%]  P@5 75.2%  P@10 80.0%  unreachable 0
+     source=verb                     n=  16  P@1 50.0% [ 28%- 72%]  P@5 62.5%  P@10 75.0%  unreachable 1
+     source=pilot                    n=  51  P@1 41.2% [ 29%- 55%]  P@5 60.8%  P@10 66.7%  unreachable 0

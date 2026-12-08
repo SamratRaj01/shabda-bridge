@@ -1,0 +1,474 @@
+ne	en_original	conf	status	en_final	note
+विभिन्न	various	h	ok	various	
+उक्त	aforementioned	h	ok	aforementioned	
+काठमाडौँ	Kathmandu	h	ok	Kathmandu	
+खेलाडी	player	h	ok	player	
+टेक्स्ट	text	h	ok	text	
+पक्ष	side	h	ok	side	
+कम	less	h	ok	less	
+मेरो	my	h	ok	my	
+साथ	with	m	ok	with	
+भनाइ	statement	m	ok	statement	
+माओवादी	Maoist	h	ok	Maoist	
+चरण	phase	h	ok	phase	
+थाहा	knowledge	m	ok	knowledge	
+विधेयक	bill	h	ok	bill	
+प्रयास	attempt	h	ok	attempt	
+पर्यटक	tourist	h	ok	tourist	
+पराजित	defeated	h	ok	defeated	
+विमानस्थल	airport	h	ok	airport	
+बिरामी	patient	h	ok	patient	
+बल	force	h	fix	ball	neighbours शट क्याच हेडर फ्रिकिक थ्रो
+रोजगारी	employment	m	ok	employment	
+साता	week	m	ok	week	
+उत्कृष्ट	excellent	h	ok	excellent	
+अंक	score	h	ok	score	
+संयुक्त	joint	h	ok	joint	
+सुझाव	suggestion	h	ok	suggestion	
+विद्युत्	electricity	h	ok	electricity	
+एकता	unity	h	ok	unity	
+अनुगमन	monitoring	h	ok	monitoring	
+मिटर	meter	h	ok	meter	
+चर्चा	discussion	h	ok	discussion	
+कोष	fund	h	ok	fund	
+लागू	applicable	m	ok	applicable	
+सम्मान	respect	h	ok	respect	
+भौतिक	physical	h	ok	physical	
+जवाफ	answer	h	ok	answer	
+विचार	thought	h	ok	thought	
+स्थिति	situation	h	ok	situation	
+कानुनी	legal	h	ok	legal	
+बलियो	strong	h	ok	strong	
+परियोजना	project	h	ok	project	
+सदरमुकाम	headquarters	h	ok	headquarters	
+जनप्रतिनिधि	representative	h	ok	representative	
+शैक्षिक	educational	h	ok	educational	
+बाध्य	compelled	h	ok	compelled	
+निर्धारण	determination	h	ok	determination	
+दलित	Dalit	h	ok	Dalit	
+अघिल्लो	previous	h	ok	previous	
+हासिल	achieved	m	ok	achieved	
+साना	small	h	ok	small	
+निरन्तर	continuous	h	ok	continuous	
+वर्ग	class	h	ok	class	
+अनुमति	permission	h	ok	permission	
+आधा	half	h	ok	half	
+पहिला	before	m	drop		function-like
+सशस्त्र	armed	h	ok	armed	
+व्यक्तिगत	personal	h	ok	personal	
+पुनः	again	h	ok	again	
+मिति	date	h	ok	date	
+समावेश	inclusion	h	ok	inclusion	
+पुस्ता	generation	h	ok	generation	
+भावना	emotion	h	ok	emotion	
+टाढा	far	h	ok	far	
+माथिल्लो	upper	h	ok	upper	
+स्वर्ण	gold	h	ok	gold	
+हाफ	half	h	ok	half	
+पुष्टि	confirmation	h	ok	confirmation	
+मतदाता	voter	h	ok	voter	
+विपक्षी	opposing	h	ok	opposing	
+ब्याटिङ	batting	h	ok	batting	
+बसोबास	residence	h	ok	residence	
+असफल	unsuccessful	h	ok	unsuccessful	
+उस्तै	similar	h	ok	similar	
+सेट	set	h	drop		names (set of...)
+संस्कार	ritual	h	ok	ritual	
+भूमिका	role	h	ok	role	
+उपाय	solution	m	ok	solution	
+वाम	left	h	ok	left	
+उत्पन्न	arisen	m	ok	arisen	
+वैज्ञानिक	scientist	h	ok	scientist	
+मुक्त	free	h	ok	free	
+कार्यकाल	tenure	h	ok	tenure	
+आकर्षित	attracted	h	ok	attracted	
+दावी	claim	m	ok	claim	
+न्यूनतम	minimum	h	ok	minimum	
+समानुपातिक	proportional	h	ok	proportional	
+एप	app	h	ok	app	
+जातीय	ethnic	h	ok	ethnic	
+सेवाग्राही	client	m	ok	client	
+निशुल्क	free	h	ok	free	
+अतिक्रमण	encroachment	h	ok	encroachment	
+प्रकरण	case	m	ok	case	
+पर्वत	mountain	h	drop		Parbat district sense
+युग	era	h	ok	era	
+अडान	stance	h	ok	stance	
+दुर्गम	remote	h	ok	remote	
+कक्ष	room	h	ok	room	
+स्मरण	memory	h	ok	memory	
+भौगोलिक	geographical	h	ok	geographical	
+सुत्केरी	postpartum	m	ok	postpartum	
+लिभरपुल	Liverpool	h	ok	Liverpool	
+लेखन	writing	h	ok	writing	
+साफ	clean	h	drop		SAFF football sense
+गुठी	trust	m	ok	trust	
+प्राप्ति	acquisition	h	ok	acquisition	
+जैविक	organic	h	ok	organic	
+एण्ड	and	h	drop		company-name part (and)
+सिस्टम	system	h	ok	system	
+अभिनेत्री	actress	h	ok	actress	
+विद्यमान	existing	h	ok	existing	
+चेल्सी	Chelsea	h	ok	Chelsea	
+उपसमिति	subcommittee	h	ok	subcommittee	
+निराश	disappointed	h	ok	disappointed	
+स्कोर	score	h	ok	score	
+कटौती	deduction	h	ok	deduction	
+च्याम्पियन्स	champions	h	ok	champions	
+अध्यादेश	ordinance	h	ok	ordinance	
+सक्रियता	activity	h	ok	activity	
+निकासा	disbursement	m	ok	disbursement	
+अभिलेख	record	h	ok	record	
+अनुकूल	favorable	h	ok	favorable	
+कटान	erosion	h	ok	erosion	
+वातावरणीय	environmental	h	ok	environmental	
+दौड	race	h	ok	race	
+उड्डयन	aviation	h	ok	aviation	
+चौकी	outpost	h	ok	outpost	
+परिकार	dish	m	ok	dish	
+हतार	hurry	h	ok	hurry	
+बाहिरी	external	h	ok	external	
+जल	water	h	ok	water	
+बिल	bill	h	ok	bill	
+अनौपचारिक	informal	h	ok	informal	
+प्रजातान्त्रिक	democratic	h	ok	democratic	
+गुणा	times	m	ok	times	
+पैदा	born	m	fix	generate	neighbours उत्पन्न सिर्जना सृजना जागृत
+शासक	ruler	h	ok	ruler	
+धरौटी	deposit	h	ok	deposit	
+नवीन	new	h	drop		first-name sense
+पश्चिमी	western	h	ok	western	
+शान्तिपूर्ण	peaceful	h	ok	peaceful	
+हिरासत	custody	h	ok	custody	
+ब्याट्सम्यान	batsman	h	ok	batsman	
+लघुवित्त	microfinance	h	ok	microfinance	
+युनिट	unit	h	ok	unit	
+साटो	instead	m	ok	instead	
+जबर्जस्ती	forcibly	h	ok	forcibly	
+औचित्य	justification	h	ok	justification	
+धुलो	dust	h	ok	dust	
+गोलरक्षक	goalkeeper	h	ok	goalkeeper	
+सचेतक	whip	m	ok	whip	
+आपराधिक	criminal	h	ok	criminal	
+अचानक	suddenly	h	ok	suddenly	
+नियत	intention	m	ok	intention	
+वैद्य	physician	h	drop		surname sense
+असुली	recovery	m	ok	recovery	
+ससाना	small	m	ok	small	
+जीवनशैली	lifestyle	h	ok	lifestyle	
+वित्त	finance	h	ok	finance	
+विद्रोही	rebel	h	ok	rebel	
+प्रोजेक्ट	project	h	ok	project	
+झडप	clash	h	ok	clash	
+विदा	leave	h	ok	leave	
+निर्देशनालय	directorate	h	ok	directorate	
+असुरक्षित	insecure	h	ok	insecure	
+गुट	faction	h	ok	faction	
+वैचारिक	ideological	h	ok	ideological	
+स्थिरता	stability	h	ok	stability	
+हमाल	porter	h	drop		surname sense
+प्रज्ञा	wisdom	h	drop		Academy sense (प्रज्ञाप्रतिष्ठान)
+कोसी	Koshi	m	drop		English target not in the top-200k vocabulary
+बिन्दु	point	h	ok	point	
+निष्पक्ष	impartial	h	ok	impartial	
+प्रतीक	symbol	h	ok	symbol	
+धरहरा	tower	h	ok	tower	
+दाता	donor	h	ok	donor	
+दाना	grain	h	ok	grain	
+लोभ	greed	h	ok	greed	
+आत्मविश्वास	confidence	h	ok	confidence	
+लम्बाइ	length	h	ok	length	
+नामावली	list	m	ok	list	
+क्षतिग्रस्त	damaged	h	ok	damaged	
+सुनिश्चितता	certainty	h	ok	certainty	
+अपेक्षित	expected	h	ok	expected	
+सुन्दरता	beauty	h	ok	beauty	
+तारिख	date	h	ok	date	
+एकदम	very	m	ok	very	
+बाधक	obstructive	h	ok	obstructive	
+मेस्सी	Messi	h	ok	Messi	
+कोदो	millet	h	ok	millet	
+बदर	canceled	m	fix	annulled	neighbours खारेज उत्प्रेषण रद्द
+कारक	factor	h	ok	factor	
+प्रत्याभूति	guarantee	h	ok	guarantee	
+तुरुन्त	immediately	h	ok	immediately	
+मेट्रिक	matric	m	fix	metric	neighbours मेट्रिकटन टन क्विन्टल
+फिल्ड	field	h	ok	field	
+बर्खास्त	dismissed	h	ok	dismissed	
+विघटन	dissolution	h	ok	dissolution	
+कार्यसूची	agenda	h	ok	agenda	
+अपांग	disabled	h	ok	disabled	
+सोसाइटी	society	h	ok	society	
+इन्टरनेशनल	international	h	ok	international	
+एक्लो	alone	h	ok	alone	
+म्यानेजर	manager	h	ok	manager	
+सोधपुछ	inquiry	h	ok	inquiry	
+आर्ट	art	h	ok	art	
+दस्तुर	fee	m	ok	fee	
+ब्लक	block	h	ok	block	
+जनरल	general	h	ok	general	
+षड्यन्त्र	conspiracy	h	ok	conspiracy	
+मिडफिल्डर	midfielder	h	ok	midfielder	
+ब्यानर	banner	h	ok	banner	
+पूर्ति	supply	h	ok	supply	
+भ्रष्ट	corrupt	h	ok	corrupt	
+उद्यम	enterprise	h	ok	enterprise	
+प्रतिद्वन्द्वी	rival	h	ok	rival	
+चाल	move	m	fix	clue	neighbours भेउ थाहा सुइँ
+सिफारिश	recommendation	h	ok	recommendation	
+मन्तव्य	opinion	h	ok	opinion	
+टुर	tour	h	ok	tour	
+भावनात्मक	emotional	h	ok	emotional	
+जीवन्त	vivid	h	ok	vivid	
+साबित	proved	h	ok	proved	
+मूल्यवृद्धि	inflation	m	ok	inflation	
+पुँजीवादी	capitalist	h	ok	capitalist	
+ग्रेड	grade	h	ok	grade	
+लिंग	gender	h	ok	gender	
+इन्च	inch	h	ok	inch	
+कम्प्लेक्स	complex	h	ok	complex	
+चक्र	cycle	h	ok	cycle	
+चार्ज	charge	h	ok	charge	
+तालाबन्दी	lockout	h	ok	lockout	
+गम्भिर	serious	m	ok	serious	
+कलात्मक	artistic	h	ok	artistic	
+पोशाक	costume	h	ok	costume	
+बस्तु	object	m	ok	object	
+वाक्य	sentence	h	ok	sentence	
+पुनर्संरचना	restructuring	h	ok	restructuring	
+दायाँ	right	h	ok	right	
+बोलपत्र	tender	h	ok	tender	
+बहुमुखी	versatile	h	drop		names in neighbours
+तरिका	method	h	ok	method	
+साकार	realized	h	drop		neighbours contradict sense
+बिदाइ	farewell	h	ok	farewell	
+एक्सचेन्ज	exchange	h	ok	exchange	
+भोली	tomorrow	h	ok	tomorrow	
+बलात्कृत	raped	h	ok	raped	
+ब्ल्याक	black	h	drop		names (Black Caps...)
+आफूखुसी	arbitrarily	h	ok	arbitrarily	
+सिंचाइ	irrigation	h	ok	irrigation	
+शीर्षस्थान	top	m	ok	top	
+खाल्डो	pit	h	ok	pit	
+स्वाभिमान	pride	m	ok	pride	
+बहाल	restored	h	drop		rent sense (घरबहाल)
+मझौला	medium	h	ok	medium	
+ढलान	slope	h	ok	slope	fix reverted (ranked worse): neighbours आरसीसी स्ल्याब प्लास्टर कटिङ: concrete casting
+इन्स्टिच्युट	institute	h	ok	institute	
+पशुपतिनाथ	Pashupatinath	h	drop		English target not in the top-200k vocabulary
+मिश्रित	mixed	h	ok	mixed	
+ग्राभेल	gravel	h	ok	gravel	
+खेलकूद	sports	h	ok	sports	
+फाराम	form	m	ok	form	
+मुल	main	m	ok	main	
+किरा	insect	h	ok	insect	
+प्रतिवाद	rebuttal	h	ok	rebuttal	
+नर्सरी	nursery	h	ok	nursery	
+प्रतिबन्धित	banned	h	ok	banned	
+जुट	jute	h	ok	jute	
+उद्यान	park	h	ok	park	
+जीवनयापन	livelihood	h	ok	livelihood	
+धरातल	ground	h	ok	ground	
+आतंकवादी	terrorist	h	ok	terrorist	
+माइक्रो	micro	h	drop		microbus sense
+चट्टान	rock	h	ok	rock	
+काज	occasion	m	drop		sense unclear (neighbours सरुवा दरबन्दी)
+व्यवहारिक	practical	h	ok	practical	
+म्यानचेष्टर	Manchester	h	ok	Manchester	
+रेस्टुराँ	restaurant	h	ok	restaurant	
+प्रवेशद्वार	entrance	h	ok	entrance	
+उपलब्धता	availability	h	ok	availability	
+रेलवे	railway	h	ok	railway	
+एक्सरे	X-ray	h	drop		English target not in the top-200k vocabulary
+पुराण	Purana	h	drop		English target not in the top-200k vocabulary
+ठुला	big	h	ok	big	
+निष्क्रिय	inactive	h	ok	inactive	
+लिफ्ट	lift	h	ok	lift	
+सीमान्तकृत	marginalized	h	ok	marginalized	
+सुगर	sugar	h	ok	sugar	
+जीत	victory	h	ok	victory	
+अखबार	newspaper	h	ok	newspaper	
+बाहुल्य	predominance	h	ok	predominance	
+गोपनीयता	privacy	h	ok	privacy	
+क्लव	club	h	ok	club	
+खारेजी	cancellation	m	ok	cancellation	
+जाहेर	announced	m	drop		sense mixed
+दयनीय	pitiful	h	ok	pitiful	
+सीमांकन	demarcation	h	ok	demarcation	
+जागिरे	employee	m	ok	employee	
+पार्टनर	partner	h	ok	partner	
+जेट	jet	h	ok	jet	
+खनिज	mineral	h	ok	mineral	
+अन्यौल	confusion	h	ok	confusion	
+धागो	thread	h	ok	thread	
+बियर	beer	h	ok	beer	
+साख	credit	m	fix	credibility	neighbours विश्वसनीयता प्रतिष्ठा गरिमा
+श्रोत	source	m	ok	source	
+सम्भवतः	probably	h	ok	probably	
+इन्भेस्टमेन्ट	investment	h	ok	investment	
+टर्मिनल	terminal	h	ok	terminal	
+बालबच्चा	children	h	ok	children	
+लोगो	logo	h	ok	logo	
+हडताल	strike	h	ok	strike	
+प्याक	pack	h	ok	pack	
+त्रिपाल	tarpaulin	h	ok	tarpaulin	
+एप्स	apps	h	ok	apps	
+संक्रमणकाल	transition	h	ok	transition	
+फ्री	free	h	ok	free	
+यमन	Yemen	h	ok	Yemen	
+टेम्पो	tempo	h	drop		three-wheeler vehicle; no English word
+क्षेप्यास्त्र	missile	h	ok	missile	
+महाराज	king	m	ok	king	
+टाइब्रेकर	tiebreaker	h	ok	tiebreaker	
+संशोधित	amended	h	ok	amended	
+विरलै	rarely	h	ok	rarely	
+क्रिस	Chris	h	drop		first name
+तीब्र	rapid	m	ok	rapid	
+लुइस	Louis	h	drop		first name
+लगाव	attachment	h	ok	attachment	
+सर्वप्रथम	first	h	drop		function-like
+सालिक	statue	h	ok	statue	
+वेद	Veda	h	ok	Veda	
+प्यासिफिक	Pacific	h	ok	Pacific	
+महीना	month	h	ok	month	
+प्रोफेसर	professor	h	ok	professor	
+सयौँ	hundreds	h	ok	hundreds	
+नाइट	night	h	drop		team-name sense (Knight Riders)
+निराशाजनक	disappointing	h	ok	disappointing	
+सामसङ	Samsung	h	ok	Samsung	
+देउता	god	h	ok	god	
+लत्ताकपडा	clothes	h	ok	clothes	
+प्रिन्सिपल	principal	h	ok	principal	
+भाइबर	Viber	h	drop		English target not in the top-200k vocabulary
+बोइङ	Boeing	h	ok	Boeing	
+कयौं	many	h	ok	many	
+व्यस्तता	busyness	h	ok	busyness	
+विकराल	terrible	h	ok	terrible	
+रेट	rate	h	ok	rate	
+कमसेकम	at_least	h	drop		phrase target
+प्रिमियम	premium	h	ok	premium	
+अभिव्यक्त	expressed	h	ok	expressed	
+अविलम्ब	immediately	h	ok	immediately	
+मतभेद	disagreement	h	ok	disagreement	
+पर्यावरण	environment	h	ok	environment	
+सेन्सर	sensor	h	ok	sensor	
+लिक	leak	h	ok	leak	
+पाउन्ड	pound	h	ok	pound	
+निष्ठा	loyalty	h	ok	loyalty	
+वारपार	across	m	ok	across	
+फ्रेन्चाइज	franchise	h	ok	franchise	
+स्टाटस	status	h	ok	status	
+अपरान्ह	afternoon	h	ok	afternoon	
+हरित	green	h	ok	green	
+चियापान	tea	m	fix	reception	neighbours आमसभा दिवाभोज शोकसभा
+नेदरल्यान्ड्स	Netherlands	h	ok	Netherlands	
+क्रसिङ	crossing	h	ok	crossing	
+एनजीओ	NGO	h	ok	NGO	
+पेसागत	professional	h	ok	professional	
+विमति	dissent	h	ok	dissent	
+लिज	lease	h	ok	lease	
+अमात्य	minister	m	drop		surname sense
+मौनता	silence	h	ok	silence	
+करुणा	compassion	h	ok	compassion	
+ड्रोन	drone	h	ok	drone	
+दुःखी	sad	h	ok	sad	
+चकलेट	chocolate	h	ok	chocolate	
+टापु	island	h	ok	island	
+वयस्क	adult	h	ok	adult	
+जाल	net	h	fix	trap	neighbours बल्छी पासो फन्दा एम्बुस
+भ्याली	valley	h	ok	valley	
+अफिसियल	official	h	ok	official	
+आमाबाबु	parents	h	ok	parents	
+ज्वाइँ	son-in-law	h	drop		English target not in the top-200k vocabulary
+नेट	net	h	drop		neighbours unrelated
+मानवता	humanity	h	ok	humanity	
+सापटी	loan	m	ok	loan	
+जेठा	eldest	m	ok	eldest	
+ठम्याइ	guess	m	drop		sense mixed
+अनियमित	irregular	h	ok	irregular	
+रक्षक	guard	h	ok	guard	
+भूत	ghost	h	ok	ghost	
+हवल्दार	sergeant	m	ok	sergeant	
+दौडधुप	effort	m	ok	effort	
+विवश	helpless	h	ok	helpless	
+कोरिडोर	corridor	h	ok	corridor	
+यामाहा	Yamaha	h	ok	Yamaha	
+बेटी	daughter	m	drop		campaign slogan sense (बेटी पढाऊ)
+आपत्तिजनक	objectionable	h	ok	objectionable	
+रहनसहन	lifestyle	h	ok	lifestyle	
+प्लेन	plane	h	ok	plane	
+हजुरबा	grandfather	h	ok	grandfather	
+पिठो	flour	h	ok	flour	
+चिली	Chile	h	ok	Chile	
+ओपनिङ	opening	h	ok	opening	
+निलम्बित	suspended	h	ok	suspended	
+सीमाना	border	h	ok	border	
+ब्यूरो	bureau	h	ok	bureau	
+संवेदना	condolence	m	fix	empathy	neighbours सम्वेदना भावुकता भाव
+आयरल्याण्ड	Ireland	h	ok	Ireland	
+नाटकीय	dramatic	h	ok	dramatic	
+हुबहु	identical	h	fix	verbatim	neighbours प्रावधानहरू तोडमोड विधयेक
+मनोरम	scenic	h	ok	scenic	
+एकान्त	solitude	h	ok	solitude	
+असमान	unequal	h	ok	unequal	
+ग्रसित	afflicted	h	ok	afflicted	
+चेतन	consciousness	h	drop		first-name sense
+खनि	mining	h	fix	digging	neighbours खने खन्दा खन्ने
+मसिनो	fine	h	drop		neighbours mixed (sweet foods)
+पहारी	hilly	m	drop		surnames in neighbours
+सानोतिनो	minor	m	drop		neighbours mixed
+दाहसंस्कार	cremation	h	ok	cremation	
+उपर	above	m	drop		legal 'above-mentioned' sense
+श्वास	breath	h	ok	breath	
+जोर	stress	m	drop		neighbours unrelated (बिजोर pair)
+हिसाबकिताब	accounts	m	ok	accounts	
+सामुन्ने	front	m	ok	front	
+समवेदना	sympathy	h	ok	sympathy	
+अविवाहित	unmarried	h	ok	unmarried	
+टाइप	type	h	ok	type	
+निश्कर्ष	conclusion	m	ok	conclusion	
+ह्विलचियर	wheelchair	h	ok	wheelchair	
+बूढो	old	m	ok	old	
+खाल्डा	pit	h	ok	pit	
+कोलम्बो	Colombo	h	ok	Colombo	
+सेलिब्रेटी	celebrity	h	ok	celebrity	
+फेस	face	h	drop		cosmetics brand sense
+म्याग्निच्युड	magnitude	h	ok	magnitude	
+रजिस्ट्रेसन	registration	h	ok	registration	
+बाइपास	bypass	h	ok	bypass	
+बहुविवाह	polygamy	h	ok	polygamy	
+पहलकदमी	initiative	h	ok	initiative	
+इन्टर	inter	h	drop		Inter Milan sense
+हर्मोन	hormone	h	ok	hormone	
+जीवाणु	bacteria	h	ok	bacteria	
+लिड	lead	h	ok	lead	
+भक्त	devotee	h	ok	devotee	
+अमूर्त	abstract	h	ok	abstract	
+कार्यस्थल	workplace	h	ok	workplace	
+दण्डित	punished	h	ok	punished	
+कार्यक्षमता	efficiency	h	ok	efficiency	
+कल्चर	culture	h	ok	culture	
+कलकत्ता	Calcutta	h	ok	Calcutta	
+खरो	genuine	m	ok	genuine	fix reverted (ranked worse): neighbours सशक्त आक्रामक निडर निर्भीक
+पेपर	paper	h	ok	paper	
+सट	shot	m	ok	shot	
+उत्तेजित	excited	h	fix	agitated	neighbours आतंकित हिंस्रक तितरबितर
+ड्याम	dam	h	ok	dam	
+ल्यान्ड	land	h	fix	landing	neighbours ल्यान्डिङ टेकअफ रनवे
+काल्पनिक	imaginary	h	ok	imaginary	
+चिट	chit	m	fix	cheating	neighbours चोराउने प्रश्नपत्र गेसपेपर: exam cheat slip
+घोर	intense	m	fix	grave	neighbours निन्दा भर्त्सना अमानवीय: घोर निन्दा
+ब्यक्त	expressed	m	ok	expressed	
+कृपा	grace	h	ok	grace	
+रङ्गशाला	stadium	h	ok	stadium	
+सत्यता	truth	h	ok	truth	
+कुरूप	ugly	h	ok	ugly	
+देशभक्त	patriot	h	ok	patriot	
+टेलिग्राम	Telegram	h	ok	Telegram	
+कोड	code	h	ok	code	
+मिठाई	sweets	h	ok	sweets	
+दह्रो	firm	h	fix	sturdy	neighbours बलियो दरिलो मजबुत कसिलो
+बिहिवार	Thursday	h	ok	Thursday	
+खच्चड	mule	h	ok	mule	
+कलिलो	tender	h	ok	tender	
+धन्न	thank_goodness	m	drop		phrase target

@@ -1,0 +1,8 @@
+pairs: 1299
+fold 0: 277 pairs, 72s
+fold 1: 257 pairs, 72s
+fold 2: 257 pairs, 72s
+fold 3: 252 pairs, 72s
+fold 4: 256 pairs, 72s
+ne2en: n=1263  P@1 44.9%  P@5 68.5%  P@10 74.5%  P@20 80.2%
+en2ne: n=1163  P@1 47.1%  P@5 70.4%  P@10 77.3%  P@20 82.0%

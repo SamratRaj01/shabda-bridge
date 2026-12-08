@@ -1,0 +1,2304 @@
+ne	en	source	tag	loan	conf	train_ok	test_ok	split	group	note
+सरकार	government	seed	noun	0		1	1	dev	government	
+काम	work	seed	noun	0		1	1	train	work	
+वर्ष	year	seed	noun	0		1	1	train	year	
+क्षेत्र	area	seed	noun	0		1	1	train	area	
+निर्माण	construction	seed	noun	0		1	1	train	construction	
+दिन	day	seed	noun	0		1	1	train	day	
+प्रतिक्रिया	reaction	seed	noun	0		1	1	dev	reaction	
+स्थानीय	local	seed	adjective	0		1	1	dev	local	
+हजार	thousand	seed	number	0		1	1	train	thousand	
+प्रदेश	province	seed	noun	0		1	1	train	province	
+प्रहरी	police	seed	noun	0		1	1	train	police	
+नयाँ	new	seed	adjective	0		1	1	train	new	
+हामी	we	seed	other	0		1	1	test	we	
+सय	hundred	seed	number	0		1	1	test	hundred	
+विकास	development	seed	noun	0		1	1	train	development	
+जिल्ला	district	seed	noun	0		1	1	dev	district	
+कारण	reason	seed	noun	0		1	1	train	reason	
+समय	time	seed	noun	0		1	1	train	time	
+कुरा	thing	seed	noun	0		1	1	test	thing	
+दुई	two	seed	number	0		1	1	train	two	
+नाम	name	seed	noun	0		1	1	train	name	
+लाख	lakh	seed	number	0		1	1	train	lakh	
+धेरै	many	seed	other	0		1	1	test	much	
+कार्यालय	office	seed	noun	0		1	1	train	office	
+अवस्था	condition	seed	noun	0		1	1	train	condition	
+समिति	committee	seed	noun	0		1	1	train	committee	
+कार्यक्रम	program	seed	noun	0		1	1	dev	program	
+घर	house	seed	noun	0		1	1	test	home	
+प्रमुख	chief	seed	noun	0		1	1	train	chief	
+विषय	subject	seed	noun	0		1	1	test	subject	
+खेल	game	seed	noun	0		1	1	dev	game	
+सडक	road	seed	noun	0		1	1	train	highway	
+सुरु	start	seed	noun	0		1	1	train	start	
+समस्या	problem	seed	noun	0		1	1	train	problem	
+पहिलो	first	seed	number	0		1	1	dev	first	
+प्रक्रिया	process	seed	noun	0		1	1	train	process	
+अध्यक्ष	president	seed	noun	0		1	1	test	president	
+देश	country	seed	noun	0		1	1	test	nation	
+पार्टी	party	seed	noun	1		1	1	train	party	
+कानुन	law	seed	noun	0		1	1	test	law	
+भारत	India	seed	name	0		1	1	train	india	
+अन्तर्राष्ट्रिय	international	seed	adjective	0		1	1	train	international	
+रुपैयाँ	rupees	seed	noun	0		1	1	dev	rupee	
+प्रधानमन्त्री	premier	seed	noun	0		1	1	train	premier	review
+महिला	women	seed	noun	0		1	1	train	woman	
+आर्थिक	economic	seed	adjective	0		1	1	train	economic	
+जानकारी	information	seed	noun	0		1	1	train	information	
+योजना	plan	seed	noun	0		1	1	train	plan	
+बैंक	bank	seed	noun	1		1	1	train	bank	
+बैठक	meeting	seed	noun	0		1	1	train	meeting	
+मन्त्रालय	ministry	seed	noun	0		1	1	train	ministry	
+कम्पनी	company	seed	noun	1		1	1	train	company	
+तीन	three	seed	number	0		1	1	dev	three	
+बजेट	budget	seed	noun	0		1	1	test	budget	
+निर्णय	decision	seed	noun	0		1	1	train	decision	
+प्रयोग	use	seed	noun	0		1	1	train	use	
+जनता	people	seed	noun	0		1	1	train	man	
+बजार	market	seed	noun	0		1	1	train	bazaar	
+निर्वाचन	election	seed	noun	0		1	1	train	election	
+कर्मचारी	employees	seed	noun	0		1	1	test	employees	
+नेता	leader	seed	noun	0		1	1	train	leader	
+सार्वजनिक	public	seed	adjective	0		1	1	train	man	
+लगानी	investment	seed	noun	0		1	1	train	investment	
+केन्द्र	center	seed	noun	0		1	1	train	center	
+फोटो	photo	seed	noun	1		1	1	train	photo	
+सहयोग	support	seed	noun	0		1	1	train	support	
+शब्द	word	seed	noun	0		1	1	test	word	
+विद्यालय	school	seed	noun	0		1	1	test	school	
+उत्पादन	production	seed	noun	0		1	1	train	production	
+कांग्रेस	Congress	seed	name	0		1	1	train	congress	
+संविधान	constitution	seed	noun	0		1	1	test	constitution	
+राजनीतिक	political	seed	adjective	0		1	1	test	political	
+सदस्य	member	seed	noun	0		1	1	train	member	
+रकम	amount	seed	noun	0		1	1	test	amount	
+शिक्षा	education	seed	noun	0		1	1	test	education	
+महिना	month	seed	noun	0		1	1	train	month	
+ठूलो	big	seed	adjective	0		1	1	test	large	
+स्थान	place	seed	noun	0		1	1	test	place	
+अस्पताल	hospital	seed	noun	0		1	1	train	clinic	
+स्वास्थ्य	health	seed	noun	0		1	1	train	health	
+खर्च	expenditure	seed	noun	0		1	1	train	expenditure	
+गाउँ	village	seed	noun	0		1	1	train	village	
+पानी	water	seed	noun	0		1	1	dev	water	
+समूह	group	seed	noun	0		1	1	train	group	
+व्यक्ति	person	seed	noun	0		1	1	train	person	
+विद्यार्थी	student	seed	noun	0		1	1	train	student	
+अधिकारी	officer	seed	noun	0		1	1	dev	officer	
+राम्रो	good	seed	adjective	0		1	1	train	beautiful	
+ठाउँ	place	seed	noun	0		1	1	test	place	
+छलफल	discussion	seed	noun	0		1	1	train	discussion	
+नेतृत्व	leadership	seed	noun	0		1	1	test	leadership	
+फिल्म	film	seed	noun	1		1	1	train	film	
+उद्योग	industry	seed	noun	0		1	1	train	industry	
+घटना	incident	seed	noun	0		1	1	train	incident	
+संस्था	organization	seed	noun	0		1	1	dev	organization	
+जग्गा	land	seed	noun	0		1	1	train	land	
+प्रतियोगिता	competition	seed	noun	0		1	1	train	competition	
+मन्त्री	minister	seed	noun	0		1	1	train	minister	
+अनुसन्धान	research	seed	noun	0		1	1	train	research	
+नीति	policy	seed	noun	0		1	1	train	policy	
+नागरिक	citizen	seed	noun	0		1	1	train	citizen	
+सुरक्षा	security	seed	noun	0		1	1	test	security	
+राज्य	state	seed	noun	0		1	1	dev	state	
+सम्बन्ध	relationship	seed	noun	0		1	1	train	relationship	
+अदालत	court	seed	noun	0		1	1	train	court	
+उपचार	treatment	seed	noun	0		1	1	test	treatment	
+परिवार	family	seed	noun	0		1	1	train	family	
+समाज	society	seed	noun	0		1	1	test	society	
+चीन	China	seed	name	0		1	1	train	china	
+कृषि	agriculture	seed	noun	0		1	1	train	agriculture	
+मुद्दा	issue	seed	noun	0		1	1	train	issue	
+मृत्यु	death	seed	noun	0		1	1	dev	death	
+अधिकार	right	seed	noun	0		1	1	train	right	
+विश्व	world	seed	noun	0		1	1	train	world	
+बाटो	road	seed	noun	0		1	1	train	highway	
+विभाग	department	seed	noun	0		1	1	test	department	
+संख्या	number	seed	noun	0		1	1	test	number	
+मूल्य	price	seed	noun	0		1	1	train	price	
+अवसर	opportunity	seed	noun	0		1	1	test	opportunity	
+सम्झौता	agreement	seed	noun	0		1	1	dev	agreement	
+घोषणा	announcement	seed	noun	0		1	1	train	announcement	
+जीवन	life	seed	noun	0		1	1	train	life	
+आन्दोलन	movement	seed	noun	0		1	1	train	movement	
+राष्ट्रपति	president	seed	noun	0		1	1	test	president	
+परिवर्तन	change	seed	noun	0		1	1	train	change	
+अन्तिम	final	seed	adjective	0		1	1	train	final	
+प्रश्न	question	seed	noun	0		1	1	train	question	
+हात	hand	seed	noun	0		1	1	train	hand	
+वन	forest	seed	noun	0		1	1	train	forest	
+प्रस्ताव	proposal	seed	noun	0		1	1	test	proposal	
+भवन	building	seed	noun	0		1	1	train	building	
+पैसा	money	seed	noun	0		1	1	test	cash	
+भूमि	land	seed	noun	0		1	1	train	land	
+गीत	song	seed	noun	0		1	1	test	song	
+भाषा	language	seed	noun	0		1	1	dev	language	
+पर्यटन	tourism	seed	noun	0		1	1	train	tourism	
+बिक्री	sales	seed	noun	0		1	1	train	sales	
+सचिव	secretary	seed	noun	0		1	1	train	secretary	
+समुदाय	community	seed	noun	0		1	1	train	community	
+सुधार	improvement	seed	noun	0		1	1	test	improvement	
+सूचना	information	seed	noun	0		1	1	train	information	
+चुनाव	election	seed	noun	0		1	1	train	election	
+संरक्षण	protection	seed	noun	0		1	1	train	protection	
+राजधानी	capital	seed	noun	0		1	1	train	capital	
+गाडी	vehicle	seed	noun	0		1	1	train	car	
+किसान	farmer	seed	noun	0		1	1	train	farmer	
+पत्रकार	journalist	seed	noun	0		1	1	dev	journalist	
+सेना	army	seed	noun	0		1	1	train	army	
+विदेशी	foreign	seed	adjective	0		1	1	train	foreign	
+पोखरा	Pokhara	seed	name	0		1	1	train	pokhara	
+राजनीति	politics	seed	noun	0		1	1	test	politics	
+वातावरण	environment	seed	noun	0		1	1	test	environment	
+प्रशासन	administration	seed	noun	0		1	1	test	administration	
+मान्छे	people	seed	noun	0		1	1	train	man	
+क्रिकेट	cricket	seed	noun	1		1	1	test	cricket	
+आमा	mother	seed	noun	0		1	1	train	mother	
+विश्वास	trust	seed	noun	0		1	1	test	trust	
+पुल	bridge	seed	noun	0		1	1	test	bridge	
+दुर्घटना	accident	seed	noun	0		1	1	train	accident	
+फुटबल	football	seed	noun	1		1	1	train	football	
+प्रविधि	technology	seed	noun	0		1	1	dev	technology	
+यात्रा	journey	seed	noun	0		1	1	train	journey	
+भूकम्प	earthquake	seed	noun	0		1	1	train	earthquake	
+व्यापार	trade	seed	noun	0		1	1	train	trade	
+आइतबार	Sunday	seed	name	0		1	1	train	sunday	
+सोमबार	Monday	seed	name	0		1	1	train	monday	
+मंगलबार	Tuesday	seed	name	0		1	1	train	tuesday	
+बुधबार	Wednesday	seed	name	0		1	1	train	wednesday	
+बिहीबार	Thursday	seed	name	0		1	1	train	thursday	
+शुक्रबार	Friday	seed	name	0		1	1	train	friday	
+शनिबार	Saturday	seed	name	0		1	1	dev	saturday	
+कलेज	college	seed	noun	1		1	1	train	college	
+पुरुष	male	seed	adjective	0		1	1	train	man	
+संसद	parliament	seed	noun	0		1	1	train	parliament	
+शिक्षक	teacher	seed	noun	0		1	1	train	teacher	
+यातायात	traffic	seed	noun	0		1	1	train	traffic	
+घाइते	injured	seed	noun	0		1	1	train	injured	
+शक्ति	power	seed	noun	0		1	1	dev	power	
+हत्या	murder	seed	noun	0		1	1	train	murder	
+विरोध	protest	seed	noun	0		1	1	train	protest	
+उमेर	age	seed	noun	0		1	1	train	age	
+मन्दिर	temple	seed	noun	0		1	1	dev	temple	
+रोग	disease	seed	noun	0		1	1	train	disease	
+नदी	river	seed	noun	0		1	1	train	river	
+होटल	hotel	seed	noun	1		1	1	train	hotel	
+मैदान	field	seed	noun	0		1	1	train	farm	
+ऋण	loan	seed	noun	0		1	1	train	loan	
+विद्युत	electricity	seed	noun	0		1	1	dev	electricity	
+कथा	story	seed	noun	0		1	1	dev	story	
+छोरा	son	seed	noun	0		1	1	test	son	
+छोरी	daughter	seed	noun	0		1	1	train	daughter	
+विश्वविद्यालय	university	seed	noun	0		1	1	train	university	
+परीक्षा	exam	seed	noun	0		1	1	train	exam	
+दक्षिण	south	seed	noun	0		1	1	train	south	
+इतिहास	history	seed	noun	0		1	1	dev	history	
+खेती	farming	seed	noun	0		1	1	train	farming	
+समाचार	news	seed	noun	0		1	1	test	news	
+पुस्तक	book	seed	noun	0		1	1	dev	book	
+तरकारी	vegetables	seed	noun	0		1	1	train	vegetable	
+जमिन	land	seed	noun	0		1	1	train	land	
+भ्रष्टाचार	corruption	seed	noun	0		1	1	test	corruption	
+अमेरिका	America	seed	name	0		1	1	test	america	
+कामदार	workers	seed	noun	0		1	1	train	workers	
+शरीर	body	seed	noun	0		1	1	train	body	
+सपना	dream	seed	noun	0		1	1	test	dream	
+डलर	dollar	seed	noun	1		1	1	train	dollar	
+सम्पत्ति	property	seed	noun	0		1	1	test	property	
+आँखा	eyes	seed	noun	0		1	1	train	eye	
+कलाकार	artist	seed	noun	0		1	1	train	artist	
+इन्टरनेट	internet	seed	noun	1		1	1	train	internet	
+पुरस्कार	award	seed	noun	0		1	1	train	award	
+सत्ता	power	seed	noun	0		1	1	dev	power	
+अर्थतन्त्र	economy	seed	noun	0		1	1	train	economy	
+पश्चिम	west	seed	noun	0		1	1	test	west	
+फोन	phone	seed	noun	1		1	1	train	phone	
+विमान	aircraft	seed	noun	0		1	1	dev	airplane	
+प्रेम	love	seed	noun	0		1	1	train	love	
+बच्चा	child	seed	noun	0		1	1	train	baby	
+डाक्टर	doctor	seed	noun	1		1	1	train	physician	
+धर्म	religion	seed	noun	0		1	1	train	religion	
+मोबाइल	mobile	seed	noun	1		1	1	train	mobile	
+विज्ञान	science	seed	noun	0		1	1	dev	science	
+भविष्य	future	seed	noun	0		1	1	dev	future	
+न्यायाधीश	judge	seed	noun	0		1	1	train	judge	
+आठ	eight	seed	number	0		1	1	train	eight	
+सात	seven	seed	number	0		1	1	train	seven	
+पाँच	five	seed	number	0		1	1	train	five	
+चार	four	seed	number	0		1	1	train	four	
+लोकतन्त्र	democracy	seed	noun	0		1	1	train	democracy	
+वर्षा	rain	seed	noun	0		1	1	train	rain	
+मिडिया	media	seed	noun	1		1	1	train	media	
+नाटक	drama	seed	noun	0		1	1	train	drama	
+पसल	shop	seed	noun	0		1	1	test	store	
+कोरिया	Korea	seed	name	0		1	1	dev	korea	
+पाकिस्तान	Pakistan	seed	name	0		1	1	dev	pakistan	
+राजा	king	seed	noun	0		1	1	test	king	
+काठमाडौं	Kathmandu	seed	name	0		1	1	train	kathmandu	
+नेपाल	Nepal	seed	name	0		1	1	dev	nepal	
+नेपाली	Nepali	seed	name	0		1	1	train	nepali	
+उत्तर	north	seed	noun	0		1	1	train	north	
+खाना	food	seed	noun	0		1	1	train	meal	
+साथी	friend	seed	noun	0		1	1	train	friend	
+मत	vote	seed	noun	0		1	1	dev	vote	
+स्कुल	school	seed	noun	1		1	1	test	school	
+सहर	city	seed	noun	0		1	1	train	city	
+औषधि	medicine	seed	noun	0		1	1	train	medicine	
+बच्चा	kid	seed	noun	0		1	1	train	baby	
+जनता	public	seed	adjective	0		1	1	train	man	
+संवैधानिक	constitutional	seed	adjective	0		1	1	test	constitutional	
+जनशक्ति	manpower	seed	noun	0		1	1	dev	manpower	
+कम्युनिस्ट	communist	seed	adjective	1		1	1	train	communist	
+सजिलो	easy	seed	adjective	0		1	1	train	easy	
+दिल्ली	Delhi	seed	name	0		1	1	train	delhi	
+मेला	fair	seed	noun	0		1	1	dev	fair	
+सही	correct	seed	adjective	0		1	1	train	correct	
+भेट	meeting	seed	noun	0		1	1	train	meeting	
+मेयर	mayor	seed	noun	1		1	1	train	mayor	
+अभिभावक	guardian	seed	noun	0		1	1	train	guardian	
+बुद्ध	Buddha	seed	name	0		1	1	dev	buddha	
+जापान	Japan	seed	name	0		1	1	train	japan	
+लेखक	author	seed	noun	0		1	1	train	author	
+ललितपुर	Lalitpur	seed	name	0		1	1	train	lalitpur	
+धान	rice	seed	noun	0		1	1	train	paddy	
+फेसबुक	Facebook	seed	name	0		1	1	train	facebook	
+सञ्चार	communication	seed	noun	0		1	1	train	communication	
+सम्पर्क	contact	seed	noun	0		1	1	train	contact	
+तर्क	argument	seed	noun	0		1	1	train	argument	
+गाह्रो	difficult	seed	adjective	0		1	1	train	difficult	
+आवाज	voice	seed	noun	0		1	1	train	voice	
+भक्तपुर	Bhaktapur	seed	name	0		1	1	train	bhaktapur	
+नियुक्ति	appointment	seed	noun	0		1	1	train	appointment	
+समर्थन	support	seed	noun	0		1	1	train	support	
+बेलायत	Britain	seed	name	0		1	1	train	britain	
+कोठा	room	seed	noun	0		1	1	train	room	
+बाढी	flood	seed	noun	0		1	1	dev	flood	
+फोरम	forum	seed	noun	1		1	1	train	forum	
+संघर्ष	struggle	seed	noun	0		1	1	train	struggle	
+पढाइ	study	seed	noun	0		1	1	train	study	
+धारा	section	seed	noun	0		1	1	train	section	
+रेल	train	seed	noun	1		1	1	dev	railway	
+मलेसिया	Malaysia	seed	name	0		1	1	test	malaysia	
+संगीत	music	seed	noun	0		1	1	train	music	
+निर्यात	export	seed	noun	0		1	1	train	export	
+वर्तमान	present	seed	noun	0		1	1	train	present	
+बंगलादेश	Bangladesh	seed	name	0		1	1	train	bangladesh	
+महोत्सव	festival	seed	noun	0		1	1	train	festival	
+शव	corpse	seed	noun	0		1	1	test	corpse	
+जहाज	ship	seed	noun	0		1	1	train	ship	
+संसार	world	seed	noun	0		1	1	train	world	
+क्याम्पस	campus	seed	noun	1		1	1	train	campus	
+कर्जा	debt	seed	noun	0		1	1	train	debt	
+ट्रम्प	Trump	seed	name	0		1	1	dev	trump	keep_note
+गुणस्तर	quality	seed	noun	0		1	1	train	quality	
+ऐतिहासिक	historic	seed	adjective	0		1	1	train	historic	
+बासिन्दा	resident	seed	noun	0		1	1	train	resident	
+कमी	shortage	seed	noun	0		1	1	train	shortage	
+फैसला	verdict	seed	noun	0		1	1	test	verdict	
+प्रशिक्षण	training	seed	noun	0		1	1	train	training	
+अभिनय	acting	seed	noun	0		1	1	train	acting	
+परिणाम	result	seed	noun	0		1	1	train	result	
+शीर्ष	top	seed	noun	0		1	1	train	top	
+विधि	method	seed	noun	0		1	1	train	method	
+आलोचना	criticism	seed	noun	0		1	1	test	criticism	
+साहित्य	literature	seed	noun	0		1	1	train	literature	
+खबर	news	seed	noun	0		1	1	test	news	
+कृष्ण	Krishna	seed	name	0		1	1	train	krishna	
+जनसंख्या	population	seed	noun	0		1	1	train	population	
+प्रेस	press	seed	noun	1		1	1	dev	press	
+मार्ग	route	seed	noun	0		1	1	test	route	
+हिजो	yesterday	seed	other	0		1	1	train	yesterday	
+हस्ताक्षर	signature	seed	noun	0		1	1	test	signature	
+प्रकृति	nature	seed	noun	0		1	1	test	nature	
+श्रीमती	Mrs	seed	name	0		1	1	train	mrs	review
+मतदान	voting	seed	noun	0		1	1	test	voting	
+गोली	bullet	seed	noun	0		1	1	test	bullet	
+उपन्यास	novel	seed	noun	0		1	1	train	novel	
+सन्देश	message	seed	noun	0		1	1	train	message	
+परम्परा	tradition	seed	noun	0		1	1	train	tradition	
+जलविद्युत	hydropower	seed	noun	0		1	1	train	hydropower	
+व्यापारी	businessman	seed	noun	0		1	1	test	merchant	
+नगद	cash	seed	noun	0		1	1	test	cash	
+फोहोर	garbage	seed	noun	0		1	1	train	garbage	
+सिद्धान्त	theory	seed	noun	0		1	1	train	theory	
+सजाय	punishment	seed	noun	0		1	1	train	punishment	
+आपूर्ति	supply	seed	noun	0		1	1	train	supply	
+पूजा	worship	seed	noun	0		1	1	train	worship	
+कला	art	seed	noun	0		1	1	train	art	
+पीडा	pain	seed	noun	0		1	1	test	pain	
+द्वन्द्व	conflict	seed	noun	0		1	1	train	conflict	
+चिया	tea	seed	noun	0		1	1	dev	tea	
+प्रकाश	light	seed	adjective	0		1	1	train	light	
+कविता	poem	seed	noun	0		1	1	train	poem	
+उपत्यका	valley	seed	noun	0		1	1	train	valley	
+प्रगति	progress	seed	noun	0		1	1	train	progress	
+आधुनिक	modern	seed	adjective	0		1	1	train	modern	
+स्वतन्त्रता	freedom	seed	noun	0		1	1	train	freedom	
+राजदूत	ambassador	seed	noun	0		1	1	train	ambassador	
+ग्रामीण	rural	seed	adjective	0		1	1	train	rural	
+हित	interest	seed	noun	0		1	1	train	interest	
+उद्धार	rescue	seed	noun	0		1	1	train	rescue	
+ग्राहक	customer	seed	noun	0		1	1	test	customer	
+दरबार	palace	seed	noun	0		1	1	train	palace	
+जंगल	jungle	seed	noun	0		1	1	train	forest	
+तेल	oil	seed	noun	0		1	1	train	oil	
+माया	love	seed	noun	0		1	1	train	love	
+हिमाल	Himalayas	seed	name	0		1	1	test	mountain	
+संकेत	signal	seed	noun	0		1	1	dev	signal	
+जेल	jail	seed	noun	1		1	1	train	jail	
+बहुमत	majority	seed	noun	0		1	1	train	majority	
+दूध	milk	seed	noun	0		1	1	train	milk	
+सन्तान	offspring	seed	noun	0		1	1	train	offspring	
+गुगल	Google	seed	name	0		1	1	train	google	
+माटो	soil	seed	noun	0		1	1	train	earth	
+बिदा	leave	seed	noun	0		1	1	train	leave	
+बम	bomb	seed	noun	1		1	1	train	bomb	
+मौसम	weather	seed	noun	0		1	1	train	weather	
+युद्ध	war	seed	noun	0		1	1	train	war	
+सैनिक	soldier	seed	noun	0		1	1	train	soldier	
+अनुहार	face	seed	noun	0		1	1	train	face	
+डर	fear	seed	noun	0		1	1	test	fear	
+मुख	mouth	seed	noun	0		1	1	train	mouth	
+मानसिक	mental	seed	adjective	0		1	1	train	mental	
+कठिन	difficult	seed	adjective	0		1	1	train	difficult	
+तथ्य	fact	seed	noun	0		1	1	train	fact	
+बिजुली	electricity	seed	noun	0		1	1	dev	electricity	
+पहाडी	hilly	seed	adjective	0		1	1	test	hilly	
+पोखरी	pond	seed	noun	0		1	1	test	pond	
+सगरमाथा	Everest	seed	name	0		1	1	train	everest	
+प्रमाण	evidence	seed	noun	0		1	1	train	evidence	
+टिकट	ticket	seed	noun	1		1	1	train	ticket	
+पहाड	mountain	seed	noun	0		1	1	test	mountain	
+ग्यास	gas	seed	noun	1		1	1	test	gas	
+दूतावास	embassy	seed	noun	0		1	1	train	embassy	
+खतरा	danger	seed	noun	0		1	1	train	danger	
+राणा	Rana	seed	name	0		1	1	test	rana	
+इन्जिनियर	engineer	seed	noun	1		1	1	test	engineer	
+निष्कर्ष	conclusion	seed	noun	0		1	1	train	conclusion	
+गोरखा	Gorkha	seed	name	0		1	1	train	gorkha	
+हार	defeat	seed	noun	0		1	1	train	defeat	
+आगो	fire	seed	noun	0		1	1	dev	fire	
+गरिब	poor	seed	adjective	0		1	1	dev	poor	
+क्यान्सर	cancer	seed	noun	1		1	1	train	cancer	
+कपडा	cloth	seed	noun	0		1	1	dev	clothes	
+दुख	sorrow	seed	noun	0		1	1	train	sorrow	
+संकट	crisis	seed	noun	0		1	1	dev	crisis	
+कार्ड	card	seed	noun	1		1	1	train	card	
+घाटा	deficit	seed	noun	0		1	1	train	deficit	
+प्रतिबन्ध	ban	seed	noun	0		1	1	train	ban	
+चोरी	theft	seed	noun	0		1	1	train	theft	
+दृश्य	scene	seed	noun	0		1	1	train	scene	
+पदक	medal	seed	noun	0		1	1	train	medal	
+निकुञ्ज	park	seed	noun	0		1	1	train	park	
+माछा	fish	seed	noun	0		1	1	dev	fish	
+सत्य	truth	seed	noun	0		1	1	train	truth	
+गरिबी	poverty	seed	noun	0		1	1	train	poverty	
+किलो	kilogram	seed	noun	0		1	1	test	kilogram	
+निवास	residence	seed	noun	0		1	1	train	residence	
+रगत	blood	seed	noun	0		1	1	train	blood	
+मेसिन	machine	seed	noun	1		1	1	train	machine	
+चामल	rice	seed	noun	0		1	1	train	paddy	
+जागिर	job	seed	noun	0		1	1	train	job	
+किताब	book	seed	noun	0		1	1	dev	book	
+रात	night	seed	other	0		1	1	train	night	
+चिनी	sugar	seed	noun	0		1	1	train	sugar	
+मासु	meat	seed	noun	0		1	1	dev	meat	
+सिमेन्ट	cement	seed	noun	1		1	1	train	cement	
+हतियार	weapon	seed	noun	0		1	1	train	weapon	
+कार	car	seed	noun	1		1	1	train	car	
+काठ	wood	seed	noun	0		1	1	test	wood	
+रातो	red	seed	adjective	0		1	1	train	red	
+कालो	black	seed	adjective	0		1	1	dev	black	
+ढुंगा	stone	seed	noun	0		1	1	train	rock	
+खेत	field	seed	noun	0		1	1	train	farm	
+हिउँ	snow	seed	noun	0		1	1	train	snow	
+हप्ता	week	seed	noun	0		1	1	dev	week	
+फूल	flower	seed	noun	0		1	1	train	flower	
+रेडियो	radio	seed	noun	1		1	1	dev	radio	
+युवती	girl	seed	noun	0		1	1	train	girl	
+बुबा	father	seed	noun	0		1	1	train	father	
+टेलिभिजन	television	seed	noun	1		1	1	test	television	
+गायक	singer	seed	noun	0		1	1	train	singer	
+शून्य	zero	seed	number	0		1	1	train	zero	
+साउदी	Saudi	seed	name	0		1	1	train	saudi	
+जन्म	birth	seed	noun	0		1	1	train	birth	
+रिपोर्ट	report	seed	noun	1		1	1	train	report	
+नोट	note	seed	noun	1		1	1	dev	note	
+धनी	rich	seed	adjective	0		1	1	dev	rich	
+कवि	poet	seed	noun	0		1	1	train	poet	
+गाई	cow	seed	noun	0		1	1	train	cow	
+कुखुरा	chicken	seed	noun	0		1	1	train	hen	
+बालुवा	sand	seed	noun	0		1	1	train	sand	
+युरोप	Europe	seed	name	0		1	1	train	europe	
+आकाश	sky	seed	noun	0		1	1	train	sky	
+हात्ती	elephant	seed	noun	0		1	1	train	elephant	
+हिन्दु	Hindu	seed	name	0		1	1	train	hindu	
+रूख	tree	seed	noun	0		1	1	train	tree	
+पेट्रोल	petrol	seed	noun	1		1	1	train	petrol	
+रेशम	silk	seed	noun	0		0	0	test	silk	exclude_train
+कागज	paper	seed	noun	0		1	1	dev	paper	
+प्रदूषण	pollution	seed	noun	0		1	1	test	pollution	
+हङकङ	Hong_Kong	seed	name	0		1	0	train	hong_kong	phrase
+मकै	maize	seed	noun	0		1	1	train	corn	
+दिदी	sister	seed	noun	0		1	1	train	sister	
+ब्राजिल	Brazil	seed	name	0		1	1	train	brazil	
+हावा	wind	seed	noun	0		1	1	test	air	
+फलफूल	fruit	seed	noun	0		1	1	train	fruit	
+छाला	skin	seed	noun	0		1	1	train	skin	
+सूर्य	sun	seed	noun	0		1	1	train	sun	
+शिव	Shiva	seed	name	0		1	1	train	shiva	
+पति	husband	seed	noun	0		1	1	train	husband	
+पत्नी	wife	seed	noun	0		1	1	dev	wife	
+रंग	color	seed	noun	0		1	1	train	color	
+मुद्रा	currency	seed	noun	0		1	1	test	currency	
+अफगानिस्तान	Afghanistan	seed	name	0		1	1	train	afghanistan	
+मुस्लिम	Muslim	seed	name	0		1	1	train	muslim	
+अस्ट्रेलिया	Australia	seed	name	0		1	1	train	australia	
+साइकल	bicycle	seed	noun	1		1	1	test	cycle	
+पशु	animal	seed	noun	0		1	1	train	animal	
+मृतक	deceased	seed	adjective	0		1	1	dev	deceased	
+क्षेत्रफल	area	seed	noun	0		1	1	train	area	
+भिसा	visa	seed	noun	0		1	1	train	visa	
+भाषण	speech	seed	noun	0		1	1	train	speech	
+ब्याज	interest	seed	noun	0		1	1	train	interest	
+चेतना	consciousness	seed	noun	0		1	1	train	consciousness	
+फ्रान्स	France	seed	name	0		1	1	train	france	
+जर्मनी	Germany	seed	name	0		1	1	train	germany	
+कतार	Qatar	seed	name	0		1	1	train	qatar	
+ट्रक	truck	seed	noun	1		1	1	train	truck	
+भाइ	brother	seed	noun	0		1	1	train	brother	
+शहर	city	seed	noun	0		1	1	train	city	
+सम्झना	memory	seed	noun	0		1	1	train	memory	
+टन	ton	seed	noun	1		1	1	train	ton	
+कुमार	Kumar	seed	name	0		1	1	train	kumar	
+तेस्रो	third	seed	number	0		1	1	train	third	
+चौथो	fourth	seed	number	0		1	1	test	fourth	
+नौ	nine	seed	number	0		1	1	train	nine	
+कात्तिक	Kartik	seed	name	0		1	1	train	kartik	
+कम्प्युटर	computer	seed	noun	1		1	1	train	computer	
+भुटान	Bhutan	seed	name	0		1	1	train	bhutan	
+फाइल	file	seed	noun	1		1	1	train	file	
+सर्वेक्षण	survey	seed	noun	0		1	1	train	survey	
+घाम	sunshine	seed	noun	0		1	1	train	sunshine	
+मूर्ति	statue	seed	noun	0		1	1	test	statue	
+आपत्ति	objection	seed	noun	0		1	1	test	objection	
+आदिवासी	indigenous	seed	adjective	0		1	1	train	indigenous	
+राजकुमार	prince	seed	noun	0		1	1	train	prince	
+नहर	canal	seed	noun	0		1	1	dev	canal	
+भ्रम	confusion	seed	noun	0		1	1	train	confusion	
+विभाजन	division	seed	noun	0		1	1	train	division	
+घोषणापत्र	manifesto	seed	noun	0		1	1	train	manifesto	
+हल्ला	noise	seed	noun	0		1	1	train	noise	
+गर्मी	heat	seed	noun	0		1	1	train	summer	
+कुकुर	dog	seed	noun	0		1	1	train	dog	
+कर्तव्य	duty	seed	noun	0		1	1	train	duty	
+आत्महत्या	suicide	seed	noun	0		1	1	train	suicide	
+बन्दरगाह	port	seed	noun	0		1	1	dev	port	
+सागर	ocean	seed	noun	0		1	1	train	ocean	
+धन्यवाद	thanks	seed	other	0		1	1	test	thanks	
+रेलमार्ग	railway	seed	noun	0		1	1	dev	railway	
+अभिनेता	actor	seed	noun	0		1	1	train	actor	
+शताब्दी	century	seed	noun	0		1	1	train	century	
+योग्यता	qualification	seed	noun	0		1	1	test	qualification	
+नृत्य	dance	seed	noun	0		1	1	dev	dance	
+आलु	potato	seed	noun	0		1	1	train	potato	
+नायक	hero	seed	noun	0		1	1	test	hero	
+सीमा	border	seed	noun	0		1	1	train	border	
+सुरुङ	tunnel	seed	noun	0		1	1	test	tunnel	
+एयरलाइन्स	airlines	seed	noun	1		1	1	train	airlines	
+पार्किङ	parking	seed	noun	1		1	1	train	parking	
+किशोर	teenager	seed	noun	0		1	1	train	teenager	
+समानता	equality	seed	noun	0		1	1	train	equality	
+बिरुवा	plant	seed	noun	0		1	1	train	plant	
+सुन्तला	orange	seed	noun	0		1	1	train	orange	
+सर	sir	seed	noun	1		1	1	dev	sir	
+करार	contract	seed	noun	0		1	1	train	contract	
+जाडो	cold	seed	adjective	0		1	1	test	winter	
+जिप	jeep	seed	noun	1		1	1	train	jeep	
+होली	Holi	seed	name	0		1	1	train	holi	
+अवकाश	retirement	seed	noun	0		1	1	train	retirement	keep_note
+बहाना	excuse	seed	noun	0		1	1	train	excuse	
+पण्डित	scholar	seed	noun	0		1	1	train	scholar	review
+शिशु	infant	seed	noun	0		1	1	dev	infant	
+भूभाग	territory	seed	noun	0		1	1	train	territory	
+पृथ्वी	earth	seed	noun	0		1	1	train	earth	
+गुरु	teacher	seed	noun	0		1	1	train	teacher	
+सतह	surface	seed	noun	0		1	1	train	surface	
+अपहरण	kidnapping	seed	noun	0		1	1	train	kidnapping	
+उपहार	gift	seed	noun	0		1	1	train	gift	
+सेतो	white	seed	adjective	0		1	1	train	white	
+सिंगापुर	Singapore	seed	name	0		1	1	train	singapore	
+जलवायु	climate	seed	noun	0		1	1	train	climate	
+नेटवर्क	network	seed	noun	1		1	1	train	network	
+झोला	bag	seed	noun	0		1	1	test	sack	
+प्रजाति	species	seed	noun	0		1	1	dev	species	
+गहिरो	deep	seed	adjective	0		1	1	train	deep	
+पाइप	pipe	seed	noun	1		1	1	dev	pipe	
+सभ्यता	civilization	seed	noun	0		1	1	train	civilization	
+बत्ती	lamp	seed	noun	0		1	1	train	lamp	
+पाहुना	guest	seed	noun	0		1	1	train	guest	
+लुगा	clothes	seed	noun	0		1	1	dev	clothes	
+लन्डन	London	seed	name	0		1	1	dev	london	
+बाघ	tiger	seed	noun	0		1	1	train	tiger	
+संस्कृत	Sanskrit	seed	name	0		1	1	dev	sanskrit	
+ओलम्पिक	Olympic	seed	name	0		1	1	train	olympic	
+मालिक	owner	seed	noun	0		1	1	train	owner	
+नारी	woman	seed	noun	0		1	1	train	woman	
+घन्टा	hour	seed	noun	0		1	1	dev	hour	
+कान	ear	seed	noun	0		1	1	train	ear	
+जिन्दगी	life	seed	noun	0		1	1	train	life	
+नाच	dance	seed	noun	0		1	1	dev	dance	
+रक्सी	alcohol	seed	noun	0		1	1	dev	alcohol	
+कारखाना	factory	seed	noun	0		1	1	train	factory	
+अनुशासन	discipline	seed	noun	0		1	1	train	discipline	
+अरब	Arab	seed	name	0		1	1	train	arab	
+प्रयोगशाला	laboratory	seed	noun	0		1	1	train	laboratory	
+ट्याक्सी	taxi	seed	noun	1		1	1	dev	taxi	
+नक्सा	map	seed	noun	0		1	1	train	map	
+मुस्ताङ	Mustang	seed	name	0		1	1	train	mustang	
+वकिल	lawyer	seed	noun	0		1	1	dev	lawyer	
+अर्जेन्टिना	Argentina	seed	name	0		1	1	dev	argentina	
+क्यामेरा	camera	seed	noun	1		1	1	train	camera	
+पुस्तकालय	library	seed	noun	0		1	1	dev	library	
+विद्रोह	rebellion	seed	noun	0		1	1	dev	rebellion	
+ज्याला	wages	seed	noun	0		1	1	train	wages	
+छात्रवृत्ति	scholarship	seed	noun	0		1	1	train	scholarship	
+झगडा	quarrel	seed	noun	0		1	1	dev	quarrel	
+साग	vegetable	seed	noun	0		1	1	train	vegetable	review
+एम्बुलेन्स	ambulance	seed	noun	1		1	1	test	ambulance	
+खाडी	gulf	seed	noun	0		1	1	train	gulf	
+अन्तर्वार्ता	interview	seed	noun	0		1	1	train	interview	
+स्वाद	taste	seed	noun	0		1	1	train	taste	
+मुम्बई	Mumbai	seed	name	0		1	1	train	mumbai	
+थाइल्यान्ड	Thailand	seed	name	0		1	1	train	thailand	
+जनावर	animal	seed	noun	0		1	1	train	animal	
+हिउँद	winter	seed	noun	0		1	1	test	winter	
+हिन्दी	Hindi	seed	name	0		1	1	train	hindi	
+अन्याय	injustice	seed	noun	0		1	1	train	injustice	
+बाख्रा	goat	seed	noun	0		1	1	dev	goat	
+कफी	coffee	seed	noun	1		1	1	test	coffee	
+दुबई	Dubai	seed	name	0		1	1	train	dubai	
+भूगोल	geography	seed	noun	0		1	1	test	geography	
+इंग्ल्यान्ड	England	seed	name	0		1	1	train	england	
+सम्पादक	editor	seed	noun	0		1	1	train	editor	
+डाँडा	hill	seed	noun	0		1	1	train	hill	
+राजतन्त्र	monarchy	seed	noun	0		1	1	train	monarchy	
+उपराष्ट्रपति	vice_president	seed	name	0		1	0	test	vice_president	phrase
+प्लास्टिक	plastic	seed	noun	1		1	1	train	plastic	
+संवाददाता	correspondent	seed	noun	0		1	1	test	correspondent	
+हरियो	green	seed	adjective	0		1	1	test	green	
+बेइजिङ	Beijing	seed	name	0		1	1	train	beijing	
+केटी	girl	seed	noun	0		1	1	train	girl	
+रेखा	line	seed	noun	0		1	1	train	line	
+अप्रिल	April	seed	name	0		1	1	dev	april	
+श्रीलंका	Sri_Lanka	seed	name	0		1	0	train	sri_lanka	phrase
+तापक्रम	temperature	seed	noun	0		1	1	train	temperature	
+नर्स	nurse	seed	noun	1		1	1	train	nurse	
+घाँस	grass	seed	noun	0		1	1	train	grass	
+पाइलट	pilot	seed	noun	1		1	1	train	pilot	
+संग्रहालय	museum	seed	noun	0		1	1	dev	museum	
+पत्रिका	magazine	seed	noun	0		1	1	dev	magazine	
+मित्र	friend	seed	noun	0		1	1	train	friend	
+जनवरी	January	seed	name	0		1	1	dev	january	
+तिब्बत	Tibet	seed	name	0		1	1	train	tibet	
+चन्द्र	moon	seed	noun	0		1	1	train	moon	
+डिसेम्बर	December	seed	name	0		1	1	train	december	
+नुन	salt	seed	noun	0		1	1	train	salt	
+इँटा	brick	seed	noun	0		1	1	dev	brick	
+दिमाग	brain	seed	noun	0		1	1	dev	mind	
+बेल्जियम	Belgium	seed	name	0		1	1	train	belgium	
+जुत्ता	shoes	seed	noun	0		1	1	train	shoe	
+रोगी	patient	seed	noun	0		1	1	train	patient	
+गहुँ	wheat	seed	noun	0		1	1	train	wheat	
+धूलो	dust	seed	noun	0		1	1	dev	dust	
+गैंडा	rhinoceros	seed	noun	0		1	1	train	rhinoceros	
+सुनार	goldsmith	seed	noun	0		1	1	train	goldsmith	
+मिलियन	million	seed	number	1		1	1	train	million	
+माल्दिभ्स	Maldives	seed	name	0		1	1	train	maldives	
+रसिया	Russia	seed	name	0		1	1	train	russia	
+म्यानमार	Myanmar	seed	name	0		1	1	train	myanmar	
+इरान	Iran	seed	name	0		1	1	train	iran	
+दाजु	brother	seed	noun	0		1	1	train	brother	
+भगवान	God	seed	name	0		1	1	test	god	
+डुंगा	boat	seed	noun	0		1	1	train	boat	
+क्यानडा	Canada	seed	name	0		1	1	test	canada	
+बादल	cloud	seed	noun	0		1	1	train	cloud	
+स्नातक	graduate	seed	noun	0		1	1	train	graduate	
+जवान	young	seed	adjective	0		0	0	test	youth	exclude_train
+फल	fruit	seed	noun	0		1	1	train	fruit	
+प्रसिद्ध	famous	seed	adjective	0		1	1	train	famous	
+गर्भ	womb	seed	noun	0		1	1	train	womb	
+वृद्ध	old	seed	adjective	0		1	1	train	old	
+शोषण	exploitation	seed	noun	0		1	1	dev	exploitation	
+डिग्री	degree	seed	noun	1		1	1	train	degree	
+रानी	queen	seed	noun	0		1	1	dev	queen	
+बाँदर	monkey	seed	noun	0		1	1	train	monkey	
+पञ्चायत	panchayat	seed	noun	0		1	1	dev	panchayat	
+मार्च	March	seed	name	0		1	1	test	march	
+स्पेन	Spain	seed	name	0		1	1	test	spain	
+तिहार	festival	seed	noun	0		1	1	train	festival	review
+स्याउ	apple	seed	noun	0		1	1	train	apple	
+कोरियाली	Korean	seed	name	0		1	1	dev	korean	
+चरा	bird	seed	noun	0		1	1	train	bird	
+सिमाना	boundary	seed	noun	0		1	1	test	boundary	
+बाबा	father	seed	noun	0		1	1	train	father	
+इन्स्योरेन्स	insurance	seed	noun	1		1	1	train	insurance	
+अन्न	grain	seed	noun	0		1	1	test	grain	
+वेबसाइट	website	seed	noun	1		1	1	train	website	
+पसिना	sweat	seed	noun	0		1	1	train	sweat	
+ग्यारेन्टी	guarantee	seed	noun	1		1	1	train	guarantee	
+बक्स	box	seed	noun	1		1	1	train	box	
+एयरपोर्ट	airport	seed	noun	1		1	1	train	airport	
+डिजेल	diesel	seed	noun	1		1	1	train	diesel	
+राहदानी	passport	seed	noun	0		1	1	train	passport	
+बेरोजगार	unemployed	seed	adjective	0		1	1	train	unemployed	
+ढाँचा	structure	seed	noun	0		1	1	dev	structure	
+युरो	euro	seed	noun	0		1	1	dev	euro	
+बाजा	instrument	seed	noun	0		1	1	train	instrument	review
+किनारा	edge	seed	noun	0		1	1	dev	edge	
+छात्रा	student	seed	noun	0		1	1	train	student	
+डाटा	data	seed	noun	1		1	1	train	data	
+घोडा	horse	seed	noun	0		1	1	train	horse	
+लोप	extinction	seed	noun	0		1	1	dev	extinction	
+आराम	rest	seed	noun	0		1	1	dev	rest	
+उर्जा	energy	seed	noun	0		1	1	train	energy	
+पराजय	defeat	seed	noun	0		1	1	train	defeat	
+पेशा	profession	seed	noun	0		1	1	train	profession	
+शुक्रवार	Friday	seed	name	0		1	1	train	friday	
+स्मारक	monument	seed	noun	0		1	1	train	monument	
+पोर्चुगल	Portugal	seed	name	0		1	1	train	portugal	
+छिमेकी	neighbor	seed	noun	0		1	1	train	neighbor	
+देवता	deity	seed	noun	0		1	1	dev	deity	
+काग	crow	seed	noun	0		1	1	train	crow	
+टिभी	TV	seed	name	0		1	1	train	tv	
+दाँत	tooth	seed	noun	0		1	1	test	tooth	
+बन्दुक	gun	seed	noun	0		1	1	train	gun	
+दान	donation	seed	noun	0		1	1	dev	donation	
+म्याड्रिड	Madrid	seed	name	0		1	1	train	madrid	
+महसुल	fee	seed	noun	0		1	1	train	fee	
+रिहा	released	seed	adjective	0		1	1	train	released	
+एजेन्ट	agent	seed	noun	1		1	1	train	agent	
+ग्राम	village	seed	noun	0		1	1	train	village	
+लडाइँ	fight	seed	noun	0		1	1	train	fight	
+केटाकेटी	children	seed	noun	0		1	1	dev	children	
+निराशा	disappointment	seed	noun	0		1	1	train	disappointment	
+मोटर	motor	seed	noun	1		1	1	train	motor	
+आँसु	tears	seed	noun	0		1	1	train	tears	
+गल्फ	Gulf	seed	name	0		1	1	train	gulf	
+गणित	mathematics	seed	noun	0		1	1	train	mathematics	
+एल्बम	album	seed	noun	1		1	1	train	album	
+घडी	watch	seed	noun	0		1	1	test	clock	
+थिएटर	theatre	seed	name	0		1	1	train	theatre	fixed from Theatre
+छाती	chest	seed	noun	0		1	1	dev	chest	
+पेन्सन	pension	seed	noun	1		1	1	train	pension	
+चाइना	China	seed	name	0		1	1	train	china	review
+पोसाक	dress	seed	noun	0		1	1	dev	dress	
+घाउ	wound	seed	noun	0		1	1	dev	wound	
+हत्यारा	murderer	seed	noun	0		1	1	dev	murderer	
+वनस्पति	vegetation	seed	noun	0		1	1	dev	vegetation	
+स्टेसन	station	seed	noun	1		1	1	train	station	
+कोलकाता	Kolkata	seed	name	0		1	1	train	kolkata	
+हमला	attack	seed	noun	0		1	1	train	attack	
+मस्तिष्क	brain	seed	noun	0		1	1	dev	mind	
+सिरिया	Syria	seed	name	0		1	1	train	syria	
+दस्तावेज	document	seed	noun	0		1	1	train	document	
+गंगा	Ganges	seed	name	0		1	1	train	ganges	
+केटा	boy	seed	noun	0		1	1	test	boy	
+सेप्टेम्बर	September	seed	name	0		1	1	train	september	
+फलाम	iron	seed	noun	0		1	1	dev	iron	
+पेरिस	Paris	seed	name	0		1	1	train	paris	
+चुरोट	cigarette	seed	noun	0		1	1	train	cigarette	
+कलम	pen	seed	noun	0		1	1	dev	pen	
+झण्डा	flag	seed	noun	0		1	1	train	flag	
+बिमा	insurance	seed	noun	0		1	1	train	insurance	
+नाक	nose	seed	noun	0		1	1	dev	nose	
+भात	rice	seed	noun	0		1	1	train	paddy	
+नोभेम्बर	November	seed	name	0		1	1	test	november	
+उपकरण	equipment	seed	noun	0		1	1	train	equipment	
+केरा	banana	seed	noun	0		1	1	dev	banana	
+माला	garland	seed	noun	0		1	1	dev	garland	
+पुँजी	capital	seed	noun	0		1	1	train	capital	
+रेस्टुरेन्ट	restaurant	seed	noun	1		1	1	train	restaurant	
+च्यानल	channel	seed	noun	0		1	1	test	channel	
+ज्वरो	fever	seed	noun	0		1	1	dev	fever	
+पौडी	swimming	seed	noun	0		1	1	train	swimming	
+क्याफे	cafe	seed	noun	1		1	1	train	cafe	
+भोक	hunger	seed	noun	0		1	1	train	hunger	
+अदुवा	ginger	seed	noun	0		1	1	train	ginger	
+निद्रा	sleep	seed	noun	0		1	1	train	sleep	
+अक्टोबर	October	seed	name	0		1	1	dev	october	
+भियतनाम	Vietnam	seed	name	0		1	1	train	vietnam	
+दाउरा	firewood	seed	noun	0		1	1	train	firewood	
+विनाश	destruction	seed	noun	0		1	1	train	destruction	
+फेसन	fashion	seed	noun	1		1	1	train	fashion	
+भैंसी	buffalo	seed	noun	0		1	1	train	buffalo	
+इटाली	Italy	seed	name	0		1	1	train	italy	
+हस्पिटल	hospital	seed	noun	1		1	1	train	clinic	
+भाग्य	fortune	seed	noun	0		1	1	train	fortune	
+गोरु	ox	seed	noun	0		1	1	train	ox	
+टाउको	head	seed	noun	0		1	1	test	head	
+जर्सी	jersey	seed	noun	1		1	1	train	jersey	
+दाल	lentils	seed	noun	0		1	1	dev	dal	
+आँगन	courtyard	seed	noun	0		1	1	test	courtyard	
+सिनेमा	cinema	seed	noun	1		1	1	train	movie	
+एसिड	acid	seed	noun	0		1	1	dev	acid	
+बाइक	bike	seed	noun	1		1	1	train	bike	
+सर्प	snake	seed	noun	0		1	1	train	snake	
+पासपोर्ट	passport	seed	noun	1		1	1	train	passport	
+अफ्रिका	Africa	seed	name	0		1	1	train	africa	
+गुफा	cave	seed	noun	0		1	1	train	cave	
+फिलिपिन्स	Philippines	seed	name	0		1	1	train	philippines	
+तातो	hot	seed	adjective	0		1	1	train	warm	
+इन्जिन	engine	seed	noun	1		1	1	train	engine	
+अण्डा	egg	seed	noun	0		1	1	dev	egg	
+भित्ता	wall	seed	noun	0		1	1	test	wall	
+बंगाल	Bengal	seed	name	0		1	1	train	bengal	
+टेबल	table	seed	noun	1		1	1	train	desk	
+अनुवाद	translation	seed	noun	0		1	1	test	translation	
+आयुर्वेद	Ayurveda	seed	name	0		1	1	train	ayurveda	
+समुद्र	sea	seed	noun	0		1	1	train	ocean	
+न्युयोर्क	New_York	seed	name	0		1	0	train	new_york	phrase
+शिर	head	seed	noun	0		1	1	test	head	
+एप्पल	Apple	seed	name	0		1	1	train	apple	
+फेब्रुअरी	February	seed	name	0		1	1	train	february	
+खोप	vaccine	seed	noun	0		1	1	test	vaccine	
+पवित्र	holy	seed	adjective	0		1	1	train	holy	
+हिन्दू	Hindu	seed	name	0		1	1	train	hindu	
+स्टोर	store	seed	noun	1		1	1	test	store	
+झरना	waterfall	seed	noun	0		1	1	dev	waterfall	
+मौरी	bee	seed	noun	0		1	1	train	bee	
+च्याउ	mushroom	seed	noun	0		1	1	train	mushroom	
+गुराँस	rhododendron	seed	noun	0		1	1	train	rhododendron	
+गहना	jewelry	seed	noun	0		1	1	dev	jewelry	
+औजार	tool	seed	noun	0		1	1	test	tool	
+भोज	feast	seed	noun	0		1	1	test	feast	
+ब्रिटिस	British	seed	name	0		1	1	test	british	
+भय	fear	seed	noun	0		1	1	test	fear	
+पिसाब	urine	seed	noun	0		1	1	train	urine	
+झ्याल	window	seed	noun	0		1	1	train	window	
+वस्ती	settlement	seed	noun	0		1	1	train	settlement	
+मोही	tenant	seed	noun	0		1	1	dev	tenant	
+बाँस	bamboo	seed	noun	0		1	1	train	bamboo	
+सिनेमा	movie	seed	noun	1		1	1	train	movie	
+लहर	wave	seed	noun	0		1	1	dev	wave	
+संगीतकार	musician	seed	noun	0		1	1	train	musician	
+यात्री	passenger	seed	noun	0		1	1	train	passenger	
+नानी	child	seed	noun	0		1	1	train	baby	
+हुलाक	post	seed	noun	0		1	1	train	post	
+निर्दोष	innocent	seed	adjective	0		1	1	train	innocent	
+त्याग	sacrifice	seed	noun	0		1	1	train	sacrifice	
+टोपी	cap	seed	noun	0		1	1	test	hat	
+ट्रेलर	trailer	seed	noun	1		1	1	train	trailer	
+व्यायाम	exercise	seed	noun	0		1	1	test	exercise	
+ठेगाना	address	seed	noun	0		1	1	train	address	
+व्रत	fasting	seed	noun	0		1	1	train	fasting	fixed from fast
+कांस्य	bronze	seed	noun	0		1	1	train	bronze	
+छाता	umbrella	seed	noun	0		1	1	train	umbrella	
+भण्डार	storage	seed	noun	0		1	1	train	storage	
+छायाँ	shadow	seed	noun	0		1	1	train	shadow	
+छाया	shadow	seed	noun	0		1	1	train	shadow	
+सुनसान	deserted	seed	adjective	0		1	1	train	deserted	
+हलिउड	Hollywood	seed	name	0		1	1	dev	hollywood	
+फारम	form	seed	noun	1		1	1	train	form	keep_note
+कोर्ट	court	seed	noun	1		1	1	train	court	
+मीठो	sweet	seed	adjective	0		1	1	train	sweet	
+ट्याक्टर	tractor	seed	noun	1		1	1	train	tractor	
+टेनिस	tennis	seed	noun	1		1	1	train	tennis	
+तालिका	schedule	seed	noun	0		1	1	train	schedule	
+लाल	red	seed	adjective	0		0	0	train	red	exclude_train
+इजरायल	Israel	seed	name	0		1	1	test	israel	
+साक्षी	witness	seed	noun	0		1	1	train	witness	
+योगी	yogi	seed	noun	0		1	1	train	yogi	
+कलेजो	liver	seed	noun	0		1	1	train	liver	
+चित्रकार	painter	seed	noun	0		1	1	train	painter	
+दाइजो	dowry	seed	noun	0		1	1	train	dowry	
+साहस	courage	seed	noun	0		1	1	train	courage	
+आणविक	nuclear	seed	adjective	0		1	1	dev	nuclear	
+ढोका	door	seed	noun	0		1	1	train	door	
+पुजारी	priest	seed	noun	0		1	1	train	priest	
+कोण	angle	seed	noun	0		1	1	train	angle	
+जन्मदिन	birthday	seed	noun	0		1	1	train	birthday	
+निजी	private	seed	adjective	0		1	1	test	private	
+घाट	ghat	seed	noun	0		1	1	train	ghat	
+बुक	book	seed	noun	1		1	1	dev	book	
+कक्षाकोठा	classroom	seed	noun	0		1	1	train	classroom	
+इज्जत	honor	seed	noun	0		1	1	train	honor	
+स्टेडियम	stadium	seed	noun	1		1	1	train	stadium	
+शिकार	hunting	seed	noun	0		1	1	train	hunting	
+इंग्लिस	English	seed	name	0		1	1	train	english	
+अंग्रेजी	English	seed	name	0		1	1	train	english	
+शहीद	martyr	seed	noun	0		1	1	dev	martyr	
+कुवेत	Kuwait	seed	name	0		1	1	dev	kuwait	
+बास्केटबल	basketball	seed	noun	1		1	1	train	basketball	
+ठाडो	vertical	seed	adjective	0		1	1	dev	vertical	
+फर्निचर	furniture	seed	noun	1		1	1	train	furniture	
+इराक	Iraq	seed	name	0		1	1	train	iraq	
+राशि	amount	seed	noun	0		1	1	test	amount	
+मंगलवार	Tuesday	seed	name	0		1	1	train	tuesday	
+सूत्र	formula	seed	noun	0		1	1	train	formula	
+हाँसो	laughter	seed	noun	0		1	1	train	laughter	
+भेडा	sheep	seed	noun	0		1	1	dev	sheep	
+खाडल	pit	seed	noun	0		1	1	dev	pit	
+बोतल	bottle	seed	noun	1		1	1	train	bottle	
+औंला	finger	seed	noun	0		1	1	dev	finger	
+क्लिनिक	clinic	seed	noun	1		1	1	train	clinic	
+खसी	goat	seed	noun	0		1	1	dev	goat	
+टर्की	Turkey	seed	name	0		1	1	train	turkey	
+ताला	lock	seed	noun	0		1	1	test	padlock	
+आँधी	storm	seed	noun	0		1	1	train	storm	
+भोजन	meal	seed	noun	0		1	1	train	meal	
+भाँडा	pot	seed	noun	0		1	1	train	pot	
+सिमसार	wetland	seed	noun	0		1	1	train	wetland	
+भिक्षु	monk	seed	noun	0		1	1	train	monk	
+अक्सिजन	oxygen	seed	noun	1		1	1	test	oxygen	
+चर्च	church	seed	noun	1		1	1	train	church	
+जिब्रो	tongue	seed	noun	0		1	1	test	tongue	
+बुद्धिजीवी	intellectual	seed	noun	0		1	1	train	intellectual	
+फौज	army	seed	noun	0		1	1	train	army	
+अग्नि	fire	seed	noun	0		1	1	dev	fire	
+दुग्ध	milk	seed	noun	0		1	1	train	milk	
+रूस	Russia	seed	name	0		1	1	train	russia	
+भान्सा	kitchen	seed	noun	0		1	1	train	kitchen	
+मुसा	mouse	seed	noun	0		1	1	train	mouse	
+दण्ड	punishment	seed	noun	0		1	1	train	punishment	
+बक्सिङ	boxing	seed	noun	1		1	1	train	boxing	
+बाजे	grandfather	seed	noun	0		1	1	train	grandfather	
+चितुवा	leopard	seed	noun	0		1	1	test	leopard	
+रोटी	bread	seed	noun	0		1	1	train	bread	
+यन्त्र	machine	seed	noun	0		1	1	train	machine	
+रोबोट	robot	seed	noun	1		1	1	test	robot	
+भिटामिन	vitamin	seed	noun	1		1	1	test	vitamin	
+नाला	drain	seed	noun	0		1	1	train	drain	
+चाँदी	silver	seed	noun	0		1	1	dev	silver	
+गाइड	guide	seed	noun	1		1	1	train	guide	
+विष	poison	seed	noun	0		1	1	train	poison	
+फुटपाथ	pavement	seed	noun	0		1	1	dev	pavement	
+प्राणी	creature	seed	noun	0		1	1	train	creature	
+अन्तरिक्ष	space	seed	noun	0		1	1	train	space	
+मसला	spice	seed	noun	0		1	1	train	spice	
+डिएनए	DNA	seed	name	0		1	1	train	dna	
+भाइरस	virus	seed	noun	1		1	1	test	virus	
+फाइबर	fiber	seed	noun	1		1	1	dev	fiber	
+गोल्ड	gold	seed	noun	1		1	1	train	gold	
+खडेरी	drought	seed	noun	0		1	1	train	drought	
+डोरी	rope	seed	noun	0		1	1	train	rope	
+हृदय	heart	seed	noun	0		1	1	train	heart	
+मेक्सिको	Mexico	seed	name	0		1	1	test	mexico	
+पोस्टर	poster	seed	noun	1		1	1	test	poster	
+रिक्सा	rickshaw	seed	noun	1		1	1	train	rickshaw	
+ट्वीट	tweet	seed	noun	1		1	1	train	tweet	
+ढाड	back	seed	noun	0		1	1	test	back	
+चोर	thief	seed	noun	0		1	1	train	thief	
+स्नान	bath	seed	noun	0		1	1	train	bath	
+पुर्खा	ancestors	seed	noun	0		1	1	train	ancestors	
+ग्रन्थ	scripture	seed	noun	0		1	1	train	scripture	
+फेस्टिभल	festival	seed	noun	1		1	1	train	festival	
+हैरान	astonished	seed	adjective	0		1	1	train	astonished	
+फ्रान्सेली	French	seed	name	0		1	1	dev	french	
+इटालियन	Italian	seed	name	0		1	1	dev	italian	
+बोझ	burden	seed	noun	0		1	1	train	burden	
+रक्त	blood	seed	noun	0		1	1	train	blood	
+मुहार	face	seed	noun	0		1	1	train	face	
+मौसमी	seasonal	seed	adjective	0		1	1	train	seasonal	
+गर्भपतन	abortion	seed	noun	0		1	1	train	abortion	
+चिज	thing	seed	noun	0		1	1	test	thing	
+हेड	head	seed	noun	1		1	1	test	head	review
+फिचर	feature	seed	noun	1		1	1	train	feature	
+ट्वान्टी	twenty	seed	number	1		1	1	train	twenty	review
+फाइभ	five	seed	number	1		1	1	train	five	review
+बाबु	dad	seed	noun	0		1	1	train	dad	
+दाजुभाइ	brothers	seed	noun	0		1	1	test	brothers	
+दिदीबहिनी	sisters	seed	noun	0		1	1	train	sisters	
+बहिनी	sister	seed	noun	0		1	1	train	sister	
+श्रीमान	husband	seed	noun	0		1	1	train	husband	review
+काका	uncle	seed	noun	0		1	1	dev	uncle	
+काकी	aunt	seed	noun	0		1	1	train	aunt	
+मामा	uncle	seed	noun	0		1	1	dev	uncle	
+हजुरबुबा	grandfather	seed	noun	0		1	1	train	grandfather	
+हजुरआमा	grandmother	seed	noun	0		1	1	test	grandmother	
+शिक्षिका	teacher	seed	noun	0		1	1	train	teacher	
+मजदुर	laborer	seed	noun	0		1	1	dev	laborer	
+व्यापारी	merchant	seed	noun	0		1	1	test	merchant	
+डाक्टर	physician	seed	noun	1		1	1	train	physician	
+पुलिस	police	seed	noun	1		1	1	train	police	
+मान्छे	man	seed	noun	0		1	1	train	man	
+मानिस	human	seed	noun	0		1	1	train	human	
+बालक	boy	seed	noun	0		1	1	test	boy	
+बालिका	girl	seed	noun	0		1	1	train	girl	
+महिला	woman	seed	noun	0		1	1	train	woman	
+पुरुष	man	seed	noun	0		1	1	train	man	
+बच्चा	baby	seed	noun	0		1	1	train	baby	
+जवान	youth	seed	noun	0		0	0	test	youth	exclude_train
+बुढा	old	seed	adjective	0		0	0	train	old	exclude_train
+कपाल	hair	seed	noun	0		1	1	train	hair	
+आँखा	eye	seed	noun	0		1	1	train	eye	
+घाँटी	neck	seed	noun	0		1	1	test	neck	
+काँध	shoulder	seed	noun	0		1	1	train	shoulder	
+खुट्टा	leg	seed	noun	0		1	1	train	leg	
+पाखुरा	arm	seed	noun	0		1	1	train	arm	
+नङ	nail	seed	noun	0		1	1	test	nail	
+पेट	stomach	seed	noun	0		1	1	train	stomach	
+पिठ्यूँ	back	seed	noun	0		1	1	test	back	
+मुटु	heart	seed	noun	0		1	1	train	heart	
+हड्डी	bone	seed	noun	0		1	1	train	bone	
+दिमाग	mind	seed	noun	0		1	1	dev	mind	
+रङ	colour	seed	name	0		1	1	train	colour	fixed from Colour
+निलो	blue	seed	adjective	0		1	1	test	blue	
+पहेंलो	yellow	seed	adjective	0		1	1	train	yellow	
+खैरो	brown	seed	adjective	0		1	1	train	brown	
+ठूलो	large	seed	adjective	0		1	1	test	large	
+सानो	small	seed	adjective	0		1	1	dev	small	
+लामो	long	seed	adjective	0		1	1	dev	long	
+छोटो	short	seed	adjective	0		1	1	train	short	
+अग्लो	tall	seed	adjective	0		1	1	train	tall	
+होचो	short	seed	adjective	0		1	1	train	short	
+गह्रौं	heavy	seed	adjective	0		1	1	train	heavy	
+हल्का	light	seed	adjective	0		1	1	train	light	
+पुरानो	old	seed	adjective	0		1	1	train	old	
+राम्रो	beautiful	seed	adjective	0		1	1	train	beautiful	
+नराम्रो	bad	seed	adjective	0		1	1	dev	bad	
+सुन्दर	beautiful	seed	adjective	0		1	1	train	beautiful	
+खराब	bad	seed	adjective	0		1	1	dev	bad	
+असल	good	seed	adjective	0		1	1	train	beautiful	
+तातो	warm	seed	adjective	0		1	1	train	warm	
+चिसो	cold	seed	adjective	0		1	1	test	winter	
+तीतो	bitter	seed	adjective	0		1	1	train	bitter	
+नुनिलो	salty	seed	adjective	0		1	1	train	salty	
+धेरै	much	seed	other	0		1	1	test	much	
+थोरै	few	seed	other	0		1	1	train	few	
+सबै	all	seed	other	0		1	1	train	all	
+कुनै	any	seed	other	0		1	1	train	any	
+केही	some	seed	other	0		1	1	train	some	
+हावा	air	seed	noun	0		1	1	test	air	
+माटो	earth	seed	noun	0		1	1	train	earth	
+चन्द्रमा	moon	seed	noun	0		1	1	train	moon	
+तारा	star	seed	noun	0		1	1	train	star	
+हावाहुरी	storm	seed	noun	0		1	1	train	storm	
+खोला	stream	seed	noun	0		1	1	test	stream	
+ताल	lake	seed	noun	0		1	1	train	lake	
+समुद्र	ocean	seed	noun	0		1	1	train	ocean	
+हिमाल	mountain	seed	noun	0		1	1	test	mountain	
+जंगल	forest	seed	noun	0		1	1	train	forest	
+बारी	field	seed	noun	0		1	1	train	farm	
+खेत	farm	seed	noun	0		1	1	train	farm	
+घर	home	seed	noun	0		1	1	test	home	
+छत	roof	seed	noun	0		1	1	train	roof	
+भर्याङ	stairs	seed	noun	0		1	1	train	stairs	
+सडक	street	seed	noun	0		1	1	train	highway	
+बाटो	path	seed	noun	0		1	1	train	highway	
+देश	nation	seed	noun	0		1	1	test	nation	
+अस्पताल	clinic	seed	noun	0		1	1	train	clinic	
+पसल	store	seed	noun	0		1	1	test	store	
+बजार	bazaar	seed	noun	0		1	1	train	bazaar	
+गुम्बा	monastery	seed	noun	0		1	1	train	monastery	
+मस्जिद	mosque	seed	noun	0		1	1	train	mosque	
+खाना	meal	seed	noun	0		1	1	train	meal	
+दाल	dal	seed	noun	0		1	1	dev	dal	
+तरकारी	vegetable	seed	noun	0		1	1	train	vegetable	
+दही	yogurt	seed	noun	0		1	1	train	yogurt	
+घिउ	ghee	seed	noun	0		1	1	train	ghee	
+आँप	mango	seed	noun	0		1	1	dev	mango	
+प्याज	onion	seed	noun	0		1	1	train	onion	
+लसुन	garlic	seed	noun	0		1	1	train	garlic	
+खुर्सानी	chili	seed	noun	0		1	1	train	chili	
+मकै	corn	seed	noun	0		1	1	train	corn	
+धान	paddy	seed	noun	0		1	1	train	paddy	
+कपडा	clothes	seed	noun	0		1	1	dev	clothes	
+जुत्ता	shoe	seed	noun	0		1	1	train	shoe	
+टोपी	hat	seed	noun	0		1	1	test	hat	
+झोला	sack	seed	noun	0		1	1	test	sack	
+कापी	notebook	seed	noun	1		1	1	train	notebook	
+टेबल	desk	seed	noun	1		1	1	train	desk	
+कुर्सी	chair	seed	noun	0		1	1	test	chair	
+ओछ्यान	bed	seed	noun	0		1	1	train	bed	
+ऐना	mirror	seed	noun	0		1	1	train	mirror	
+घडी	clock	seed	noun	0		1	1	test	clock	
+चाबी	key	seed	noun	0		1	1	train	key	
+ताला	padlock	seed	noun	0		1	1	test	padlock	
+गाडी	car	seed	noun	0		1	1	train	car	
+बस	bus	seed	noun	1		1	1	train	bus	
+मोटरसाइकल	motorcycle	seed	noun	1		1	1	train	motorcycle	
+साइकल	cycle	seed	noun	1		1	1	test	cycle	
+रेल	railway	seed	noun	1		1	1	dev	railway	
+विमान	airplane	seed	noun	0		1	1	dev	airplane	
+सडक	highway	seed	noun	0		1	1	train	highway	
+पैसा	cash	seed	noun	0		1	1	test	cash	
+रुपैयाँ	rupee	seed	noun	0		1	1	dev	rupee	
+सुन	gold	seed	noun	0		1	1	train	gold	
+कोइला	coal	seed	noun	0		1	1	test	coal	
+ढुंगा	rock	seed	noun	0		1	1	train	rock	
+बिरालो	cat	seed	noun	0		1	1	train	cat	
+कुखुरा	hen	seed	noun	0		1	1	train	hen	
+सिंह	lion	seed	noun	0		0	0	train	lion	exclude_train
+कीरा	insect	seed	noun	0		1	1	train	insect	
+एक	one	seed	number	0		1	1	test	one	
+दस	ten	seed	number	0		1	1	dev	ten	
+बीस	twenty	seed	number	0		1	1	train	twenty	
+तीस	thirty	seed	number	0		1	1	train	thirty	
+पचास	fifty	seed	number	0		1	1	test	fifty	
+अर्ब	billion	seed	number	0		1	1	dev	billion	
+दोस्रो	second	seed	number	0		1	1	train	second	
+आज	today	seed	other	0		1	1	train	today	
+भोलि	tomorrow	seed	other	0		1	1	dev	tomorrow	
+बिहान	morning	seed	other	0		1	1	test	morning	
+दिउँसो	afternoon	seed	other	0		1	1	train	afternoon	
+राति	night	seed	other	0		1	1	train	night	
+मिनेट	minute	seed	noun	1		1	1	train	minute	
+सेकेन्ड	second	seed	number	1		1	1	train	second	
+जाडो	winter	seed	noun	0		1	1	test	winter	
+गर्मी	summer	seed	noun	0		1	1	train	summer	
+वसन्त	spring	seed	noun	0		0	0	train	spring	exclude_train
+शरद	autumn	seed	noun	0		0	0	train	autumn	exclude_train
+गर्न	do	verb	verb_inf	0		1	1	train	do	
+गर्यो	did	verb	verb_past	0		1	1	train	did	
+जान	go	verb	verb_inf	0		1	1	test	go	
+गयो	went	verb	verb_past	0		1	1	train	went	
+आउन	come	verb	verb_inf	0		1	1	train	come	
+आयो	came	verb	verb_past	0		1	1	train	came	
+खान	eat	verb	verb_inf	0		1	1	test	eat	
+खायो	ate	verb	verb_past	0		1	1	train	ate	
+दियो	gave	verb	verb_past	0		1	1	train	gave	
+लिन	take	verb	verb_inf	0		1	1	train	take	
+लियो	took	verb	verb_past	0		1	1	train	took	
+भन्न	say	verb	verb_inf	0		1	1	train	say	
+भन्यो	said	verb	verb_past	0		1	1	train	said	
+देख्न	see	verb	verb_inf	0		1	1	train	see	
+देख्यो	saw	verb	verb_past	0		1	1	train	saw	
+हेर्न	watch	verb	verb_inf	0		1	1	test	clock	
+हेर्यो	watched	verb	verb_past	0		1	1	train	watched	
+बस्न	sit	verb	verb_inf	0		1	1	train	sit	
+बस्यो	sat	verb	verb_past	0		1	1	dev	sat	
+पढ्न	read	verb	verb_inf	0		1	1	train	read	
+पढ्यो	read	verb	verb_past	0		1	1	train	read	
+लेख्न	write	verb	verb_inf	0		1	1	test	write	
+लेख्यो	wrote	verb	verb_past	0		1	1	train	wrote	
+सुन्न	hear	verb	verb_inf	0		1	1	dev	hear	
+सुन्यो	heard	verb	verb_past	0		1	1	test	heard	
+बोल्न	speak	verb	verb_inf	0		1	1	dev	speak	
+बोल्यो	spoke	verb	verb_past	0		1	1	train	spoke	
+खेल्न	play	verb	verb_inf	0		1	1	train	play	
+खेल्यो	played	verb	verb_past	0		1	1	dev	played	
+किन्न	buy	verb	verb_inf	0		1	1	train	buy	
+किन्यो	bought	verb	verb_past	0		1	1	train	bought	
+बेच्न	sell	verb	verb_inf	0		1	1	train	sell	
+बेच्यो	sold	verb	verb_past	0		1	1	train	sold	
+मार्न	kill	verb	verb_inf	0		1	1	test	kill	
+मार्यो	killed	verb	verb_past	0		1	1	test	killed	
+पाउन	get	verb	verb_inf	0		1	1	dev	get	
+पायो	got	verb	verb_past	0		1	1	test	got	
+हुन	be	verb	verb_inf	0		1	1	dev	be	
+भयो	became	verb	verb_past	0		1	1	test	became	
+उठ्न	rise	verb	verb_inf	0		1	1	train	rise	
+उठ्यो	rose	verb	verb_past	0		1	1	train	rose	
+झर्न	fall	verb	verb_inf	0		1	1	dev	fall	
+झर्यो	fell	verb	verb_past	0		1	1	train	fell	
+मर्न	die	verb	verb_inf	0		1	1	train	die	
+मर्यो	died	verb	verb_past	0		1	1	dev	died	
+बाँच्न	live	verb	verb_inf	0		1	1	train	live	
+बाँच्यो	lived	verb	verb_past	0		1	1	train	lived	
+सुत्न	sleep	verb	verb_inf	0		1	1	train	sleep	
+सुत्यो	slept	verb	verb_past	0		1	1	train	slept	
+खोल्न	open	verb	verb_inf	0		1	1	test	open	
+खोल्यो	opened	verb	verb_past	0		1	1	train	opened	
+ल्याउन	bring	verb	verb_inf	0		1	1	test	bring	
+ल्यायो	brought	verb	verb_past	0		1	1	train	brought	
+पठाउन	send	verb	verb_inf	0		1	1	train	send	
+पठायो	sent	verb	verb_past	0		1	1	train	sent	
+बोलाउन	call	verb	verb_inf	0		1	1	dev	call	
+बोलायो	called	verb	verb_past	0		1	1	dev	called	
+सोध्न	ask	verb	verb_inf	0		1	1	train	ask	
+सोध्यो	asked	verb	verb_past	0		1	1	train	asked	
+सिक्न	learn	verb	verb_inf	0		1	1	train	learn	
+सिक्यो	learned	verb	verb_past	0		1	1	train	learned	
+जित्न	win	verb	verb_inf	0		1	1	train	win	
+जित्यो	won	verb	verb_past	0		1	1	test	won	
+हार्न	lose	verb	verb_inf	0		1	1	train	lose	
+हार्यो	lost	verb	verb_past	0		1	1	train	lost	
+बनाउन	make	verb	verb_inf	0		1	1	train	make	
+बनायो	made	verb	verb_past	0		1	1	train	made	
+हिँड्न	walk	verb	verb_inf	0		1	1	train	walk	
+हिँड्यो	walked	verb	verb_past	0		1	1	train	walked	
+दौड्न	run	verb	verb_inf	0		1	1	train	run	
+दौड्यो	ran	verb	verb_past	0		1	1	train	ran	
+उड्न	fly	verb	verb_inf	0		1	1	train	fly	
+उड्यो	flew	verb	verb_past	0		1	1	train	flew	
+पिउन	drink	verb	verb_inf	0		1	1	dev	drink	
+पियो	drank	verb	verb_past	0		1	1	train	drank	
+तिर्न	pay	verb	verb_inf	0		1	1	train	pay	
+तिर्यो	paid	verb	verb_past	0		1	1	train	paid	
+भेट्न	meet	verb	verb_inf	0		1	1	test	meet	
+भेट्यो	met	verb	verb_past	0		1	1	dev	met	
+राख्न	keep	verb	verb_inf	0		1	1	dev	keep	
+राख्यो	kept	verb	verb_past	0		1	1	train	kept	
+सोच्न	think	verb	verb_inf	0		1	1	train	think	
+सोच्यो	thought	verb	verb_past	0		1	1	train	thought	
+बुझ्न	understand	verb	verb_inf	0		1	1	test	understand	
+बुझ्यो	understood	verb	verb_past	0		1	1	train	understood	
+भाँच्न	break	verb	verb_inf	0		1	1	test	break	
+भाँच्यो	broke	verb	verb_past	0		1	1	dev	broke	
+काट्न	cut	verb	verb_inf	0		1	1	train	cut	
+काट्यो	cut	verb	verb_past	0		1	1	train	cut	
+समात्न	catch	verb	verb_inf	0		1	1	dev	catch	
+समात्यो	caught	verb	verb_past	0		1	1	train	caught	
+फाल्न	throw	verb	verb_inf	0		1	1	train	throw	
+फाल्यो	threw	verb	verb_past	0		1	1	train	threw	
+तान्न	pull	verb	verb_inf	0		1	1	train	pull	
+तान्यो	pulled	verb	verb_past	0		1	1	train	pulled	
+पर्खन	wait	verb	verb_inf	0		1	1	train	wait	
+रहन	remain	verb	verb_inf	0		1	1	train	remain	
+रह्यो	remained	verb	verb_past	0		1	1	train	remained	
+फर्कन	return	verb	verb_inf	0		1	1	train	return	
+फर्कियो	returned	verb	verb_past	0		1	1	train	returned	
+पुग्न	reach	verb	verb_inf	0		1	1	test	reach	
+पुग्यो	reached	verb	verb_past	0		1	1	train	reached	
+हाँस्न	laugh	verb	verb_inf	0		1	1	train	laugh	
+हाँस्यो	laughed	verb	verb_past	0		1	1	train	laughed	
+रुन	cry	verb	verb_inf	0		1	1	train	cry	
+रोयो	cried	verb	verb_past	0		1	1	train	cried	
+गाउन	sing	verb	verb_inf	0		1	1	test	sing	
+गायो	sang	verb	verb_past	0		1	1	train	sang	
+नाच्न	dance	verb	verb_inf	0		1	1	dev	dance	
+नाच्यो	danced	verb	verb_past	0		1	1	dev	danced	
+लड्न	fight	verb	verb_inf	0		1	1	train	fight	
+लड्यो	fought	verb	verb_past	0		1	1	train	fought	
+बढ्न	increase	verb	verb_inf	0		1	1	train	increase	
+बढ्यो	increased	verb	verb_past	0		1	1	train	increased	
+अब	now	pilot	pilot	0	h	1	1	train	now	ok
+उपलब्ध	available	pilot	pilot	0	h	1	1	dev	available	ok
+अन्य	other	pilot	pilot	0	h	1	1	dev	other	ok
+जस्तै	like	pilot	pilot	0	m	1	1	train	like	ok
+स्वीकृति	approval	pilot	pilot	0	h	1	1	train	approval	ok
+आधार	basis	pilot	pilot	0	h	1	1	train	basis	ok
+मुलुक	country	pilot	pilot	0	h	1	1	test	nation	ok
+आवश्यक	necessary	pilot	pilot	0	h	1	1	train	necessary	ok
+करिब	approximately	pilot	pilot	0	h	1	1	train	approximately	ok
+गोल	goal	pilot	pilot	0	h	1	1	test	goal	ok
+अध्ययन	study	pilot	pilot	0	h	1	1	train	study	ok
+त्यहाँ	there	pilot	pilot	0	h	1	1	test	there	ok
+ऐन	act	pilot	pilot	0	m	1	1	train	act	ok
+यस्ता	such	pilot	pilot	0	m	1	1	train	such	ok
+प्रतिवेदन	report	pilot	pilot	0	h	1	1	train	report	ok
+लिग	league	pilot	pilot	0	m	1	1	train	league	ok
+आगामी	upcoming	pilot	pilot	0	h	1	1	train	upcoming	ok
+तस्बिर	picture	pilot	pilot	0	h	1	1	train	picture	ok
+पीडित	victim	pilot	pilot	0	h	1	1	train	victim	ok
+समन्वय	coordination	pilot	pilot	0	h	1	1	train	coordination	ok
+सिफारिस	recommendation	pilot	pilot	0	h	1	1	train	recommendation	ok
+उपाधि	title	pilot	pilot	0	m	1	1	train	title	ok
+आवश्यकता	need	pilot	pilot	0	h	1	1	train	need	ok
+जोखिम	risk	pilot	pilot	0	h	1	1	train	risk	ok
+परीक्षण	test	pilot	pilot	0	h	1	1	train	test	ok
+कोही	someone	pilot	pilot	0	h	1	1	train	someone	ok
+प्रतिनिधि	representative	pilot	pilot	0	h	1	1	train	representative	ok
+राजस्व	revenue	pilot	pilot	0	h	1	1	train	revenue	ok
+प्रभावकारी	effective	pilot	pilot	0	h	1	1	train	effective	ok
+संलग्न	involved	pilot	pilot	0	m	1	1	train	involved	ok
+अन्तर्गत	under	pilot	pilot	0	m	1	1	train	under	ok
+पारित	passed	pilot	pilot	0	h	1	1	train	passed	ok
+व्यवहार	behavior	pilot	pilot	0	h	1	1	train	behavior	ok
+संयोजक	coordinator	pilot	pilot	0	h	1	1	dev	coordinator	ok
+योगदान	contribution	pilot	pilot	0	h	1	1	train	contribution	ok
+बहस	debate	pilot	pilot	0	h	1	1	train	debate	ok
+या	or	pilot	pilot	0	h	1	1	dev	or	ok
+छानबिन	investigation	pilot	pilot	0	h	1	1	test	investigation	ok
+अपराध	crime	pilot	pilot	0	h	1	1	dev	crime	ok
+समान	equal	pilot	pilot	0	h	1	1	train	equal	ok
+पहिरो	landslide	pilot	pilot	0	h	1	1	dev	landslide	ok
+प्रतिष्ठान	institution	pilot	pilot	0	m	1	1	train	institution	ok
+उद्घाटन	inauguration	pilot	pilot	0	h	1	1	test	inauguration	ok
+राजमार्ग	highway	pilot	pilot	0	h	1	1	train	highway	ok
+जनकपुर	Janakpur	pilot	pilot	0	h	1	1	test	janakpur	ok
+मन्त्रिपरिषद्	cabinet	pilot	pilot	0	h	1	1	train	cabinet	ok
+प्रतिबद्धता	commitment	pilot	pilot	0	h	1	1	train	commitment	ok
+उपयुक्त	suitable	pilot	pilot	0	h	1	1	train	suitable	ok
+आधारित	based	pilot	pilot	0	h	1	1	train	based	ok
+चिन्ता	concern	pilot	pilot	0	h	1	1	test	concern	ok
+फाइदा	benefit	pilot	pilot	0	h	1	1	dev	benefit	ok
+अवार्ड	award	pilot	pilot	0	h	1	1	train	award	ok
+थुप्रै	many	pilot	pilot	0	h	1	1	test	much	ok
+नतिजा	result	pilot	pilot	0	h	1	1	train	result	ok
+उपस्थिति	presence	pilot	pilot	0	h	1	1	train	presence	ok
+महसुस	feel	pilot	pilot	0	m	1	1	dev	feel	ok
+शेयर	share	pilot	pilot	0	h	1	1	train	share	ok
+वीरगन्ज	Birgunj	pilot	pilot	0	h	1	1	train	birgunj	ok
+छुट्टै	separate	pilot	pilot	0	h	1	1	train	separate	ok
+दुबै	both	pilot	pilot	0	h	1	1	dev	both	ok
+लाभ	benefit	pilot	pilot	0	h	1	1	dev	benefit	ok
+मञ्च	stage	pilot	pilot	0	h	1	1	train	stage	ok
+सचेत	aware	pilot	pilot	0	h	1	1	test	aware	ok
+खाद्य	food	pilot	pilot	0	h	1	1	train	meal	ok
+नमुना	sample	pilot	pilot	0	h	1	1	train	sample	ok
+इन्धन	fuel	pilot	pilot	0	h	1	1	dev	fuel	ok
+प्रमाणपत्र	certificate	pilot	pilot	0	h	1	1	train	certificate	ok
+छोराछोरी	children	pilot	pilot	0	h	1	1	dev	children	ok
+अवरुद्ध	blocked	pilot	pilot	0	h	1	1	train	blocked	ok
+निधन	demise	pilot	pilot	0	h	1	1	train	demise	ok
+चयन	selection	pilot	pilot	0	h	1	1	train	selection	ok
+जिम्मेवार	responsible	pilot	pilot	0	h	1	1	train	responsible	ok
+विकसित	developed	pilot	pilot	0	h	1	1	test	developed	ok
+बार्सिलोना	Barcelona	pilot	pilot	0	h	1	1	dev	barcelona	ok
+सामना	confrontation	pilot	pilot	0	m	1	1	train	confrontation	ok
+पार्क	park	pilot	pilot	0	h	1	1	train	park	ok
+स्थगित	postponed	pilot	pilot	0	h	1	1	train	postponed	ok
+गल्ती	mistake	pilot	pilot	0	h	1	1	test	mistake	ok
+मद्दत	help	pilot	pilot	0	h	1	1	test	help	ok
+शक्तिशाली	powerful	pilot	pilot	0	h	1	1	train	powerful	ok
+हिस्सा	portion	pilot	pilot	0	m	1	1	train	portion	ok
+रेकर्ड	record	pilot	pilot	0	h	1	1	dev	record	ok
+शिविर	camp	pilot	pilot	0	h	1	1	train	camp	ok
+प्रस्ट	clear	pilot	pilot	0	h	1	1	train	clear	ok
+व्याख्या	explanation	pilot	pilot	0	h	1	1	dev	explanation	ok
+आकर्षक	attractive	pilot	pilot	0	h	1	1	train	attractive	ok
+विशेषज्ञ	expert	pilot	pilot	0	h	1	1	train	expert	ok
+अत्यन्त	extremely	pilot	pilot	0	h	1	1	train	extremely	ok
+आरोहण	climbing	pilot	pilot	0	h	1	1	test	climbing	ok
+अन्योल	confusion	pilot	pilot	0	h	1	1	train	confusion	ok
+धेरैजसो	most	pilot	pilot	0	m	1	1	train	most	ok
+जनजाति	tribe	pilot	pilot	0	m	1	1	dev	tribe	ok
+बरामद	recovered	pilot	pilot	0	h	1	1	train	recovered	ok
+स्तरोन्नति	upgrade	pilot	pilot	0	h	1	1	train	upgrade	ok
+विस्थापित	displaced	pilot	pilot	0	h	1	1	train	displaced	ok
+प्राध्यापक	professor	pilot	pilot	0	h	1	1	train	professor	ok
+स्वाभाविक	natural	pilot	pilot	0	h	1	1	train	natural	ok
+उखु	sugarcane	pilot	pilot	0	h	1	1	train	sugarcane	ok
+जटिल	complex	pilot	pilot	0	h	1	1	train	complex	ok
+उत्पादित	produced	pilot	pilot	0	h	1	1	test	produced	ok
+निजामती	civil	pilot	pilot	0	m	1	1	train	civil	ok
+सहजै	easily	pilot	pilot	0	m	1	1	test	easily	ok
+मध्य	central	pilot	pilot	0	h	1	1	train	central	fix
+जग	foundation	pilot	pilot	0	h	1	1	train	foundation	ok
+समाप्त	finished	pilot	pilot	0	h	1	1	dev	finished	ok
+अस्वीकार	rejection	pilot	pilot	0	h	1	1	train	rejection	ok
+सट्टा	instead	pilot	pilot	0	h	1	1	train	instead	ok
+फिट	feet	pilot	pilot	0	h	1	1	train	feet	fix
+उल्लेख्य	notable	pilot	pilot	0	h	1	1	dev	notable	ok
+ढिला	late	pilot	pilot	0	h	1	1	train	late	ok
+अधिकतम	maximum	pilot	pilot	0	h	1	1	train	maximum	ok
+ज्येष्ठ	senior	pilot	pilot	0	m	1	1	train	senior	ok
+अफिस	office	pilot	pilot	0	h	1	1	train	office	ok
+अन्तशुल्क	excise	pilot	pilot	0	h	1	1	train	excise	fix
+स्वच्छ	clean	pilot	pilot	0	h	1	1	dev	clean	ok
+बुँदा	point	pilot	pilot	0	h	1	1	train	point	ok
+म्युजिक	music	pilot	pilot	0	h	1	1	train	music	ok
+संगठित	organized	pilot	pilot	0	h	1	1	train	organized	ok
+सरल	simple	pilot	pilot	0	h	1	1	dev	simple	ok
+कोटा	quota	pilot	pilot	0	h	1	1	train	quota	ok
+सिकाइ	learning	pilot	pilot	0	h	1	1	train	learning	ok
+सम्भावित	possible	pilot	pilot	0	h	1	1	train	possible	ok
+जानकार	informed	pilot	pilot	0	m	1	1	train	informed	ok
+परिचित	familiar	pilot	pilot	0	h	1	1	train	familiar	ok
+ठुलो	big	pilot	pilot	0	h	1	1	test	large	ok
+खेर	waste	pilot	pilot	0	h	1	1	test	waste	ok
+छनौट	selection	pilot	pilot	0	h	1	1	train	selection	ok
+सामेल	included	pilot	pilot	0	h	1	1	test	included	ok
+सुचारु	smooth	pilot	pilot	0	h	1	1	train	smooth	ok
+बाधा	obstacle	pilot	pilot	0	h	1	1	train	obstacle	ok
+क्याम्प	camp	pilot	pilot	0	h	1	1	train	camp	ok
+शान्त	calm	pilot	pilot	0	h	1	1	train	calm	ok
+निषेध	prohibition	pilot	pilot	0	h	1	1	dev	prohibition	ok
+सहारा	support	pilot	pilot	0	h	1	1	train	support	ok
+तीव्रता	intensity	pilot	pilot	0	h	1	1	train	intensity	ok
+उत्तम	best	pilot	pilot	0	h	1	1	test	best	ok
+आदानप्रदान	exchange	pilot	pilot	0	h	1	1	dev	exchange	ok
+अत्यावश्यक	essential	pilot	pilot	0	h	1	1	dev	essential	ok
+शरणार्थी	refugee	pilot	pilot	0	h	1	1	train	refugee	ok
+मिल	mill	pilot	pilot	0	h	1	1	test	mill	ok
+सुख	happiness	pilot	pilot	0	h	1	1	train	happiness	ok
+अधिक	more	pilot	pilot	0	h	1	1	train	more	ok
+तेक्वान्दो	taekwondo	pilot	pilot	0	h	1	1	test	taekwondo	ok
+काण्ड	scandal	pilot	pilot	0	m	1	1	train	scandal	ok
+म्याराथन	marathon	pilot	pilot	0	h	1	1	test	marathon	ok
+गोलकिपर	goalkeeper	pilot	pilot	0	h	1	1	dev	goalkeeper	ok
+बचाउ	defense	pilot	pilot	0	h	1	1	train	defense	fix_weak
+पाठ्यपुस्तक	textbook	pilot	pilot	0	h	1	1	train	textbook	ok
+पलायन	emigration	pilot	pilot	0	m	1	1	dev	emigration	fix
+ज्ञापनपत्र	memorandum	pilot	pilot	0	h	1	1	train	memorandum	ok
+तापनि	although	pilot	pilot	0	h	1	1	train	although	ok
+विश्वस्त	confident	pilot	pilot	0	m	1	1	test	confident	fix
+कोसिस	attempt	pilot	pilot	0	h	1	1	train	attempt	ok
+अनुमतिपत्र	permit	pilot	pilot	0	h	1	1	train	permit	ok
+उजागर	exposed	pilot	pilot	0	m	1	1	dev	exposed	ok
+फेल	failed	pilot	pilot	0	m	1	1	train	failed	ok
+सुदृढ	strong	pilot	pilot	0	m	1	1	test	strong	ok
+उन्नत	advanced	pilot	pilot	0	h	1	1	train	advanced	ok
+गाँजा	cannabis	pilot	pilot	0	h	1	1	train	cannabis	ok
+अवश्य	certainly	pilot	pilot	0	h	1	1	train	certainly	ok
+सम्मिलित	included	pilot	pilot	0	m	1	1	test	included	ok
+फोहर	garbage	pilot	pilot	0	h	1	1	train	garbage	ok
+तुरुन्तै	immediately	pilot	pilot	0	h	1	1	train	immediately	ok
+आँट	courage	pilot	pilot	0	h	1	1	train	courage	ok
+सुक्खा	dry	pilot	pilot	0	h	1	1	train	dry	ok
+परिभाषा	definition	pilot	pilot	0	h	1	1	train	definition	ok
+बखत	time	pilot	pilot	0	m	1	1	train	time	ok
+फुटसल	futsal	pilot	pilot	0	h	1	1	dev	futsal	ok
+बहिष्कार	boycott	pilot	pilot	0	h	1	1	train	boycott	ok
+संयोग	coincidence	pilot	pilot	0	h	1	1	train	coincidence	ok
+एकाइ	unit	pilot	pilot	0	h	1	1	test	unit	ok
+अन्ततः	finally	pilot	pilot	0	h	1	1	train	finally	ok
+थाइल्याण्ड	Thailand	pilot	pilot	0	h	1	1	train	thailand	ok
+स्वायत्त	autonomous	pilot	pilot	0	h	1	1	dev	autonomous	ok
+प्राज्ञिक	academic	pilot	pilot	0	h	1	1	train	academic	ok
+हिम्मत	courage	pilot	pilot	0	h	1	1	train	courage	ok
+उन्नति	progress	pilot	pilot	0	h	1	1	train	progress	ok
+भुइँ	floor	pilot	pilot	0	h	1	1	train	floor	ok
+अर्गानिक	organic	pilot	pilot	0	h	1	1	train	organic	ok
+हिट	hit	pilot	pilot	0	h	1	1	train	hit	ok
+बगान	plantation	pilot	pilot	0	h	1	1	dev	plantation	fix
+बीबीसी	BBC	pilot	pilot	0	h	1	1	train	bbc	ok
+एक्सन	action	pilot	pilot	0	h	1	1	train	action	ok
+महान्	great	pilot	pilot	0	h	1	1	train	great	ok
+कूटनीति	diplomacy	pilot	pilot	0	h	1	1	train	diplomacy	ok
+कुना	corner	pilot	pilot	0	h	1	1	test	corner	ok
+वर्णन	description	pilot	pilot	0	h	1	1	dev	description	ok
+जुलुस	procession	pilot	pilot	0	h	1	1	train	procession	ok
+व्यंग्य	satire	pilot	pilot	0	h	1	1	train	satire	ok
+आगजनी	arson	pilot	pilot	0	h	1	1	train	arson	ok
+श्रृंखला	series	pilot	pilot	0	h	1	1	train	series	ok
+लडाकु	fighter	pilot	pilot	0	h	1	1	test	fighter	ok
+ह्रास	decline	pilot	pilot	0	h	1	1	train	decline	ok
+होटेल	hotel	pilot	pilot	0	h	1	1	train	hotel	ok
+प्रतिवादी	defendant	pilot	pilot	0	h	1	1	train	defendant	ok
+बेरोजगारी	unemployment	pilot	pilot	0	h	1	1	train	unemployment	ok
+संकल्प	pledge	pilot	pilot	0	h	1	1	test	pledge	fix
+दौरान	during	pilot	pilot	0	h	1	1	dev	during	ok
+भरोसा	trust	pilot	pilot	0	h	1	1	test	trust	ok
+उल्लेखित	mentioned	pilot	pilot	0	h	1	1	train	mentioned	ok
+सदा	always	pilot	pilot	0	h	1	1	train	always	ok
+बाँडफाँट	distribution	pilot	pilot	0	h	1	1	train	distribution	ok
+मनोवैज्ञानिक	psychological	pilot	pilot	0	h	1	1	train	psychological	ok
+लेखापरीक्षण	audit	pilot	pilot	0	h	1	1	test	audit	ok
+बेथिति	anomaly	pilot	pilot	0	m	1	1	test	anomaly	ok
+वैधानिक	legal	pilot	pilot	0	h	1	1	train	legal	ok
+संकलित	collected	pilot	pilot	0	h	1	1	train	collected	ok
+राष्ट्रहरू	nations	pilot	pilot	0	m	1	1	train	nations	ok
+शुभारम्भ	launch	pilot	pilot	0	h	1	1	train	launch	ok
+पल	moment	pilot	pilot	0	h	1	1	train	moment	ok
+घातक	deadly	pilot	pilot	0	h	1	1	dev	deadly	ok
+हुरी	storm	pilot	pilot	0	h	1	1	train	storm	ok
+धितो	collateral	pilot	pilot	0	h	1	1	train	collateral	ok
+मूलधार	mainstream	pilot	pilot	0	h	1	1	train	mainstream	ok
+उदार	liberal	pilot	pilot	0	h	1	1	train	liberal	ok
+बडो	very	pilot	pilot	0	m	1	1	train	very	ok
+वर्षायाम	monsoon	pilot	pilot	0	m	1	1	train	monsoon	ok
+उन्मुक्ति	impunity	pilot	pilot	0	h	1	1	train	impunity	ok
+निश्चय	surely	pilot	pilot	0	m	1	1	train	surely	fix
+गोल्डेन	golden	pilot	pilot	0	h	1	1	train	golden	ok
+बोर्डिङ	boarding	pilot	pilot	0	h	1	1	test	boarding	ok
+ट्र्याक	track	pilot	pilot	0	h	1	1	train	track	ok
+आजभोलि	nowadays	pilot	pilot	0	h	1	1	train	nowadays	ok
+बासस्थान	habitat	pilot	pilot	0	h	1	1	train	habitat	ok
+डिन	dean	pilot	pilot	0	h	1	1	test	dean	ok
+कन्सर्ट	concert	pilot	pilot	0	h	1	1	train	concert	ok
+बिहीवार	Thursday	pilot	pilot	0	h	1	1	train	thursday	ok
+धमिलो	murky	pilot	pilot	0	m	1	1	test	murky	fix
+थोक	wholesale	pilot	pilot	0	h	1	1	train	wholesale	ok
+अक्सन	auction	pilot	pilot	0	h	1	1	train	auction	ok
+मनोमानी	arbitrary	pilot	pilot	0	m	1	1	train	arbitrary	ok
+वर्चस्व	dominance	pilot	pilot	0	h	1	1	dev	dominance	ok
+अनुपस्थित	absent	pilot	pilot	0	h	1	1	train	absent	ok
+समकक्षी	counterpart	pilot	pilot	0	h	1	1	train	counterpart	ok
+प्यानल	panel	pilot	pilot	0	h	1	1	dev	panel	ok
+खण्डन	refutation	pilot	pilot	0	m	1	1	train	refutation	ok
+हानिकारक	harmful	pilot	pilot	0	h	1	1	train	harmful	ok
+स्क्रिन	screen	pilot	pilot	0	h	1	1	dev	screen	ok
+स्ट्राइकर	striker	pilot	pilot	0	h	1	1	test	striker	ok
+नेशनल	national	pilot	pilot	0	h	1	1	train	national	ok
+लोड	load	pilot	pilot	0	h	1	1	dev	load	ok
+उत्पीडन	oppression	pilot	pilot	0	h	1	1	test	oppression	ok
+सबस्टेसन	substation	pilot	pilot	0	h	1	1	train	substation	ok
+सकस	hardship	pilot	pilot	0	m	1	1	train	hardship	ok
+पुननिर्माण	reconstruction	pilot	pilot	0	h	1	1	train	reconstruction	ok
+विश्राम	rest	pilot	pilot	0	h	1	1	dev	rest	ok
+प्रजनन	reproduction	pilot	pilot	0	h	1	1	dev	reproduction	ok
+मिठो	sweet	pilot	pilot	0	h	1	1	train	sweet	ok
+निष्कासन	issuance	pilot	pilot	0	h	1	1	dev	issuance	fix
+अशक्त	weak	pilot	pilot	0	h	1	1	dev	weak	ok
+पूर्वानुमान	forecast	pilot	pilot	0	h	1	1	train	forecast	ok
+परिचालित	mobilized	pilot	pilot	0	h	1	1	test	mobilized	ok
+किर्ते	forged	pilot	pilot	0	h	1	1	train	forged	ok
+माझ	among	pilot	pilot	0	m	1	1	dev	among	ok
+चिठी	letter	pilot	pilot	0	h	1	1	train	letter	ok
+महँगा	expensive	pilot	pilot	0	h	1	1	dev	expensive	ok
+सोसल	social	pilot	pilot	0	h	1	1	train	social	ok
+यथावत्	unchanged	pilot	pilot	0	m	1	1	train	unchanged	ok
+रुसी	Russian	pilot	pilot	0	h	1	1	train	russian	ok
+निरीह	helpless	pilot	pilot	0	m	1	1	train	helpless	ok
+नियन्त्रित	controlled	pilot	pilot	0	h	1	1	train	controlled	ok
+उपलब्धी	achievement	pilot	pilot	0	h	1	1	test	achievement	ok
+टीभी	TV	pilot	pilot	0	h	1	1	train	tv	ok
+कथन	statement	pilot	pilot	0	h	1	1	dev	statement	ok
+प्रदर्शनकारी	protester	pilot	pilot	0	h	1	1	train	protester	ok
+आकृति	shape	pilot	pilot	0	h	1	1	train	shape	ok
+मन्त्र	mantra	pilot	pilot	0	h	1	1	train	mantra	ok
+संचालक	operator	pilot	pilot	0	m	1	1	train	operator	ok
+परिवर्तित	changed	pilot	pilot	0	h	1	1	train	changed	ok
+एफएम	FM	pilot	pilot	0	h	1	1	test	fm	ok
+स्वयंसेवक	volunteer	pilot	pilot	0	h	1	1	train	volunteer	ok
+समावेशिता	inclusion	pilot	pilot	0	h	1	1	train	inclusion	ok
+मान	honor	pilot	pilot	0	m	1	1	train	honor	fix
+अर्थशास्त्र	economics	pilot	pilot	0	h	1	1	test	economics	ok
+खल्ती	pocket	pilot	pilot	0	h	1	1	test	pocket	ok
+बहुउद्देश्यीय	multipurpose	pilot	pilot	0	h	1	1	train	multipurpose	ok
+स्तब्ध	stunned	pilot	pilot	0	h	1	1	train	stunned	ok
+पोस्टमार्टम	postmortem	pilot	pilot	0	h	1	1	test	postmortem	ok
+मास्टर	master	pilot	pilot	0	h	1	1	dev	master	ok
+त्रसित	terrified	pilot	pilot	0	h	1	1	test	terrified	ok
+आँकलन	estimate	pilot	pilot	0	h	1	1	train	estimate	ok
+आमन्त्रण	invitation	pilot	pilot	0	h	1	1	train	invitation	ok
+न्यायोचित	justified	pilot	pilot	0	m	1	1	train	justified	ok
+हावापानी	climate	pilot	pilot	0	h	1	1	train	climate	ok
+दम्भ	arrogance	pilot	pilot	0	h	1	1	train	arrogance	ok
+विखण्डन	fragmentation	pilot	pilot	0	h	1	1	train	fragmentation	ok
+उच्चारण	pronunciation	pilot	pilot	0	h	1	1	train	pronunciation	ok
+सर्च	search	pilot	pilot	0	h	1	1	train	search	ok
+कलर	color	pilot	pilot	0	h	1	1	train	color	ok
+हजारौँ	thousands	pilot	pilot	0	h	1	1	train	thousands	ok
+भर्सेस	versus	pilot	pilot	0	h	1	1	train	versus	ok
+कभर	cover	pilot	pilot	0	h	1	1	train	cover	ok
+व्यथा	agony	pilot	pilot	0	m	1	1	train	agony	ok
+स्थगन	postponement	pilot	pilot	0	h	1	1	test	postponement	ok
+अङ्ग	organ	pilot	pilot	0	m	1	1	test	organ	ok
+प्रस्तावना	preamble	pilot	pilot	0	h	1	1	train	preamble	fix
+चिनजान	acquaintance	pilot	pilot	0	h	1	1	train	acquaintance	ok
+सादा	plain	pilot	pilot	0	h	1	1	train	plain	ok
+असहाय	helpless	pilot	pilot	0	h	1	1	train	helpless	ok
+अनुत्तरित	unanswered	pilot	pilot	0	h	1	1	train	unanswered	ok
+आश्वस्त	reassured	pilot	pilot	0	h	1	1	train	reassured	ok
+इंग्ल्याण्ड	England	pilot	pilot	0	h	1	1	train	england	ok
+घोटाला	scam	pilot	pilot	0	h	1	1	train	scam	ok
+कपास	cotton	pilot	pilot	0	h	1	1	train	cotton	ok
+अधुरो	incomplete	pilot	pilot	0	h	1	1	train	incomplete	ok
+अनुकुल	favorable	pilot	pilot	0	h	1	1	train	favorable	ok
+कुण्ठित	frustrated	pilot	pilot	0	m	1	1	train	frustrated	ok
+कुपोषण	malnutrition	pilot	pilot	0	h	1	1	test	malnutrition	ok
+पिलर	pillar	pilot	pilot	0	h	1	1	train	pillar	ok
+गिद्ध	vulture	pilot	pilot	0	h	1	1	dev	vulture	ok
+कार्पेट	carpet	pilot	pilot	0	h	1	1	train	carpet	ok
+उज्ज्वल	bright	pilot	pilot	0	h	1	1	train	bright	ok
+स्वायत्तता	autonomy	pilot	pilot	0	h	1	1	train	autonomy	ok
+अस्त्र	weapon	pilot	pilot	0	h	1	1	train	weapon	ok
+शीघ्र	speedy	pilot	pilot	0	m	1	1	train	speedy	fix
+टोटेनहम	Tottenham	pilot	pilot	0	h	1	1	test	tottenham	ok
+फ्रि	free	pilot	pilot	0	h	1	1	test	free	ok
+सेक्टर	sector	pilot	pilot	0	h	1	1	train	sector	ok
+दुर्गन्ध	stench	pilot	pilot	0	h	1	1	train	stench	ok
+पैठारी	import	pilot	pilot	0	m	1	1	test	import	ok
+क्रेज	craze	pilot	pilot	0	m	1	1	train	craze	ok
+डिजाइनर	designer	pilot	pilot	0	h	1	1	train	designer	ok
+आध्यात्मिक	spiritual	pilot	pilot	0	h	1	1	test	spiritual	ok
+ब्याग	bag	pilot	pilot	0	h	1	1	test	sack	ok
+निवेदक	petitioner	pilot	pilot	0	h	1	1	train	petitioner	fix
+अल्पमत	minority	pilot	pilot	0	h	1	1	train	minority	ok
+असाधारण	extraordinary	pilot	pilot	0	h	1	1	train	extraordinary	ok
+सिंगल्स	singles	pilot	pilot	0	h	1	1	train	singles	ok
+निन्दा	condemnation	pilot	pilot	0	h	1	1	dev	condemnation	ok
+लेबर	Labour	pilot	pilot	0	h	1	1	train	labour	fix
+एघार	eleven	pilot	pilot	0	h	1	1	test	eleven	ok
+गज्जब	amazing	pilot	pilot	0	h	1	1	train	amazing	ok
+कराँते	karate	pilot	pilot	0	h	1	1	dev	karate	ok
+जिदान	Zidane	pilot	pilot	0	h	1	1	train	zidane	ok
+गार्हस्थ	domestic	pilot	pilot	0	m	1	1	train	domestic	ok
+अनुत्पादक	unproductive	pilot	pilot	0	h	1	1	train	unproductive	ok
+दिनचर्या	routine	pilot	pilot	0	h	1	1	train	routine	ok
+बिस्कुट	biscuit	pilot	pilot	0	h	1	1	train	biscuit	ok
+सम्प्रदाय	sect	pilot	pilot	0	h	1	1	train	sect	ok
+प्रकाशक	publisher	pilot	pilot	0	h	1	1	dev	publisher	ok
+वैज्ञानिकहरू	scientists	pilot	pilot	0	m	1	1	dev	scientists	ok
+जर्नल	journal	pilot	pilot	0	h	1	1	train	journal	ok
+फुट	foot	pilot	pilot	0	h	1	1	train	foot	ok
+होस्टल	hostel	pilot	pilot	0	h	1	1	train	hostel	ok
+सडकहरू	roads	pilot	pilot	0	m	1	1	dev	roads	ok
+झुटो	false	pilot	pilot	0	h	1	1	test	false	ok
+मन्त्रिमण्डल	cabinet	pilot	pilot	0	h	1	1	train	cabinet	ok
+पासो	trap	pilot	pilot	0	h	1	1	train	trap	ok
+दराज	drawer	pilot	pilot	0	h	1	1	train	drawer	ok
+सिपाही	soldier	pilot	pilot	0	h	1	1	train	soldier	ok
+धावक	runner	pilot	pilot	0	h	1	1	train	runner	ok
+उन्मूलन	eradication	pilot	pilot	0	h	1	1	train	eradication	ok
+एयरवेज	airways	pilot	pilot	0	h	1	1	dev	airways	ok
+रोयटर्स	Reuters	pilot	pilot	0	h	1	1	test	reuters	ok
+लोन	loan	pilot	pilot	0	h	1	1	train	loan	ok
+वासिन्दा	resident	pilot	pilot	0	h	1	1	train	resident	ok
+अस्ट्रेलियन	Australian	pilot	pilot	0	h	1	1	train	australian	ok
+लाठी	stick	pilot	pilot	0	h	1	1	train	stick	ok
+वैदिक	Vedic	pilot	pilot	0	h	1	1	test	vedic	ok
+सर्जरी	surgery	pilot	pilot	0	h	1	1	train	surgery	ok
+हालसालै	recently	pilot	pilot	0	h	1	1	train	recently	ok
+डेलिभरी	delivery	pilot	pilot	0	h	1	1	train	delivery	ok
+स्क्वायर	square	pilot	pilot	0	h	1	1	train	square	ok
+अदृश्य	invisible	pilot	pilot	0	h	1	1	dev	invisible	ok
+केक	cake	pilot	pilot	0	h	1	1	train	cake	ok
+फ्रिक्वेन्सी	frequency	pilot	pilot	0	h	1	1	train	frequency	ok
+क्यालेन्डर	calendar	pilot	pilot	0	h	1	1	train	calendar	ok
+सुपरस्टार	superstar	pilot	pilot	0	h	1	1	train	superstar	ok
+मल्टिप्लेक्स	multiplex	pilot	pilot	0	h	1	1	train	multiplex	ok
+डुङ्गा	boat	pilot	pilot	0	h	1	1	train	boat	ok
+थकान	fatigue	pilot	pilot	0	h	1	1	train	fatigue	ok
+विशेषतः	especially	pilot	pilot	0	h	1	1	train	especially	ok
+मनमोहक	charming	pilot	pilot	0	h	1	1	test	charming	ok
+टुर्नामेन्ट	tournament	pilot	pilot	0	h	1	1	train	tournament	ok
+नेमार	Neymar	pilot	pilot	0	h	1	1	train	neymar	ok
+जिम	gym	pilot	pilot	0	h	1	1	train	gym	ok
+मेसिनरी	machinery	pilot	pilot	0	h	1	1	train	machinery	ok
+सानदार	splendid	pilot	pilot	0	m	1	1	train	splendid	ok
+अशिक्षा	illiteracy	pilot	pilot	0	h	1	1	train	illiteracy	ok
+सेफ	chef	pilot	pilot	0	h	1	1	train	chef	fix
+तानाशाही	dictatorship	pilot	pilot	0	h	1	1	dev	dictatorship	ok
+गर्भावस्था	pregnancy	pilot	pilot	0	h	1	1	dev	pregnancy	ok
+मैनबत्ति	candle	pilot	pilot	0	h	1	1	train	candle	ok
+श्लोक	verse	pilot	pilot	0	m	1	1	train	verse	ok
+यहाँ	here	expand	expand	0	h	1	1	train	here	ok
+थप	additional	expand	expand	0	m	1	1	train	additional	ok
+प्राप्त	obtained	expand	expand	0	m	1	1	dev	obtained	ok
+दुवै	both	expand	expand	0	h	1	1	dev	both	ok
+साल	year	expand	expand	0	m	1	1	train	year	ok
+निकाय	agency	expand	expand	0	m	1	1	train	agency	ok
+राष्ट्र	nation	expand	expand	0	h	1	1	test	nation	ok
+वृद्धि	growth	expand	expand	0	h	1	1	train	growth	ok
+कतिपय	several	expand	expand	0	m	1	1	train	several	ok
+आग्रह	request	expand	expand	0	m	1	1	train	request	ok
+विस्तार	expansion	expand	expand	0	m	1	1	train	expansion	ok
+विकेट	wicket	expand	expand	0	h	1	1	train	wicket	ok
+अर्थ	meaning	expand	expand	0	m	1	1	train	meaning	ok
+जिम्मेवारी	responsibility	expand	expand	0	h	1	1	train	responsibility	ok
+समृद्धि	prosperity	expand	expand	0	h	1	1	train	prosperity	ok
+प्रभाव	influence	expand	expand	0	h	1	1	train	influence	ok
+अहिले	now	expand	expand	0	h	1	1	train	now	ok
+प्राधिकरण	authority	expand	expand	0	h	1	1	dev	authority	ok
+शाखा	branch	expand	expand	0	h	1	1	train	branch	ok
+गम्भीर	serious	expand	expand	0	h	1	1	train	serious	ok
+वैदेशिक	foreign	expand	expand	0	m	1	1	train	foreign	ok
+एसिया	Asia	expand	expand	0	h	1	1	train	asia	ok
+घण्टा	hour	expand	expand	0	h	1	1	dev	hour	ok
+संसदीय	parliamentary	expand	expand	0	m	1	1	dev	parliamentary	ok
+शुल्क	fee	expand	expand	0	h	1	1	train	fee	ok
+पहल	initiative	expand	expand	0	m	1	1	train	initiative	ok
+सामुदायिक	community	expand	expand	0	m	1	1	train	community	ok
+बोर्ड	board	expand	expand	0	h	1	1	train	board	ok
+विवरण	details	expand	expand	0	m	1	1	train	details	ok
+चासो	interest	expand	expand	0	m	1	1	train	interest	ok
+विनियोजन	appropriation	expand	expand	0	m	1	1	train	appropriation	ok
+भन्सार	customs	expand	expand	0	h	1	1	train	customs	ok
+आयोजक	organizer	expand	expand	0	h	1	1	test	organizer	ok
+बालबालिका	children	expand	expand	0	h	1	1	dev	children	ok
+गतिविधि	activity	expand	expand	0	h	1	1	train	activity	ok
+तुलना	comparison	expand	expand	0	h	1	1	test	comparison	ok
+डिभिजन	division	expand	expand	0	h	1	1	train	division	ok
+केन्द्रित	focused	expand	expand	0	m	1	1	train	focused	ok
+जब	when	expand	expand	0	m	1	1	test	when	ok
+शुरु	start	expand	expand	0	m	1	1	train	start	ok
+स्वतन्त्र	independent	expand	expand	0	h	1	1	test	independent	ok
+निश्चित	certain	expand	expand	0	m	1	1	train	certain	ok
+पटकपटक	repeatedly	expand	expand	0	m	1	1	train	repeatedly	ok
+क्षेत्रीय	regional	expand	expand	0	h	1	1	train	regional	ok
+बराबरी	tie	expand	expand	0	m	1	1	dev	tie	fix
+मर्मत	repair	expand	expand	0	h	1	1	test	repair	ok
+सिट	seat	expand	expand	0	h	1	1	train	seat	ok
+सेमिफाइनल	semifinal	expand	expand	0	h	1	1	train	semifinal	ok
+जलविद्युत्	hydropower	expand	expand	0	h	1	1	train	hydropower	ok
+मोरङ	Morang	expand	expand	0	m	1	1	train	morang	ok
+निवेदन	application	expand	expand	0	m	1	1	train	application	ok
+भत्ता	allowance	expand	expand	0	h	1	1	train	allowance	ok
+शेर्पा	Sherpa	expand	expand	0	h	1	1	dev	sherpa	ok
+म्याद	deadline	expand	expand	0	m	1	1	train	deadline	ok
+अस्थायी	temporary	expand	expand	0	h	1	1	train	temporary	ok
+हैसियत	status	expand	expand	0	m	1	1	train	status	ok
+अनेक	numerous	expand	expand	0	m	1	1	train	numerous	ok
+शारीरिक	physical	expand	expand	0	h	1	1	train	physical	ok
+अति	very	expand	expand	0	m	1	1	train	very	ok
+आउट	out	expand	expand	0	m	1	1	dev	out	ok
+चिकित्सा	medicine	expand	expand	0	h	1	1	train	medicine	fix
+चर्चित	famous	expand	expand	0	m	1	1	train	famous	ok
+समृद्ध	prosperous	expand	expand	0	m	1	1	train	prosperous	ok
+ढुवानी	transport	expand	expand	0	m	1	1	train	transport	ok
+दृष्टिकोण	perspective	expand	expand	0	h	1	1	test	perspective	ok
+सफा	clean	expand	expand	0	h	1	1	dev	clean	ok
+प्रतिपक्षी	opposition	expand	expand	0	m	1	1	train	opposition	ok
+बयान	statement	expand	expand	0	h	1	1	dev	statement	ok
+पूर्वी	eastern	expand	expand	0	h	1	1	test	eastern	ok
+उचाइ	height	expand	expand	0	h	1	1	dev	height	ok
+वास्तविक	actual	expand	expand	0	h	1	1	train	actual	ok
+स्मार्टफोन	smartphone	expand	expand	0	h	1	1	train	smartphone	ok
+सहायता	assistance	expand	expand	0	h	1	1	train	assistance	ok
+आय	income	expand	expand	0	h	1	1	train	income	ok
+इलाम	Ilam	expand	expand	0	m	1	1	dev	ilam	ok
+रोक	ban	expand	expand	0	h	1	1	train	ban	ok
+खुशी	happiness	expand	expand	0	h	1	1	train	happiness	ok
+रुट	route	expand	expand	0	h	1	1	test	route	ok
+समीक्षा	review	expand	expand	0	h	1	1	dev	review	ok
+चाप	pressure	expand	expand	0	h	1	1	train	pressure	ok
+गौरव	pride	expand	expand	0	m	1	1	train	pride	ok
+मानवीय	human	expand	expand	0	m	1	1	train	human	fix
+दृष्टि	vision	expand	expand	0	h	1	1	train	vision	ok
+सवाल	question	expand	expand	0	h	1	1	train	question	ok
+मुआब्जा	compensation	expand	expand	0	h	1	1	dev	compensation	ok
+फरार	fugitive	expand	expand	0	m	1	1	train	fugitive	ok
+प्रशासकीय	administrative	expand	expand	0	m	1	1	train	administrative	ok
+किशोरी	adolescent	expand	expand	0	m	1	1	train	adolescent	ok
+वैकल्पिक	alternative	expand	expand	0	h	1	1	train	alternative	ok
+स्मार्ट	smart	expand	expand	0	h	1	1	train	smart	ok
+भेटघाट	meeting	expand	expand	0	h	1	1	train	meeting	ok
+तौल	weight	expand	expand	0	h	1	1	test	weight	ok
+विस्फोट	explosion	expand	expand	0	h	1	1	dev	explosion	ok
+प्रबन्ध	arrangement	expand	expand	0	m	1	1	train	arrangement	ok
+निर्णायक	decisive	expand	expand	0	h	1	1	train	decisive	ok
+प्रयोगकर्ता	user	expand	expand	0	h	1	1	train	user	ok
+ढिलो	slow	expand	expand	0	h	1	1	train	slow	ok
+संक्रमण	infection	expand	expand	0	h	1	1	train	infection	ok
+लाइसेन्स	license	expand	expand	0	h	1	1	train	license	ok
+संवेदनशील	sensitive	expand	expand	0	h	1	1	train	sensitive	ok
+अध्यक्षता	chairmanship	expand	expand	0	m	1	1	train	chairmanship	ok
+काँग्रेस	Congress	expand	expand	0	h	1	1	train	congress	ok
+आर्जन	earning	expand	expand	0	m	1	1	train	earning	ok
+उत्खनन	excavation	expand	expand	0	h	1	1	dev	excavation	ok
+निकासी	export	expand	expand	0	h	1	1	train	export	ok
+प्रकोप	calamity	expand	expand	0	m	1	1	train	calamity	fix
+रुपियाँ	rupee	expand	expand	0	h	1	1	dev	rupee	ok
+भार	burden	expand	expand	0	h	1	1	train	burden	ok
+परिवेश	environment	expand	expand	0	m	1	1	test	environment	ok
+पाठ्यक्रम	curriculum	expand	expand	0	h	1	1	train	curriculum	ok
+रूपान्तरण	transformation	expand	expand	0	m	1	1	test	transformation	ok
+मौन	silent	expand	expand	0	h	1	1	dev	silent	ok
+प्रारम्भ	beginning	expand	expand	0	h	1	1	test	beginning	ok
+मोहम्मद	Mohammed	expand	expand	0	h	1	1	train	mohammed	ok
+शपथ	oath	expand	expand	0	h	1	1	train	oath	ok
+उत्साह	enthusiasm	expand	expand	0	h	1	1	train	enthusiasm	ok
+तिम्रो	your	expand	expand	0	m	1	1	dev	your	ok
+बौद्धिक	intellectual	expand	expand	0	m	1	1	train	intellectual	ok
+युवक	youth	expand	expand	0	h	1	1	test	youth	ok
+कडाइ	strictness	expand	expand	0	m	1	1	train	strictness	ok
+अवतरण	landing	expand	expand	0	m	1	1	train	landing	ok
+अधिवक्ता	advocate	expand	expand	0	h	1	1	train	advocate	ok
+तिनीहरू	they	expand	expand	0	h	1	1	train	they	ok
+आस्था	faith	expand	expand	0	h	1	1	test	faith	ok
+सङ्घ	federation	expand	expand	0	h	1	1	train	federation	ok
+प्याकेज	package	expand	expand	0	h	1	1	train	package	ok
+नगरप्रमुख	mayor	expand	expand	0	h	1	1	train	mayor	ok
+गेट	gate	expand	expand	0	h	1	1	train	gate	ok
+एसोसिएसन	association	expand	expand	0	h	1	1	train	association	ok
+सातौं	seventh	expand	expand	0	h	1	1	train	seventh	ok
+लय	rhythm	expand	expand	0	m	1	1	train	rhythm	ok
+चिन्तन	thought	expand	expand	0	m	1	1	train	thought	ok
+तालमेल	coordination	expand	expand	0	m	1	1	train	coordination	ok
+विषादी	pesticide	expand	expand	0	h	1	1	test	pesticide	ok
+लाभग्राही	beneficiary	expand	expand	0	h	1	1	train	beneficiary	ok
+रोचक	interesting	expand	expand	0	h	1	1	train	interesting	ok
+आगमन	arrival	expand	expand	0	h	1	1	train	arrival	ok
+फेरी	again	expand	expand	0	m	1	1	test	again	ok
+कल	call	expand	expand	0	h	1	1	dev	call	ok
+लोकमार्ग	highway	expand	expand	0	h	1	1	train	highway	ok
+क्वाटरफाइनल	quarterfinal	expand	expand	0	h	1	1	test	quarterfinal	ok
+गोठ	barn	expand	expand	0	m	1	1	test	barn	ok
+थालनी	beginning	expand	expand	0	m	1	1	test	beginning	ok
+चाडपर्व	festival	expand	expand	0	h	1	1	train	festival	ok
+प्रस्थान	departure	expand	expand	0	h	1	1	train	departure	ok
+विना	without	expand	expand	0	h	1	1	train	without	ok
+जबकि	whereas	expand	expand	0	m	1	1	train	whereas	ok
+डुबान	flooding	expand	expand	0	h	1	1	dev	flooding	ok
+ओपनर	opener	expand	expand	0	h	1	1	train	opener	ok
+कन्स्ट्रक्सन	construction	expand	expand	0	h	1	1	train	construction	ok
+कामकाज	work	expand	expand	0	m	1	1	train	work	ok
+प्रत्यारोपण	transplant	expand	expand	0	h	1	1	train	transplant	ok
+पाइला	step	expand	expand	0	m	1	1	train	step	ok
+सन्तुलित	balanced	expand	expand	0	h	1	1	train	balanced	ok
+वास्तविकता	reality	expand	expand	0	h	1	1	train	reality	ok
+सोझै	directly	expand	expand	0	m	1	1	train	directly	ok
+छैटौं	sixth	expand	expand	0	h	1	1	train	sixth	ok
+वाचन	reading	expand	expand	0	m	1	1	train	reading	ok
+सन्तुष्ट	satisfied	expand	expand	0	h	1	1	train	satisfied	ok
+भ्याट	VAT	expand	expand	0	h	1	1	test	vat	ok
+व्यवस्थापक	manager	expand	expand	0	h	1	1	train	manager	ok
+अस्थिरता	instability	expand	expand	0	h	1	1	dev	instability	ok
+बाल्यकाल	childhood	expand	expand	0	h	1	1	test	childhood	ok
+सदस्यता	membership	expand	expand	0	h	1	1	train	membership	ok
+इन्डिया	India	expand	expand	0	h	1	1	train	india	ok
+हिजोआज	nowadays	expand	expand	0	m	1	1	train	nowadays	ok
+जीवित	alive	expand	expand	0	h	1	1	train	alive	ok
+जनचेतना	awareness	expand	expand	0	m	1	1	dev	awareness	ok
+सुटिङ	shooting	expand	expand	0	h	1	1	train	shooting	ok
+लभ	love	expand	expand	0	h	1	1	train	love	ok
+शतक	century	expand	expand	0	h	1	1	train	century	ok
+साह्रै	very	expand	expand	0	m	1	1	train	very	ok
+लोकप्रियता	popularity	expand	expand	0	h	1	1	train	popularity	ok
+मञ्चन	staging	expand	expand	0	m	1	1	test	staging	fix
+सांगीतिक	musical	expand	expand	0	m	1	1	train	musical	ok
+फुर्सद	leisure	expand	expand	0	m	1	1	train	leisure	ok
+आचरण	conduct	expand	expand	0	m	1	1	train	conduct	ok
+र्‍याली	rally	expand	expand	0	h	1	1	train	rally	ok
+दार्जिलिङ	Darjeeling	expand	expand	0	h	1	1	train	darjeeling	ok
+भगवान्	god	expand	expand	0	h	1	1	test	god	ok
+करदाता	taxpayer	expand	expand	0	h	1	1	train	taxpayer	ok
+सार्थक	meaningful	expand	expand	0	m	1	1	train	meaningful	ok
+संक्रमणकालीन	transitional	expand	expand	0	m	1	1	train	transitional	ok
+पुँजीवाद	capitalism	expand	expand	0	h	1	1	dev	capitalism	ok
+मृगौला	kidney	expand	expand	0	h	1	1	train	kidney	ok
+रिस	anger	expand	expand	0	h	1	1	train	anger	ok
+अक्षर	letter	expand	expand	0	h	1	1	train	letter	ok
+शुद्ध	pure	expand	expand	0	h	1	1	dev	pure	ok
+छाना	roof	expand	expand	0	h	1	1	train	roof	ok
+छाप	stamp	expand	expand	0	m	1	1	train	stamp	ok
+युनिभर्सिटी	university	expand	expand	0	h	1	1	train	university	ok
+बेड	bed	expand	expand	0	h	1	1	train	bed	ok
+ब्रेक	brake	expand	expand	0	h	1	1	test	brake	fix
+बसाइँ	migration	expand	expand	0	m	1	1	train	migration	ok
+स्वतः	automatically	expand	expand	0	m	1	1	dev	automatically	ok
+सङ्गठन	organization	expand	expand	0	h	1	1	dev	organization	ok
+अँध्यारो	dark	expand	expand	0	h	1	1	dev	dark	ok
+क्वालिफायर	qualifier	expand	expand	0	h	1	1	test	qualifier	ok
+तस्विर	picture	expand	expand	0	h	1	1	train	picture	ok
+रहस्य	mystery	expand	expand	0	h	1	1	train	mystery	ok
+तत्त्व	element	expand	expand	0	m	1	1	test	element	ok
+प्रलोभन	temptation	expand	expand	0	h	1	1	train	temptation	ok
+मैत्री	friendly	expand	expand	0	h	1	1	dev	friendly	fix
+नैतिकता	morality	expand	expand	0	h	1	1	train	morality	ok
+धुन	tune	expand	expand	0	h	1	1	dev	tune	ok
+बेस	base	expand	expand	0	h	1	1	test	base	ok
+मनसाय	intention	expand	expand	0	m	1	1	test	intention	ok
+ठेक्का	contract	expand	expand	0	h	1	1	train	contract	ok
+राजनैतिक	political	expand	expand	0	h	1	1	test	political	ok
+जमात	group	expand	expand	0	m	1	1	train	group	ok
+परिपत्र	circular	expand	expand	0	m	1	1	train	circular	ok
+संकाय	faculty	expand	expand	0	h	1	1	train	faculty	ok
+लघु	small	expand	expand	0	m	1	1	dev	small	ok
+नाउँ	name	expand	expand	0	h	1	1	train	name	ok
+राउन्ड	round	expand	expand	0	h	1	1	train	round	ok
+कार्यभार	responsibility	expand	expand	0	m	1	1	train	responsibility	fix
+जफत	confiscation	expand	expand	0	m	1	1	test	confiscation	fix
+चौडाइ	width	expand	expand	0	h	1	1	train	width	ok
+दवाव	pressure	expand	expand	0	h	1	1	train	pressure	ok
+सोचाइ	thinking	expand	expand	0	m	1	1	test	thinking	ok
+अपराजित	undefeated	expand	expand	0	m	1	1	train	undefeated	ok
+प्लेअफ	playoff	expand	expand	0	h	1	1	train	playoff	ok
+एभरेष्ट	Everest	expand	expand	0	h	1	1	train	everest	ok
+कष्टकर	painful	expand	expand	0	m	1	1	train	painful	ok
+दुर्व्यवहार	abuse	expand	expand	0	h	1	1	train	abuse	ok
+रेड	red	expand	expand	0	h	1	1	train	red	ok
+छुवाछूत	untouchability	expand	expand	0	m	1	1	train	untouchability	ok
+वक्ता	speaker	expand	expand	0	h	1	1	test	speaker	ok
+भावुक	emotional	expand	expand	0	h	1	1	train	emotional	ok
+निमन्त्रणा	invitation	expand	expand	0	h	1	1	train	invitation	ok
+परिक्षण	test	expand	expand	0	m	1	1	train	test	ok
+आभास	feeling	expand	expand	0	m	1	1	train	feeling	ok
+शरण	refuge	expand	expand	0	m	1	1	train	refuge	ok
+मध्यरात	midnight	expand	expand	0	h	1	1	train	midnight	ok
+ट्राभल	travel	expand	expand	0	h	1	1	train	travel	ok
+हाबी	dominant	expand	expand	0	m	1	1	train	dominant	ok
+जीव	creature	expand	expand	0	m	1	1	train	creature	ok
+रिसर्च	research	expand	expand	0	h	1	1	train	research	ok
+इजिप्ट	Egypt	expand	expand	0	h	1	1	test	egypt	ok
+शत्रु	enemy	expand	expand	0	h	1	1	test	enemy	ok
+जरा	root	expand	expand	0	h	1	1	train	root	ok
+विमर्श	discussion	expand	expand	0	m	1	1	train	discussion	ok
+एआई	AI	expand	expand	0	h	1	1	test	ai	ok
+पालिका	municipality	expand	expand	0	m	1	1	train	municipality	ok
+लण्डन	London	expand	expand	0	h	1	1	dev	london	ok
+सोभियत	Soviet	expand	expand	0	h	1	1	train	soviet	ok
+कराते	karate	expand	expand	0	h	1	1	dev	karate	ok
+प्रेसर	pressure	expand	expand	0	m	1	1	train	pressure	ok
+नाति	grandson	expand	expand	0	h	1	1	train	grandson	ok
+सृष्टि	creation	expand	expand	0	h	1	1	train	creation	ok
+अपनत्व	ownership	expand	expand	0	m	1	1	dev	ownership	ok
+दुखद	sad	expand	expand	0	m	1	1	train	sad	ok
+गरीब	poor	expand	expand	0	h	1	1	dev	poor	ok
+छानो	roof	expand	expand	0	h	1	1	train	roof	ok
+डान्स	dance	expand	expand	0	h	1	1	dev	dance	ok
+छरितो	quick	expand	expand	0	m	1	1	dev	quick	ok
+विश्वसनीय	reliable	expand	expand	0	h	1	1	test	reliable	ok
+स्वचालित	automatic	expand	expand	0	h	1	1	train	automatic	ok
+राज्यकोष	treasury	expand	expand	0	m	1	1	train	treasury	ok
+स्टुडियो	studio	expand	expand	0	h	1	1	train	studio	ok
+अनुसूची	schedule	expand	expand	0	m	1	1	train	schedule	ok
+पाठशाला	school	expand	expand	0	m	1	1	test	school	ok
+सुगम	accessible	expand	expand	0	m	1	1	train	accessible	fix
+शुभ	auspicious	expand	expand	0	m	1	1	train	auspicious	ok
+प्लेयर	player	expand	expand	0	h	1	1	train	player	ok
+मादक	narcotic	expand	expand	0	m	1	1	train	narcotic	fix
+बैंकक	Bangkok	expand	expand	0	h	1	1	train	bangkok	ok
+क्वाटर	quarter	expand	expand	0	h	1	1	train	quarter	ok
+चट्याङ	lightning	expand	expand	0	h	1	1	test	lightning	ok
+चाउचाउ	noodles	expand	expand	0	h	1	1	test	noodles	ok
+अखण्डता	integrity	expand	expand	0	h	1	1	train	integrity	ok
+छुट्टी	holiday	expand	expand	0	h	1	1	test	holiday	ok
+ट्रान्सफर	transfer	expand	expand	0	h	1	1	train	transfer	ok
+सर्वत्र	everywhere	expand	expand	0	m	1	1	train	everywhere	ok
+मुस्कान	smile	expand	expand	0	h	1	1	train	smile	ok
+सतर्क	alert	expand	expand	0	h	1	1	train	alert	ok
+प्रतिनिधिमण्डल	delegation	expand	expand	0	h	1	1	train	delegation	ok
+प्रतिकार	retaliation	expand	expand	0	m	1	1	train	retaliation	ok
+श्रीकृष्ण	Krishna	expand	expand	0	m	1	1	train	krishna	ok
+बाबुआमा	parents	expand	expand	0	h	1	1	train	parents	ok
+टेण्डर	tender	expand	expand	0	h	1	1	train	tender	ok
+रोल	role	expand	expand	0	h	1	1	test	role	ok
+आतंककारी	terrorist	expand	expand	0	h	1	1	dev	terrorist	ok
+अवतार	incarnation	expand	expand	0	m	1	1	train	incarnation	ok
+अद्यावधिक	updated	expand	expand	0	m	1	1	train	updated	ok
+सार्वभौमसत्ता	sovereignty	expand	expand	0	h	1	1	train	sovereignty	ok
+जङ्गल	forest	expand	expand	0	h	1	1	train	forest	ok
+खुकुलो	loose	expand	expand	0	h	1	1	train	loose	ok
+भग्नावशेष	ruins	expand	expand	0	h	1	1	train	ruins	ok
+भ्रष्टाचारी	corrupt	expand	expand	0	m	1	1	dev	corrupt	ok
+हैदरावाद	Hyderabad	expand	expand	0	h	1	1	train	hyderabad	ok
+शानदार	splendid	expand	expand	0	m	1	1	train	splendid	ok
+पोर्न	porn	expand	expand	0	h	1	1	train	porn	ok
+लैङ्गिक	gender	expand	expand	0	h	1	1	test	gender	ok
+भुटानी	Bhutanese	expand	expand	0	m	1	1	train	bhutanese	ok
+पुरातात्विक	archaeological	expand	expand	0	m	1	1	train	archaeological	ok
+उदाहरणीय	exemplary	expand	expand	0	m	1	1	dev	exemplary	ok
+झाडापखाला	diarrhea	expand	expand	0	h	1	1	train	diarrhea	ok
+अन्नबाली	crops	expand	expand	0	h	1	1	test	crops	ok
+कागती	lime	expand	expand	0	h	1	1	train	lime	ok
+सिङ्गो	whole	expand	expand	0	m	1	1	dev	whole	ok
+आकांक्षी	aspirant	expand	expand	0	m	1	1	train	aspirant	ok
+वाल	wall	expand	expand	0	h	1	1	test	wall	ok
+सांकेतिक	symbolic	expand	expand	0	m	1	1	train	symbolic	ok
+जाँचबुझ	investigation	expand	expand	0	h	1	1	test	investigation	ok
+विवाहित	married	expand	expand	0	h	1	1	dev	married	ok
+नातेदार	relative	expand	expand	0	h	1	1	test	relative	ok
+कोरियोग्राफी	choreography	expand	expand	0	h	1	1	train	choreography	ok
+अपरिचित	unknown	expand	expand	0	m	1	1	test	unknown	fix
+बंगलादेशी	Bangladeshi	expand	expand	0	h	1	1	dev	bangladeshi	ok
+रेष्टुरेन्ट	restaurant	expand	expand	0	h	1	1	train	restaurant	ok
+स्टेशन	station	expand	expand	0	h	1	1	train	station	ok
+रनवे	runway	expand	expand	0	h	1	1	test	runway	ok
+आख्यान	narrative	expand	expand	0	m	1	1	train	narrative	ok
+लोकल	local	expand	expand	0	h	1	1	dev	local	ok
+शृङ्खला	series	expand	expand	0	h	1	1	train	series	ok
+तीर्थयात्री	pilgrim	expand	expand	0	h	1	1	dev	pilgrim	ok
+परित्याग	abandonment	expand	expand	0	h	1	1	train	abandonment	ok
+खम्बा	pillar	expand	expand	0	h	1	1	train	pillar	ok
+नजिर	precedent	expand	expand	0	h	1	1	train	precedent	ok
+विसंगति	anomaly	expand	expand	0	h	1	1	test	anomaly	ok
+परिसंघ	confederation	expand	expand	0	h	1	1	train	confederation	ok
+राजसंस्था	monarchy	expand	expand	0	h	1	1	train	monarchy	ok
+नशा	intoxication	expand	expand	0	h	1	1	dev	intoxication	ok
+कंक्रिट	concrete	expand	expand	0	h	1	1	train	concrete	ok
+महासन्धि	treaty	expand	expand	0	h	1	1	dev	treaty	ok
+पेय	drink	expand	expand	0	h	1	1	dev	drink	ok
+आलोचनात्मक	critical	expand	expand	0	h	1	1	dev	critical	ok
+लेनिन	Lenin	expand	expand	0	h	1	1	train	lenin	ok
+ऋतु	season	expand	expand	0	h	1	1	train	season	ok
+तत्पर	ready	expand	expand	0	m	1	1	train	ready	ok
+म्युनिख	Munich	expand	expand	0	h	1	1	dev	munich	ok
+विपद	disaster	expand	expand	0	h	1	1	dev	disaster	ok
+खरानी	ash	expand	expand	0	h	1	1	train	ash	ok
+टार्गेट	target	expand	expand	0	h	1	1	train	target	ok
+जीउ	body	expand	expand	0	m	1	1	train	body	ok
+ट्याक्स	tax	expand	expand	0	h	1	1	test	tax	ok
+सकुशल	safe	expand	expand	0	m	1	1	test	safe	ok
+र्‍याफ्टिङ	rafting	expand	expand	0	h	1	1	dev	rafting	ok
+धारिलो	sharp	expand	expand	0	h	1	1	train	sharp	ok
+आपतकालीन	emergency	expand	expand	0	h	1	1	dev	emergency	ok
+शायद	perhaps	expand	expand	0	h	1	1	train	perhaps	ok
+वैध	valid	expand	expand	0	h	1	1	train	valid	ok
+शब्दकोश	dictionary	expand	expand	0	h	1	1	train	dictionary	ok
+बढोत्तरी	increase	expand	expand	0	m	1	1	train	increase	ok
+प्रतियोगी	competitor	expand	expand	0	h	1	1	train	competitor	ok
+अश्लील	obscene	expand	expand	0	h	1	1	train	obscene	ok
+परनिर्भरता	dependence	expand	expand	0	h	1	1	test	dependence	ok
+बृहत्तर	greater	expand	expand	0	m	1	1	train	greater	ok
+लडाकू	fighter	expand	expand	0	h	1	1	test	fighter	ok
+निधार	forehead	expand	expand	0	h	1	1	train	forehead	ok
+आक्रमक	aggressive	expand	expand	0	m	1	1	train	aggressive	ok
+क्याबिनेट	cabinet	expand	expand	0	h	1	1	train	cabinet	ok
+रजिष्ट्रार	registrar	expand	expand	0	h	1	1	train	registrar	ok
+परिपूर्ति	fulfillment	expand	expand	0	m	1	1	train	fulfillment	ok
+रंगीन	colorful	expand	expand	0	h	1	1	train	colorful	ok
+असामान्य	abnormal	expand	expand	0	h	1	1	dev	abnormal	ok
+इमर्जेन्सी	emergency	expand	expand	0	h	1	1	dev	emergency	ok
+गडबडी	malfunction	expand	expand	0	h	1	1	train	malfunction	fix
+मोवाइल	mobile	expand	expand	0	h	1	1	train	mobile	ok
+फिल्डिङ	fielding	expand	expand	0	h	1	1	train	fielding	ok
+लाश	corpse	expand	expand	0	h	1	1	test	corpse	ok
+सर्वहारा	proletariat	expand	expand	0	h	1	1	train	proletariat	ok
+गरगहना	jewelry	expand	expand	0	h	1	1	dev	jewelry	ok
+डेंगु	dengue	expand	expand	0	h	1	1	train	dengue	ok
+इन्कार	refusal	expand	expand	0	m	1	1	train	refusal	ok
+बहराइन	Bahrain	expand	expand	0	h	1	1	train	bahrain	ok
+अन्तरवार्ता	interview	expand	expand	0	h	1	1	train	interview	ok
+आत्मसमर्पण	surrender	expand	expand	0	h	1	1	train	surrender	ok
+सर्वसम्मति	consensus	expand	expand	0	h	1	1	train	consensus	ok
+आर्य	Aryan	expand	expand	0	m	1	1	train	aryan	ok
+बैँक	bank	expand	expand	0	h	1	1	train	bank	ok
+पञ्जाव	Punjab	expand	expand	0	h	1	1	train	punjab	ok
+हकदार	entitled	expand	expand	0	m	1	1	dev	entitled	ok
+चेन्नाई	Chennai	expand	expand	0	h	1	1	train	chennai	ok
+मठ	monastery	expand	expand	0	h	1	1	train	monastery	ok
+निरास	disappointed	expand	expand	0	h	1	1	train	disappointed	ok
+जिम्मा	responsibility	expand	expand	0	m	1	1	train	responsibility	fix
+आहवान	appeal	expand	expand	0	m	1	1	dev	appeal	ok
+सेवा	service	expand	expand	0	h	1	1	train	service	ok
+टोली	team	expand	expand	0	h	1	1	train	team	ok
+सामाग्री	material	expand	expand	0	m	1	1	train	material	ok
+संघीय	federal	expand	expand	0	h	1	1	dev	federal	ok
+बाहिर	outside	expand	expand	0	h	1	1	train	outside	ok
+टिम	team	expand	expand	0	h	1	1	train	team	ok
+क्लब	club	expand	expand	0	h	1	1	train	club	ok
+संरचना	structure	expand	expand	0	h	1	1	dev	structure	ok
+निर्देशन	instruction	expand	expand	0	m	1	1	train	instruction	fix
+विगत	past	expand	expand	0	m	1	1	train	past	ok
+सम्भावना	possibility	expand	expand	0	h	1	1	train	possibility	ok
+सामान्य	ordinary	expand	expand	0	h	1	1	dev	ordinary	ok
+संकलन	collection	expand	expand	0	h	1	1	train	collection	ok
+कारोबार	business	expand	expand	0	h	1	1	train	business	ok
+निर्देशक	director	expand	expand	0	h	1	1	train	director	ok
+माध्यम	medium	expand	expand	0	h	1	1	dev	medium	ok
+सर्वोच्च	supreme	expand	expand	0	h	1	1	train	supreme	ok
+क्षति	damage	expand	expand	0	h	1	1	train	damage	ok
+सेयर	share	expand	expand	0	h	1	1	train	share	ok
+संस्कृति	culture	expand	expand	0	h	1	1	train	culture	ok
+वित्तीय	financial	expand	expand	0	h	1	1	train	financial	ok
+प्रहार	attack	expand	expand	0	m	1	1	train	attack	ok
+प्रवक्ता	spokesman	expand	expand	0	h	1	1	train	spokesman	ok
+प्रशिक्षक	coach	expand	expand	0	m	1	1	train	coach	ok
+सञ्जाल	network	expand	expand	0	h	1	1	train	network	ok
+चुनौती	challenge	expand	expand	0	h	1	1	test	challenge	ok
+तथ्यांक	statistics	expand	expand	0	m	1	1	train	statistics	ok
+संघीयता	federalism	expand	expand	0	h	1	1	test	federalism	ok
+महासंघ	federation	expand	expand	0	h	1	1	train	federation	ok
+आक्रमण	attack	expand	expand	0	h	1	1	train	attack	ok
+नियम	rule	expand	expand	0	h	1	1	train	rule	ok
+ढंग	manner	expand	expand	0	m	1	1	train	manner	ok
+सम्भव	possible	expand	expand	0	h	1	1	train	possible	ok
+लिमिटेड	Ltd	expand	expand	0	h	1	1	train	ltd	fix
+कप	cup	expand	expand	0	h	1	1	train	cup	ok
+कार्यरत	working	expand	expand	0	m	1	1	train	working	ok
+अपेक्षा	expectation	expand	expand	0	h	1	1	test	expectation	ok
+ऊर्जा	energy	expand	expand	0	h	1	1	train	energy	ok
+प्रवृत्ति	tendency	expand	expand	0	m	1	1	train	tendency	ok
+यदि	if	expand	expand	0	h	1	1	train	if	ok
+सेवन	consumption	expand	expand	0	m	1	1	train	consumption	ok
+अनिवार्य	mandatory	expand	expand	0	h	1	1	train	mandatory	ok
+मात्रा	quantity	expand	expand	0	m	1	1	dev	quantity	ok
+दशमलव	decimal	expand	expand	0	h	1	1	train	decimal	ok
+नारा	slogan	expand	expand	0	h	1	1	test	slogan	ok
+छिटो	quick	expand	expand	0	h	1	1	dev	quick	ok
+आफन्त	relative	expand	expand	0	h	1	1	test	relative	ok
+बढ्दो	growing	expand	expand	0	m	1	1	dev	growing	ok
+विश्लेषण	analysis	expand	expand	0	h	1	1	train	analysis	ok
+विज्ञ	expert	expand	expand	0	h	1	1	train	expert	ok
+छुट	exemption	expand	expand	0	h	1	1	train	exemption	ok
+व्यस्त	busy	expand	expand	0	h	1	1	dev	busy	ok
+मासिक	monthly	expand	expand	0	h	1	1	train	monthly	ok
+प्रति	per	expand	expand	0	m	1	1	train	per	ok
+परिस्थिति	situation	expand	expand	0	h	1	1	train	situation	ok
+स्वीकार	accept	expand	expand	0	m	1	1	dev	accept	ok
+उपलब्धि	achievement	expand	expand	0	h	1	1	test	achievement	ok
+अभिव्यक्ति	expression	expand	expand	0	h	1	1	train	expression	ok
+मोर्चा	alliance	expand	expand	0	m	1	1	train	alliance	fix
+दाङ	Dang	expand	expand	0	m	1	1	train	dang	ok
+भलिबल	volleyball	expand	expand	0	h	1	1	test	volleyball	ok
+सुनुवाइ	hearing	expand	expand	0	h	1	1	dev	hearing	ok
+न्यून	minimal	expand	expand	0	m	1	1	train	minimal	ok
+जाति	caste	expand	expand	0	m	1	1	train	caste	ok
+दर्जन	dozen	expand	expand	0	h	1	1	dev	dozen	ok
+डिजाइन	design	expand	expand	0	h	1	1	train	design	ok
+तल्लो	lower	expand	expand	0	h	1	1	train	lower	ok
+सरोकारवाला	stakeholder	expand	expand	0	h	1	1	train	stakeholder	ok
+दफा	clause	expand	expand	0	m	1	1	train	clause	ok
+अनलाइन	online	expand	expand	0	h	1	1	test	online	ok
+हस्तक्षेप	intervention	expand	expand	0	h	1	1	train	intervention	ok
+स्वदेशी	domestic	expand	expand	0	m	1	1	train	domestic	ok
+निरीक्षक	inspector	expand	expand	0	h	1	1	train	inspector	ok
+पारिश्रमिक	remuneration	expand	expand	0	h	1	1	train	remuneration	ok
+परामर्श	consultation	expand	expand	0	h	1	1	train	consultation	ok
+किस्ता	installment	expand	expand	0	h	1	1	train	installment	ok
+काउन्सिल	council	expand	expand	0	h	1	1	train	council	ok
+खाद्यान्न	grain	expand	expand	0	h	1	1	test	grain	ok
+विपरीत	opposite	expand	expand	0	h	1	1	train	opposite	ok
+अनुभूति	feeling	expand	expand	0	m	1	1	train	feeling	ok
+एकेडेमी	academy	expand	expand	0	h	1	1	train	academy	ok
+भीड	crowd	expand	expand	0	h	1	1	train	crowd	ok
+स्वयं	oneself	expand	expand	0	m	1	1	train	oneself	ok
+सल्लाहकार	adviser	expand	expand	0	h	1	1	train	adviser	ok
+अभियोग	charge	expand	expand	0	h	1	1	train	charge	ok
+कब्जा	possession	expand	expand	0	m	1	1	train	possession	ok
+बानी	habit	expand	expand	0	m	1	1	train	habit	ok
+शल्यक्रिया	surgery	expand	expand	0	h	1	1	train	surgery	ok
+लेख	article	expand	expand	0	h	1	1	train	article	ok
+होमस्टे	homestay	expand	expand	0	h	1	1	train	homestay	ok
+हजारौं	thousands	expand	expand	0	h	1	1	train	thousands	ok
+शुभकामना	greetings	expand	expand	0	m	1	1	train	greetings	ok
+अलग	separate	expand	expand	0	h	1	1	train	separate	ok
+विविध	various	expand	expand	0	h	1	1	dev	various	ok
+अञ्चल	zone	expand	expand	0	h	1	1	train	zone	ok
+परिचय	identity	expand	expand	0	h	1	1	train	identity	fix
+दक्ष	skilled	expand	expand	0	h	1	1	train	skilled	ok
+प्रशोधन	processing	expand	expand	0	m	1	1	train	processing	ok
+पत्राचार	correspondence	expand	expand	0	h	1	1	train	correspondence	ok
+मानसिकता	mentality	expand	expand	0	h	1	1	train	mentality	ok
+फर्म	firm	expand	expand	0	h	1	1	train	firm	ok
+सशक्त	empowered	expand	expand	0	m	1	1	test	empowered	ok
+प्रयत्न	effort	expand	expand	0	h	1	1	train	effort	ok
+अभियुक्त	accused	expand	expand	0	h	1	1	train	accused	ok
+विभागीय	departmental	expand	expand	0	m	1	1	train	departmental	ok
+आठौं	eighth	expand	expand	0	h	1	1	test	eighth	ok
+क्रमशः	gradually	expand	expand	0	m	1	1	train	gradually	ok
+पर्खाल	wall	expand	expand	0	h	1	1	test	wall	ok
+इन्जिनियरिङ	engineering	expand	expand	0	h	1	1	train	engineering	ok
+अंश	portion	expand	expand	0	m	1	1	train	portion	ok
+वक्तव्य	statement	expand	expand	0	h	1	1	dev	statement	ok
+टावर	tower	expand	expand	0	h	1	1	dev	tower	ok
+करिडोर	corridor	expand	expand	0	h	1	1	test	corridor	ok
+राष्ट्रियता	nationalism	expand	expand	0	h	1	1	train	nationalism	fix
+निवारण	prevention	expand	expand	0	m	1	1	train	prevention	ok
+भिन्न	different	expand	expand	0	h	1	1	test	different	ok
+त्रास	fear	expand	expand	0	h	1	1	test	fear	ok
+प्रेरणा	inspiration	expand	expand	0	h	1	1	train	inspiration	ok
+निकास	solution	expand	expand	0	m	1	1	train	solution	fix
+सूचीकृत	listed	expand	expand	0	m	1	1	train	listed	ok
+कोषाध्यक्ष	treasurer	expand	expand	0	h	1	1	train	treasurer	ok
+श्रेणी	category	expand	expand	0	h	1	1	train	category	ok
+प्राचीन	ancient	expand	expand	0	h	1	1	train	ancient	ok
+मिलेमतो	collusion	expand	expand	0	m	1	1	train	collusion	ok
+सुखी	happy	expand	expand	0	h	1	1	train	happy	ok
+डेब्यु	debut	expand	expand	0	h	1	1	train	debut	ok
+सद्भाव	harmony	expand	expand	0	m	1	1	train	harmony	fix
+आइतवार	Sunday	expand	expand	0	h	1	1	train	sunday	ok
+क्विन्टल	quintal	expand	expand	0	h	1	1	test	quintal	ok
+अधिग्रहण	acquisition	expand	expand	0	h	1	1	train	acquisition	ok
+इन्डियन	Indian	expand	expand	0	h	1	1	train	indian	ok
+असहमति	disagreement	expand	expand	0	h	1	1	test	disagreement	ok
+ओरालो	descent	expand	expand	0	m	1	1	train	descent	ok
+शृंखला	series	expand	expand	0	h	1	1	train	series	ok
+मर्यादा	dignity	expand	expand	0	m	1	1	train	dignity	ok
+सहजता	ease	expand	expand	0	m	1	1	test	ease	ok
+त्रुटि	error	expand	expand	0	h	1	1	train	error	ok
+परिपाटी	tradition	expand	expand	0	m	1	1	train	tradition	ok
+कठोर	harsh	expand	expand	0	h	1	1	train	harsh	ok
+मधेशी	Madhesi	expand	expand	0	m	1	1	train	madhesi	ok
+अटो	auto	expand	expand	0	m	1	1	dev	auto	ok
+सिक्किम	Sikkim	expand	expand	0	h	1	1	train	sikkim	ok
+आरक्षण	reservation	expand	expand	0	h	1	1	train	reservation	ok
+फौजदारी	criminal	expand	expand	0	h	1	1	train	criminal	ok
+शनिवार	Saturday	expand	expand	0	h	1	1	dev	saturday	ok
+क्रस	cross	expand	expand	0	h	1	1	test	cross	ok
+लाइट	light	expand	expand	0	h	1	1	train	light	ok
+दमन	suppression	expand	expand	0	h	1	1	train	suppression	ok
+निम्न	lower	expand	expand	0	m	1	1	train	lower	ok
+हेलिकोप्टर	helicopter	expand	expand	0	h	1	1	train	helicopter	ok
+शर्त	condition	expand	expand	0	h	1	1	train	condition	ok
+आयु	age	expand	expand	0	h	1	1	train	age	ok
+शिक्षित	educated	expand	expand	0	h	1	1	test	educated	ok
+गोदाम	warehouse	expand	expand	0	h	1	1	train	warehouse	ok
+प्रतीक्षा	wait	expand	expand	0	h	1	1	train	wait	ok
+माफी	pardon	expand	expand	0	m	1	1	train	pardon	ok
+भाषिक	linguistic	expand	expand	0	m	1	1	train	linguistic	ok
+गुजारा	livelihood	expand	expand	0	m	1	1	dev	livelihood	ok
+सर्वोत्कृष्ट	best	expand	expand	0	m	1	1	test	best	ok
+फ्यान	fan	expand	expand	0	h	1	1	dev	fan	ok
+संरक्षित	protected	expand	expand	0	h	1	1	train	protected	ok
+जोखिमपूर्ण	risky	expand	expand	0	h	1	1	test	risky	ok
+रेल्वे	railway	expand	expand	0	h	1	1	dev	railway	ok
+डिफेन्डर	defender	expand	expand	0	h	1	1	train	defender	ok
+धावनमार्ग	runway	expand	expand	0	m	1	1	test	runway	ok
+कमरेड	comrade	expand	expand	0	h	1	1	test	comrade	ok
+सार	essence	expand	expand	0	m	1	1	train	essence	ok
+आन्दोलनकारी	protester	expand	expand	0	h	1	1	train	protester	ok
+पानीजहाज	ship	expand	expand	0	h	1	1	train	ship	ok
+बहाव	flow	expand	expand	0	m	1	1	train	flow	ok
+आश्रित	dependent	expand	expand	0	h	1	1	dev	dependent	ok
+आरम्भ	beginning	expand	expand	0	h	1	1	test	beginning	ok
+पुनरावेदन	appeal	expand	expand	0	h	1	1	dev	appeal	ok
+लाइभ	live	expand	expand	0	h	1	1	train	live	ok
+कास्य	bronze	expand	expand	0	h	1	1	train	bronze	ok
+सतर्कता	alertness	expand	expand	0	m	1	1	train	alertness	ok
+न्यूनीकरण	reduction	expand	expand	0	m	1	1	train	reduction	ok
+विश्लेषक	analyst	expand	expand	0	h	1	1	test	analyst	ok
+राष्ट्रवादी	nationalist	expand	expand	0	h	1	1	train	nationalist	ok
+फितलो	weak	expand	expand	0	m	1	1	dev	weak	ok
+रोमाञ्चक	thrilling	expand	expand	0	h	1	1	test	thrilling	ok
+कल्याणकारी	welfare	expand	expand	0	m	1	1	test	welfare	ok
+प्रेमी	lover	expand	expand	0	h	1	1	test	lover	ok
+प्रतिष्ठित	prestigious	expand	expand	0	h	1	1	train	prestigious	ok
+हेल्थ	health	expand	expand	0	h	1	1	train	health	ok
+दुर्भाग्य	misfortune	expand	expand	0	h	1	1	train	misfortune	ok
+उत्तरदायी	accountable	expand	expand	0	h	1	1	test	accountable	ok
+वैवाहिक	marital	expand	expand	0	h	1	1	train	marital	ok
+जीविकोपार्जन	livelihood	expand	expand	0	h	1	1	dev	livelihood	ok
+सजग	aware	expand	expand	0	m	1	1	test	aware	ok
+जुस	juice	expand	expand	0	h	1	1	train	juice	ok
+भंग	dissolved	expand	expand	0	m	1	1	test	dissolved	ok
+पकड	grip	expand	expand	0	m	1	1	train	grip	fix
+पुनरागमन	comeback	expand	expand	0	m	1	1	dev	comeback	fix
+अर्डर	order	expand	expand	0	h	1	1	dev	order	ok
+गस्ती	patrol	expand	expand	0	h	1	1	train	patrol	ok
+बुकिङ	booking	expand	expand	0	h	1	1	train	booking	ok
+अठोट	resolve	expand	expand	0	m	1	1	train	resolve	ok
+लिपि	script	expand	expand	0	h	1	1	test	script	ok
+लोपोन्मुख	endangered	expand	expand	0	h	1	1	test	endangered	ok
+शास्त्र	scripture	expand	expand	0	h	1	1	train	scripture	ok
+सर्ट	shirt	expand	expand	0	h	1	1	train	shirt	ok
+सञ्चय	savings	expand	expand	0	m	1	1	train	savings	ok
+एभरेस्ट	Everest	expand	expand	0	h	1	1	train	everest	ok
+डेनमार्क	Denmark	expand	expand	0	h	1	1	test	denmark	ok
+अराजकता	anarchy	expand	expand	0	h	1	1	test	anarchy	ok
+गल्ली	alley	expand	expand	0	h	1	1	train	alley	ok
+रस	juice	expand	expand	0	m	1	1	train	juice	ok
+अस्वस्थ	unwell	expand	expand	0	h	1	1	dev	unwell	ok
+अभिनन्दन	felicitation	expand	expand	0	m	1	1	train	felicitation	fix
+मातृ	maternal	expand	expand	0	m	1	1	train	maternal	ok
+केन्द्रिय	central	expand	expand	0	m	1	1	train	central	ok
+हाइड्रोपावर	hydropower	expand	expand	0	h	1	1	train	hydropower	ok
+ब्राण्ड	brand	expand	expand	0	h	1	1	train	brand	ok
+ट्वीटर	Twitter	expand	expand	0	h	1	1	train	twitter	ok
+एचआईभी	HIV	expand	expand	0	h	1	1	train	hiv	ok
+कमेडी	comedy	expand	expand	0	h	1	1	train	comedy	ok
+रंगमञ्च	theatre	expand	expand	0	h	1	1	train	theatre	ok
+फ्रिज	freeze	expand	expand	0	h	1	1	test	freeze	fix
+आरोपित	accused	expand	expand	0	m	1	1	train	accused	ok
+अघोषित	undeclared	expand	expand	0	m	1	1	test	undeclared	ok
+उत्साहजनक	encouraging	expand	expand	0	h	1	1	train	encouraging	ok
+क्रेडिट	credit	expand	expand	0	h	1	1	dev	credit	ok
+मनसुन	monsoon	expand	expand	0	h	1	1	train	monsoon	ok
+कार्यशाला	workshop	expand	expand	0	h	1	1	test	workshop	ok
+सरसफाई	sanitation	expand	expand	0	h	1	1	train	sanitation	ok
+आइफोन	iPhone	expand	expand	0	h	1	1	train	iphone	ok
+ब्याट्री	battery	expand	expand	0	h	1	1	train	battery	ok
+स्याहार	care	expand	expand	0	m	1	1	train	care	ok
+अमेरिकन	American	expand	expand	0	h	1	1	train	american	ok
+स्पेनिस	Spanish	expand	expand	0	h	1	1	dev	spanish	ok
+सरदर	average	expand	expand	0	m	1	1	train	average	ok
+देशव्यापी	nationwide	expand	expand	0	h	1	1	train	nationwide	ok
+जघन्य	heinous	expand	expand	0	h	1	1	train	heinous	ok
+पेन्टिङ	painting	expand	expand	0	h	1	1	train	painting	ok
+वर्षात	rainfall	expand	expand	0	m	1	1	train	rainfall	ok
+रुपैँया	rupee	expand	expand	0	h	1	1	dev	rupee	ok
+मौज्दात	reserves	expand	expand	0	m	1	1	test	reserves	fix
+स्तन	breast	expand	expand	0	h	1	1	dev	breast	ok
+माओ	Mao	expand	expand	0	h	1	1	train	mao	ok
+कान्छो	youngest	expand	expand	0	m	1	1	train	youngest	ok
+टनेल	tunnel	expand	expand	0	h	1	1	test	tunnel	ok
+सावधानी	caution	expand	expand	0	h	1	1	dev	caution	ok
+सिंगल	single	expand	expand	0	h	1	1	dev	single	ok
+विक्रेता	seller	expand	expand	0	h	1	1	train	seller	ok
+जवाफदेहिता	accountability	expand	expand	0	h	1	1	train	accountability	ok
+कमेन्ट	comment	expand	expand	0	h	1	1	train	comment	ok
+जन्मस्थल	birthplace	expand	expand	0	h	1	1	train	birthplace	ok
+प्रतिलिपि	copy	expand	expand	0	h	1	1	train	copy	ok
+ब्राह्मण	Brahmin	expand	expand	0	h	1	1	train	brahmin	ok
+प्रबल	strong	expand	expand	0	m	1	1	test	strong	ok
+कोलम्बिया	Colombia	expand	expand	0	h	1	1	train	colombia	ok
+फुड	food	expand	expand	0	h	1	1	train	meal	ok
+टायर	tire	expand	expand	0	h	1	1	train	tire	ok
+सभागृह	auditorium	expand	expand	0	h	1	1	train	auditorium	ok
+मुसलमान	Muslim	expand	expand	0	h	1	1	train	muslim	ok
+हाजिरी	attendance	expand	expand	0	h	1	1	train	attendance	ok
+मेट्रो	metro	expand	expand	0	h	1	1	train	metro	ok
+अन्तराल	period	expand	expand	0	h	1	1	train	period	fix
+कसरत	effort	expand	expand	0	h	1	1	train	effort	fix
+फ्रेन्च	French	expand	expand	0	h	1	1	dev	french	ok
+नवजात	newborn	expand	expand	0	h	1	1	train	newborn	ok
+अन्वेषण	exploration	expand	expand	0	h	1	1	dev	exploration	fix
+संरचनागत	structural	expand	expand	0	m	1	1	train	structural	ok
+पिङ	swing	expand	expand	0	m	1	1	train	swing	ok
+फन्ड	fund	expand	expand	0	h	1	1	dev	fund	ok
+किल्ला	fort	expand	expand	0	h	1	1	train	fort	ok
+इमान्दार	honest	expand	expand	0	h	1	1	dev	honest	ok
+सामथ्र्य	capacity	expand	expand	0	m	1	1	test	capacity	ok
+ट्रयाक्टर	tractor	expand	expand	0	h	1	1	train	tractor	ok
+पुजा	worship	expand	expand	0	h	1	1	train	worship	ok
+क्यानाडा	Canada	expand	expand	0	h	1	1	test	canada	ok
+जलाधार	watershed	expand	expand	0	m	1	1	test	watershed	ok
+धर्ती	earth	expand	expand	0	m	1	1	train	earth	ok
+डाइभर्सन	diversion	expand	expand	0	h	1	1	train	diversion	ok
+कर्नर	corner	expand	expand	0	h	1	1	test	corner	ok
+लागुऔषध	narcotics	expand	expand	0	h	1	1	dev	narcotics	ok
+संगत	companionship	expand	expand	0	m	1	1	train	companionship	fix
+माउन्टेन	mountain	expand	expand	0	h	1	1	test	mountain	ok
+बदली	cloudy	expand	expand	0	m	1	1	train	cloudy	fix
+प्रगाढ	close	expand	expand	0	m	1	1	test	close	fix
+आतुर	eager	expand	expand	0	m	1	1	train	eager	ok
+वासिङ्टन	Washington	expand	expand	0	h	1	1	train	washington	ok
+पाप	sin	expand	expand	0	h	1	1	train	sin	ok
+बलिदान	sacrifice	expand	expand	0	h	1	1	train	sacrifice	ok
+सामरिक	strategic	expand	expand	0	m	1	1	train	strategic	ok
+बेखबर	unaware	expand	expand	0	h	1	1	test	unaware	ok
+गजल	ghazal	expand	expand	0	h	1	1	train	ghazal	ok
+बोरिङ	drilling	expand	expand	0	h	1	1	train	drilling	fix
+आत्मा	soul	expand	expand	0	h	1	1	train	soul	ok
+मार्केटिङ	marketing	expand	expand	0	h	1	1	train	marketing	ok
+पर्चा	pamphlet	expand	expand	0	m	1	1	train	pamphlet	ok
+चल्ला	chick	expand	expand	0	h	1	1	train	chick	ok
+क्षणिक	momentary	expand	expand	0	m	1	1	train	momentary	ok
+पल्ट	time	expand	expand	0	m	1	1	train	time	ok
+गोर्खाली	Gurkha	expand	expand	0	m	1	1	dev	gurkha	ok
+तोरी	mustard	expand	expand	0	h	1	1	dev	mustard	ok
+चप्पल	sandal	expand	expand	0	h	1	1	train	sandal	ok
+गुटबन्दी	factionalism	expand	expand	0	m	1	1	train	factionalism	ok
+किराना	grocery	expand	expand	0	m	1	1	train	grocery	ok
+सेक्युरिटी	security	expand	expand	0	h	1	1	test	security	ok
+आमाबुबा	parents	expand	expand	0	h	1	1	train	parents	ok
+विद्वान	scholar	expand	expand	0	h	1	1	train	scholar	ok
+औपचारिकता	formality	expand	expand	0	h	1	1	train	formality	ok
+संगम	confluence	expand	expand	0	h	1	1	dev	confluence	ok
+भयानक	terrible	expand	expand	0	h	1	1	train	terrible	ok
+अन्डा	egg	expand	expand	0	h	1	1	dev	egg	ok
+मार्गदर्शन	guidance	expand	expand	0	h	1	1	train	guidance	ok
+ड्रेस	dress	expand	expand	0	h	1	1	dev	dress	ok
+धूवाँ	smoke	expand	expand	0	h	1	1	train	smoke	ok
+आशीर्वाद	blessing	expand	expand	0	h	1	1	train	blessing	ok
+प्रतिक्षा	waiting	expand	expand	0	m	1	1	test	waiting	ok
+अतः	hence	expand	expand	0	m	1	1	dev	hence	ok
+डिभाइस	device	expand	expand	0	h	1	1	train	device	ok
+जीवनी	biography	expand	expand	0	h	1	1	train	biography	ok
+नमस्ते	namaste	expand	expand	0	h	1	1	test	namaste	ok
+पहेँलो	yellow	expand	expand	0	h	1	1	train	yellow	ok
+रेटिङ	rating	expand	expand	0	h	1	1	train	rating	ok
+पछाडी	behind	expand	expand	0	m	1	1	train	behind	ok
+स्वामी	swami	expand	expand	0	m	1	1	train	swami	fix
+गैरजिम्मेवार	irresponsible	expand	expand	0	h	1	1	train	irresponsible	ok
+ब्रिज	bridge	expand	expand	0	h	1	1	test	bridge	ok
+पोजिसन	position	expand	expand	0	h	1	1	dev	position	ok
+संसोधन	amendment	expand	expand	0	m	1	1	dev	amendment	ok
+शिष्टाचार	etiquette	expand	expand	0	h	1	1	test	etiquette	ok
+पिक	peak	expand	expand	0	m	1	1	dev	peak	fix
+साम्राज्य	empire	expand	expand	0	h	1	1	train	empire	ok
+फ्लु	flu	expand	expand	0	h	1	1	test	flu	ok
+ब्यारेक	barracks	expand	expand	0	h	1	1	train	barracks	ok
+सेयरधनी	shareholder	expand	expand	0	h	1	1	dev	shareholder	ok
+रमणीय	beautiful	expand	expand	0	m	1	1	train	beautiful	ok
+स्वास्थ्यसेवा	healthcare	expand	expand	0	h	1	1	test	healthcare	ok
+एप्लिकेशन	application	expand	expand	0	h	1	1	train	application	ok
+औलो	malaria	expand	expand	0	h	1	1	test	malaria	ok
+भेष	disguise	expand	expand	0	m	1	1	test	disguise	ok
+केन्द्रबिन्दु	epicenter	expand	expand	0	m	1	1	test	epicenter	fix
+काला	black	expand	expand	0	m	1	1	dev	black	ok
+आलोचक	critic	expand	expand	0	h	1	1	dev	critic	ok
+पुनर्स्थापना	restoration	expand	expand	0	h	1	1	train	restoration	ok
+लिलाम	auction	expand	expand	0	h	1	1	train	auction	ok
+खुसियाली	celebration	expand	expand	0	m	1	1	dev	celebration	ok
+दृष्य	scenery	expand	expand	0	m	1	1	train	scenery	fix
+बदलिँदो	changing	expand	expand	0	h	1	1	dev	changing	ok
+प्रशंसक	fan	expand	expand	0	m	1	1	dev	fan	fix
+बिजेता	winner	expand	expand	0	h	1	1	train	winner	ok
+मोटर्स	motors	expand	expand	0	h	1	1	dev	motors	ok
+दिउसो	afternoon	expand	expand	0	h	1	1	train	afternoon	fix
+फेक	fake	expand	expand	0	h	1	1	train	fake	ok
+पदमुक्त	dismissed	expand	expand	0	m	1	1	train	dismissed	ok
+भिजिट	visit	expand	expand	0	h	1	1	train	visit	ok
+रक्षात्मक	defensive	expand	expand	0	h	1	1	train	defensive	ok
+लाभदायक	beneficial	expand	expand	0	h	1	1	dev	beneficial	ok
+सिरियल	serial	expand	expand	0	h	1	1	train	serial	ok
+त्रैमासिक	quarterly	expand	expand	0	h	1	1	dev	quarterly	ok
+बाउ	father	expand	expand	0	m	1	1	train	father	ok
+गैँडा	rhinoceros	expand	expand	0	h	1	1	train	rhinoceros	ok
+भर्‍याङ	ladder	expand	expand	0	h	1	1	dev	ladder	ok
+ऐक्यबद्धता	solidarity	expand	expand	0	h	1	1	train	solidarity	ok
+फ्रन्ट	front	expand	expand	0	h	1	1	train	front	ok
+भविष्यवाणी	prediction	expand	expand	0	h	1	1	train	prediction	ok
+मिल्स	mills	expand	expand	0	h	1	1	train	mills	ok
+आमसभा	rally	expand	expand	0	m	1	1	train	rally	ok
+भर्सन	version	expand	expand	0	h	1	1	dev	version	ok
+कथाकार	storyteller	expand	expand	0	h	1	1	train	storyteller	ok
+चोटपटक	injury	expand	expand	0	h	1	1	train	injury	ok
+भूतपूर्व	former	expand	expand	0	h	1	1	train	former	ok
+व्यङ्ग्य	satire	expand	expand	0	h	1	1	train	satire	ok
+बिराटनगर	Biratnagar	expand	expand	0	h	1	1	train	biratnagar	ok
+पृथक	separate	expand	expand	0	m	1	1	train	separate	ok
+पोलिसी	policy	expand	expand	0	h	1	1	train	policy	ok
+विज्ञता	expertise	expand	expand	0	h	1	1	train	expertise	ok
+बेकार	useless	expand	expand	0	h	1	1	train	useless	ok
+ड्राफ्ट	draft	expand	expand	0	h	1	1	train	draft	ok
+ममी	mom	expand	expand	0	m	1	1	train	mom	fix
+तरुल	yam	expand	expand	0	m	1	1	train	yam	ok

@@ -1,0 +1,21 @@
+loaded model_v2_procrustes/ (trained on splits train,dev, 4310 pairs)
+mapping: procrustes
+re-ranker: off
+
+split=test (752 pairs, 0 skipped)
+  ne->en (exact word)                n= 737  P@1 40.2% [ 37%- 44%]  P@5 65.4%  P@10 71.6%  unreachable 0
+     word forms merged (as shown)    n= 737  P@1 48.7%  P@5 69.3% [ 66%- 73%]  P@10 74.4%
+     source=seed                     n= 146  P@1 46.6% [ 39%- 55%]  P@5 75.3%  P@10 80.8%  unreachable 0
+     source=verb                     n=  17  P@1 47.1% [ 26%- 69%]  P@5 64.7%  P@10 76.5%  unreachable 0
+     source=pilot                    n=  57  P@1 31.6% [ 21%- 44%]  P@5 64.9%  P@10 70.2%  unreachable 0
+     source=expand                   n= 517  P@1 39.1% [ 35%- 43%]  P@5 62.7%  P@10 69.1%  unreachable 0
+     seed loanwords                  n=  15  P@1 60.0% [ 36%- 80%]  P@5 93.3%  P@10 93.3%  unreachable 0
+     seed native words               n= 131  P@1 45.0% [ 37%- 54%]  P@5 73.3%  P@10 79.4%  unreachable 0
+  ne->en (via normalizer)            n= 737  P@1 40.2% [ 37%- 44%]  P@5 65.4%  P@10 71.6%  unreachable 0
+     word forms merged (as shown)    n= 737  P@1 48.7%  P@5 69.3% [ 66%- 73%]  P@10 74.4%
+  en->ne                             n= 550  P@1 55.8% [ 52%- 60%]  P@5 73.3%  P@10 79.3%  unreachable 1
+     word forms merged (as shown)    n= 550  P@1 56.4%  P@5 73.8% [ 70%- 77%]  P@10 79.6%
+     source=seed                     n= 145  P@1 62.8% [ 55%- 70%]  P@5 76.6%  P@10 85.5%  unreachable 0
+     source=verb                     n=  16  P@1 56.2% [ 33%- 77%]  P@5 68.8%  P@10 81.2%  unreachable 1
+     source=pilot                    n=  51  P@1 49.0% [ 36%- 62%]  P@5 70.6%  P@10 74.5%  unreachable 0
+     source=expand                   n= 338  P@1 53.8% [ 49%- 59%]  P@5 72.5%  P@10 77.2%  unreachable 0

@@ -1,0 +1,16 @@
+
+== ne2en (n=4271, cross-validated, with re-ranker)
+  raw list           P@1  48.2  P@5  70.5  P@10  74.8
+  word forms merged  P@1  51.3  P@5  72.2 [70.9-73.6]  P@10  75.4
+  by confidence label (top-1 cosine): share of queries, answer 1st, answer in the 5 shown slots
+    high (>=0.55)         29.1% of queries   1st  72.0%   in top 5  89.6%
+    medium (0.45-0.55)    39.6% of queries   1st  51.4%   in top 5  74.2%
+    LOW (<0.45)           31.2% of queries   1st  31.8%   in top 5  53.4%
+
+== en2ne (n=3080, cross-validated, with re-ranker)
+  raw list           P@1  55.4  P@5  76.9  P@10  81.8
+  word forms merged  P@1  55.6  P@5  77.2 [75.7-78.7]  P@10  81.9
+  by confidence label (top-1 cosine): share of queries, answer 1st, answer in the 5 shown slots
+    high (>=0.55)         33.0% of queries   1st  73.9%   in top 5  91.2%
+    medium (0.45-0.55)    38.3% of queries   1st  55.5%   in top 5  80.1%
+    LOW (<0.45)           28.7% of queries   1st  34.5%   in top 5  57.4%

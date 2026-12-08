@@ -1,0 +1,1054 @@
+ne	en	ne_rank	en_rank	tag	loan	loan_auto	comp	comp_size	cv_rank	flags	action	note	en_rank_200k
+सरकार	government	14	121	noun	0	0.18	124	1	1				121
+काम	work	21	141	noun	0	0.4	125	1	1				141
+वर्ष	year	22	36	noun	0	0.0	126	1	2				36
+क्षेत्र	area	27	272	noun	0	0.0	28	2	2				272
+निर्माण	construction	30	984	noun	0	0.5	127	1	1				984
+दिन	day	35	113	noun	0	0.0	128	1	1				113
+प्रतिक्रिया	reaction	36	3118	noun	0	0.4	129	1	2320	cv_rank>100			3118
+स्थानीय	local	37	290	adjective	0	0.0	130	1	18				290
+हजार	thousand	39	4583	number	0	0.0	131	1	3				4583
+प्रदेश	province	42	2888	noun	0	0.44	132	1	389	cv_rank>100			2888
+प्रहरी	police	44	188	noun	0	0.29	29	2	1				188
+नयाँ	new	45	65	adjective	0	0.5	133	1	1				65
+हामी	we	46	38	other	0	0.0	134	1	4				38
+सय	hundred	47	3906	number	0	0.0	135	1	4				3906
+विकास	development	48	357	noun	0	0.2	136	1	3				357
+जिल्ला	district	49	769	noun	0	0.0	137	1	7				769
+कारण	reason	50	933	noun	0	0.67	138	1	1				933
+समय	time	51	59	noun	0	0.4	139	1	2				59
+कुरा	thing	53	493	noun	0	0.0	30	2	1				493
+दुई	two	55	54	number	0	0.0	140	1	5				54
+नाम	name	56	521	noun	0	1.0	141	1	1				521
+लाख	lakh	61	8430	number	0	1.0	142	1	14				8430
+धेरै	many	62	131	other	0	0.0	31	2	1	ne_multi_translation			131
+कार्यालय	office	63	362	noun	0	0.25	143	1	3				362
+अवस्था	condition	65	1333	noun	0	0.25	144	1	89				1333
+समिति	committee	66	956	noun	0	0.5	145	1	1				956
+कार्यक्रम	program	67	241	noun	0	0.55	146	1	20				241
+घर	house	69	541	noun	0	0.0	32	2	1	ne_multi_translation			541
+प्रमुख	chief	74	714	noun	0	0.33	147	1	2				714
+विषय	subject	75	1255	noun	0	0.25	148	1	79				1255
+खेल	game	76	94	noun	0	0.0	149	1	5				94
+सडक	road	78	635	noun	0	0.4	1	5	1	ne_multi_translation			635
+सुरु	start	79	284	noun	0	0.67	150	1	69				284
+समस्या	problem	85	600	noun	0	0.22	151	1	1				600
+पहिलो	first	86	56	number	0	0.0	152	1	1				56
+प्रक्रिया	process	87	472	noun	0	0.6	153	1	1				472
+अध्यक्ष	president	88	348	noun	0	0.2	33	2	6				348
+देश	country	90	198	noun	0	0.0	34	2	1	ne_multi_translation			198
+पार्टी	party	91	447	noun	1	1.0	154	1	1				447
+कानुन	law	93	404	noun	0	0.0	155	1	1				404
+भारत	India	94	563	name	0	0.0	156	1	1				563
+अन्तर्राष्ट्रिय	international	95	490	adjective	0	0.53	157	1	1				490
+रुपैयाँ	rupees	96	10402	noun	0	0.67	35	2	1	ne_multi_translation			10402
+प्रधानमन्त्री	premier	98	3928	noun	0	0.67	158	1	175	cv_rank>100	review	usual translation is the phrase prime_minister; premier acceptable	3928
+महिला	women	100	390	noun	0	0.33	8	3	1	ne_multi_translation			390
+आर्थिक	economic	101	418	adjective	0	0.29	159	1	1				418
+जानकारी	information	102	181	noun	0	0.4	36	2	29				181
+योजना	plan	119	326	noun	0	0.33	160	1	1				326
+बैंक	bank	120	761	noun	1	0.8	161	1	4				761
+बैठक	meeting	125	349	noun	0	0.29	37	2	2				349
+मन्त्रालय	ministry	126	2706	noun	0	0.73	162	1	2				2706
+कम्पनी	company	129	100	noun	1	1.0	163	1	1				100
+तीन	three	130	80	number	0	0.5	164	1	2				80
+बजेट	budget	131	647	noun	0	0.57	165	1	3				647
+निर्णय	decision	134	402	noun	0	0.25	166	1	2				402
+प्रयोग	use	135	204	noun	0	0.0	167	1	1				204
+जनता	people	140	68	noun	0	0.0	0	7	21	ne_multi_translation			68
+बजार	market	141	175	noun	0	0.29	38	2	1	ne_multi_translation			175
+निर्वाचन	election	145	631	noun	0	0.22	39	2	2				631
+कर्मचारी	employees	146	725	noun	0	0.22	168	1	4				725
+नेता	leader	150	614	noun	0	0.0	169	1	24				614
+सार्वजनिक	public	151	208	adjective	0	0.2	0	7	2				208
+लगानी	investment	152	615	noun	0	0.2	170	1	1				615
+केन्द्र	center	156	456	noun	0	0.75	171	1	6				456
+फोटो	photo	157	2534	noun	1	1.0	172	1	5				2534
+सहयोग	support	159	240	noun	0	0.22	40	2	4				240
+शब्द	word	160	1563	noun	0	0.33	173	1	7				1563
+विद्यालय	school	163	195	noun	0	0.25	41	2	1				195
+उत्पादन	production	165	620	noun	0	0.4	174	1	30				620
+कांग्रेस	Congress	166	837	name	0	0.8	175	1	385	cv_rank>100			837
+संविधान	constitution	167	4335	noun	0	0.36	176	1	1				4335
+राजनीतिक	political	168	450	adjective	0	0.4	177	1	2				450
+सदस्य	member	169	536	noun	0	0.0	178	1	1				536
+रकम	amount	173	907	noun	0	0.33	42	2	15				907
+शिक्षा	education	177	743	noun	0	0.29	179	1	1				743
+महिना	month	176	212	noun	0	0.67	180	1	1				212
+ठूलो	big	178	276	adjective	0	0.0	43	2	1	ne_multi_translation			276
+स्थान	place	179	220	noun	0	0.0	44	2	57				220
+अस्पताल	hospital	182	825	noun	0	0.89	2	4	1	ne_multi_translation			825
+स्वास्थ्य	health	188	492	noun	0	0.25	181	1	1				492
+खर्च	expenditure	189	9196	noun	0	0.4	182	1	1				9196
+गाउँ	village	194	2255	noun	0	0.0	45	2	1				2255
+पानी	water	202	393	noun	0	0.0	183	1	1				393
+समूह	group	207	229	noun	0	0.0	184	1	1				229
+व्यक्ति	person	209	571	noun	0	0.0	185	1	1				571
+विद्यार्थी	student	211	930	noun	0	0.4	46	2	2				930
+अधिकारी	officer	214	776	noun	0	0.57	186	1	70				776
+राम्रो	good	215	127	adjective	0	0.0	3	4	2	ne_multi_translation			127
+ठाउँ	place	220	220	noun	0	0.0	44	2	190	cv_rank>100			220
+छलफल	discussion	222	2060	noun	0	0.0	187	1	3				2060
+नेतृत्व	leadership	226	1274	noun	0	0.0	188	1	1				1274
+फिल्म	film	234	692	noun	1	1.0	189	1	2				692
+उद्योग	industry	240	313	noun	0	0.25	190	1	15				313
+घटना	incident	244	1291	noun	0	0.25	191	1	1				1291
+संस्था	organization	248	910	noun	0	0.22	192	1	1				910
+जग्गा	land	252	877	noun	0	0.0	9	3	2				877
+प्रतियोगिता	competition	253	936	noun	0	0.5	193	1	44				936
+मन्त्री	minister	256	1704	noun	0	0.89	194	1	1				1704
+अनुसन्धान	research	261	561	noun	0	0.22	195	1	7				561
+नीति	policy	264	651	noun	0	0.0	196	1	1				651
+नागरिक	citizen	267	4388	noun	0	0.25	197	1	3				4388
+सुरक्षा	security	270	371	noun	0	0.5	198	1	2				371
+राज्य	state	271	111	noun	0	0.0	199	1	13				111
+सम्बन्ध	relationship	273	1393	noun	0	0.18	200	1	1				1393
+अदालत	court	275	344	noun	0	0.33	47	2	2				344
+उपचार	treatment	279	1014	noun	0	0.22	201	1	2				1014
+परिवार	family	280	244	noun	0	0.0	202	1	1				244
+समाज	society	287	1979	noun	0	0.33	203	1	1				1979
+चीन	China	288	367	name	0	0.5	48	2	1				367
+कृषि	agriculture	289	4519	noun	0	0.25	204	1	1				4519
+मुद्दा	issue	292	458	noun	0	0.0	205	1	13				458
+मृत्यु	death	293	570	noun	0	0.4	206	1	14				570
+अधिकार	right	294	168	noun	0	0.33	207	1	316	cv_rank>100			168
+विश्व	world	298	157	noun	0	0.29	49	2	1				157
+बाटो	road	299	635	noun	0	0.0	1	5	6	ne_multi_translation			635
+विभाग	department	309	944	noun	0	0.0	208	1	1				944
+संख्या	number	330	246	noun	0	0.0	209	1	1				246
+मूल्य	price	321	422	noun	0	0.0	210	1	1				422
+अवसर	opportunity	325	703	noun	0	0.22	211	1	1				703
+सम्झौता	agreement	329	729	noun	0	0.44	212	1	1				729
+घोषणा	announcement	332	1744	noun	0	0.2	213	1	1				1744
+जीवन	life	342	258	noun	0	0.0	50	2	1				258
+आन्दोलन	movement	343	1895	noun	0	0.22	214	1	25				1895
+राष्ट्रपति	president	346	348	noun	0	0.5	33	2	1				348
+परिवर्तन	change	349	426	noun	0	0.22	215	1	1				426
+अन्तिम	final	350	323	adjective	0	0.33	216	1	5				323
+प्रश्न	question	372	801	noun	0	0.44	217	1	4				801
+हात	hand	373	660	noun	0	0.4	218	1	3				660
+वन	forest	378	5201	noun	0	0.0	10	3	1				5201
+प्रस्ताव	proposal	377	1357	noun	0	0.6	219	1	2				1357
+भवन	building	380	473	noun	0	0.5	220	1	1				473
+पैसा	money	387	237	noun	0	0.0	11	3	1	ne_multi_translation			237
+भूमि	land	389	877	noun	0	0.0	9	3	5252	cv_rank>100			877
+गीत	song	393	2216	noun	0	0.4	221	1	1				2216
+भाषा	language	407	1828	noun	0	0.0	222	1	1				1828
+पर्यटन	tourism	414	3410	noun	0	0.22	223	1	1				3410
+बिक्री	sales	417	295	noun	0	0.0	224	1	12				295
+सचिव	secretary	422	2175	noun	0	0.25	225	1	1				2175
+समुदाय	community	424	339	noun	0	0.22	226	1	1				339
+सुधार	improvement	427	2249	noun	0	0.2	227	1	2				2249
+सूचना	information	428	181	noun	0	0.22	36	2	2				181
+चुनाव	election	429	631	noun	0	0.29	39	2	2				631
+संरक्षण	protection	431	1764	noun	0	0.55	228	1	107	cv_rank>100			1764
+राजधानी	capital	436	652	noun	0	0.0	51	2	25				652
+गाडी	vehicle	438	1024	noun	0	0.0	12	3	4	ne_multi_translation			1024
+किसान	farmer	439	7301	noun	0	0.0	229	1	2				7301
+पत्रकार	journalist	446	5030	noun	0	0.18	230	1	1				5030
+सेना	army	451	2077	noun	0	0.0	52	2	2				2077
+विदेशी	foreign	456	754	adjective	0	0.0	231	1	1				754
+पोखरा	Pokhara	457	-1	name	0	1.0	232	1		en_not_in_top100k;en_in_top200k_only			101417
+राजनीति	politics	461	2029	noun	0	0.22	233	1	1				2029
+वातावरण	environment	465	1150	noun	0	0.5	234	1	1				1150
+प्रशासन	administration	467	804	noun	0	0.31	235	1	110	cv_rank>100			804
+मान्छे	people	468	68	noun	0	0.0	0	7	7	ne_multi_translation			68
+क्रिकेट	cricket	476	3941	noun	1	1.0	236	1	1				3941
+आमा	mother	477	852	noun	0	0.0	237	1	1				852
+विश्वास	trust	478	2071	noun	0	0.25	238	1	102	cv_rank>100			2071
+पुल	bridge	479	2683	noun	0	0.0	239	1	1				2683
+दुर्घटना	accident	484	1690	noun	0	0.4	240	1	1				1690
+फुटबल	football	492	723	noun	1	0.89	241	1	3				723
+प्रविधि	technology	498	454	noun	0	0.0	242	1	1				454
+यात्रा	journey	508	3899	noun	0	0.33	243	1	1				3899
+भूकम्प	earthquake	511	4116	noun	0	0.22	244	1	5				4116
+व्यापार	trade	512	664	noun	0	0.29	245	1	4				664
+आइतबार	Sunday	514	281	name	0	0.0	246	1	7				281
+सोमबार	Monday	520	217	name	0	0.29	247	1	5				217
+मंगलबार	Tuesday	627	215	name	0	0.0	53	2	4				215
+बुधबार	Wednesday	560	226	name	0	0.22	248	1	3				226
+बिहीबार	Thursday	660	224	name	0	0.25	249	1	1				224
+शुक्रबार	Friday	555	210	name	0	0.25	54	2	5				210
+शनिबार	Saturday	618	252	name	0	0.5	250	1	6				252
+कलेज	college	522	958	noun	1	0.57	251	1	2				958
+पुरुष	male	524	2866	adjective	0	0.0	0	7	1	ne_multi_translation			2866
+संसद	parliament	528	2952	noun	0	0.0	252	1	1				2952
+शिक्षक	teacher	537	1984	noun	0	0.29	13	3	1				1984
+यातायात	traffic	540	1147	noun	0	0.22	253	1	75				1147
+घाइते	injured	542	1238	noun	0	0.0	254	1	6				1238
+शक्ति	power	545	325	noun	0	0.0	55	2	7				325
+हत्या	murder	546	1693	noun	0	0.0	255	1	1				1693
+विरोध	protest	548	2464	noun	0	0.25	256	1	3				2464
+उमेर	age	550	813	noun	0	0.0	257	1	1				813
+मन्दिर	temple	556	10078	noun	0	0.25	258	1	1				10078
+रोग	disease	558	1935	noun	0	0.0	259	1	1				1935
+नदी	river	570	3257	noun	0	0.0	260	1	1				3257
+होटल	hotel	584	1639	noun	1	1.0	261	1	2				1639
+मैदान	field	591	434	noun	0	0.33	4	4	41				434
+ऋण	loan	597	1594	noun	0	0.0	262	1	11				1594
+विद्युत	electricity	1900	2460	noun	0	0.2	56	2	1				2460
+कथा	story	605	550	noun	0	0.4	263	1	10				550
+छोरा	son	614	831	noun	0	0.0	264	1	1				831
+छोरी	daughter	644	1211	noun	0	0.33	265	1	1				1211
+विश्वविद्यालय	university	623	1810	noun	0	0.31	266	1	1	en_spelling_collapsed_to_other_case			1810
+परीक्षा	exam	625	8168	noun	0	0.57	267	1	2				8168
+दक्षिण	south	626	1388	noun	0	0.33	268	1	2				1388
+इतिहास	history	633	576	noun	0	0.57	269	1	1				576
+खेती	farming	637	7297	noun	0	0.0	270	1	1				7297
+समाचार	news	640	303	noun	0	0.29	57	2	6				303
+पुस्तक	book	772	829	noun	0	0.33	14	3	1				829
+तरकारी	vegetables	773	6359	noun	0	0.2	15	3	4	ne_multi_translation			6359
+जमिन	land	788	877	noun	0	0.33	9	3	1				877
+भ्रष्टाचार	corruption	808	2873	noun	0	0.33	271	1	1				2873
+अमेरिका	America	809	508	name	0	1.0	272	1	99				508
+कामदार	workers	811	632	noun	0	0.44	273	1	1				632
+शरीर	body	820	772	noun	0	0.0	274	1	8				772
+सपना	dream	823	2768	noun	0	0.0	275	1	2				2768
+डलर	dollar	825	1075	noun	1	0.86	276	1	1				1075
+सम्पत्ति	property	826	676	noun	0	0.4	277	1	1				676
+आँखा	eyes	827	2163	noun	0	0.0	58	2	3	ne_multi_translation			2163
+कलाकार	artist	831	3038	noun	0	0.25	278	1	12				3038
+इन्टरनेट	internet	834	2973	noun	1	1.0	279	1	1				2973
+पुरस्कार	award	846	1285	noun	0	0.25	280	1	4				1285
+सत्ता	power	857	325	noun	0	0.0	55	2	177	cv_rank>100			325
+अर्थतन्त्र	economy	866	491	noun	0	0.22	281	1	1				491
+पश्चिम	west	906	2195	noun	0	0.29	282	1	4				2195
+फोन	phone	897	855	noun	1	1.0	283	1	1				855
+विमान	aircraft	898	2256	noun	0	0.0	59	2	2	ne_multi_translation			2256
+प्रेम	love	901	746	noun	0	0.0	60	2	3				746
+बच्चा	child	944	795	noun	0	0.0	5	4	1	ne_multi_translation			795
+डाक्टर	doctor	941	2447	noun	1	1.0	61	2	1	ne_multi_translation			2447
+धर्म	religion	988	4115	noun	0	0.29	284	1	1				4115
+मोबाइल	mobile	993	1077	noun	1	1.0	285	1	7				1077
+विज्ञान	science	994	1983	noun	0	0.25	286	1	1				1983
+भविष्य	future	1012	352	noun	0	0.0	287	1	1				352
+न्यायाधीश	judge	1013	1070	noun	0	0.25	288	1	4				1070
+आठ	eight	1022	439	number	0	0.0	289	1	2				439
+सात	seven	738	375	number	0	0.4	290	1	2				375
+पाँच	five	355	161	number	0	0.0	62	2	1				161
+चार	four	307	134	number	0	0.5	291	1	2				134
+लोकतन्त्र	democracy	939	2938	noun	0	0.36	292	1	2				2938
+वर्षा	rain	1059	2272	noun	0	0.4	293	1	3				2272
+मिडिया	media	1058	538	noun	1	0.8	294	1	1				538
+नाटक	drama	1067	3452	noun	0	0.0	295	1	7				3452
+पसल	shop	1094	2399	noun	0	0.4	16	3	1	ne_multi_translation			2399
+कोरिया	Korea	1097	4452	name	0	0.8	296	1	1				4452
+पाकिस्तान	Pakistan	1107	959	name	0	1.0	297	1	1				959
+राजा	king	737	6147	noun	0	0.0	298	1	3				6147
+काठमाडौं	Kathmandu	84	20188	name	0	0.89	299	1	24				20188
+नेपाल	Nepal	9	6960	name	0	1.0	300	1	7				6960
+नेपाली	Nepali	34	26643	name	0	1.0	301	1	1				26643
+उत्तर	north	765	1384	noun	0	0.33	302	1	9				1384
+खाना	food	893	560	noun	0	0.0	17	3	3	ne_multi_translation			560
+साथी	friend	961	1269	noun	0	0.0	63	2	1				1269
+मत	vote	661	642	noun	0	0.5	303	1	1				642
+स्कुल	school	739	195	noun	1	1.0	41	2	1				195
+सहर	city	749	219	noun	0	0.0	64	2	4				219
+औषधि	medicine	750	4011	noun	0	0.33	304	1	5				4011
+बच्चा	kid	944	3172	noun	0	0.0	5	4	97	ne_multi_translation			3172
+जनता	public	140	208	adjective	0	0.0	0	7	181	cv_rank>100;ne_multi_translation			208
+संवैधानिक	constitutional	1108	4832	adjective	0	0.31	305	1	2				4832
+जनशक्ति	manpower	1111	14800	noun	0	0.2	306	1	2				14800
+कम्युनिस्ट	communist	1112	7807	adjective	1	0.83	307	1	26				7807
+सजिलो	easy	1113	993	adjective	0	0.0	308	1	7				993
+दिल्ली	Delhi	1115	2585	name	0	0.67	309	1	2				2585
+मेला	fair	1116	1521	noun	0	0.0	310	1	6857	cv_rank>100			1521
+सही	correct	1122	3660	adjective	0	0.0	311	1	5				3660
+भेट	meeting	1124	349	noun	0	0.33	37	2	23				349
+मेयर	mayor	1125	2338	noun	1	0.8	312	1	3				2338
+अभिभावक	guardian	1127	17355	noun	0	0.0	313	1	147	cv_rank>100			17355
+बुद्ध	Buddha	1128	28113	name	0	1.0	314	1	2				28113
+जापान	Japan	1133	922	name	0	1.0	315	1	1				922
+लेखक	author	1135	1971	noun	0	0.0	316	1	19				1971
+ललितपुर	Lalitpur	1138	-1	name	0	1.0	317	1		en_not_in_top100k;en_in_top200k_only			153297
+धान	rice	1142	6012	noun	0	0.0	6	4	14	ne_multi_translation			6012
+फेसबुक	Facebook	1146	2538	name	0	0.75	318	1	1				2538
+सञ्चार	communication	1150	2778	noun	0	0.18	319	1	12				2778
+सम्पर्क	contact	1152	1158	noun	0	0.2	320	1	9				1158
+तर्क	argument	1154	3371	noun	0	0.25	321	1	10				3371
+गाह्रो	difficult	1156	808	adjective	0	0.0	65	2	2				808
+आवाज	voice	1157	1649	noun	0	0.5	322	1	17				1649
+भक्तपुर	Bhaktapur	1158	-1	name	0	1.0	323	1		en_not_in_top100k;en_in_top200k_only			183584
+नियुक्ति	appointment	1161	3369	noun	0	0.36	324	1	5				3369
+समर्थन	support	1163	240	noun	0	0.6	40	2	21				240
+बेलायत	Britain	1164	1503	name	0	0.5	325	1	1				1503
+कोठा	room	1166	835	noun	0	0.0	326	1	2				835
+बाढी	flood	1167	3881	noun	0	0.4	327	1	4				3881
+फोरम	forum	1168	3351	noun	1	1.0	328	1	127	cv_rank>100			3351
+संघर्ष	struggle	1170	2894	noun	0	0.4	329	1	1				2894
+पढाइ	study	1171	637	noun	0	0.4	330	1	322	cv_rank>100			637
+धारा	section	1172	1842	noun	0	0.0	331	1	318	cv_rank>100			1842
+रेल	train	1176	2035	noun	1	0.4	18	3	17	ne_multi_translation			2035
+मलेसिया	Malaysia	1177	4506	name	0	0.86	332	1	1				4506
+संगीत	music	1178	636	noun	0	0.33	333	1	1				636
+निर्यात	export	1181	3756	noun	0	0.44	334	1	2				3756
+वर्तमान	present	1183	1018	noun	0	0.4	335	1	968	cv_rank>100			1018
+बंगलादेश	Bangladesh	1189	5444	name	0	0.91	336	1	1				5444
+महोत्सव	festival	1190	2598	noun	0	0.4	19	3	1				2598
+शव	corpse	1197	20735	noun	0	0.33	337	1	10				20735
+जहाज	ship	1199	2666	noun	0	0.0	338	1	41				2666
+संसार	world	1205	157	noun	0	0.29	49	2	1				157
+क्याम्पस	campus	1210	1869	noun	1	0.89	339	1	5				1869
+कर्जा	debt	1211	968	noun	0	0.0	340	1	20				968
+ट्रम्प	Trump	1212	13034	name	0	1.0	341	1	11995	en_spelling_collapsed_to_other_case;cv_rank>100	keep_note	Nepali side fine (neighbours ओबामा पुटिन); low rank is the 2013 English vectors (era mismatch)	13034
+गुणस्तर	quality	1213	694	noun	0	0.22	342	1	1				694
+ऐतिहासिक	historic	1214	2655	adjective	0	0.67	343	1	3				2655
+बासिन्दा	resident	1215	2020	noun	0	0.44	344	1	145	cv_rank>100			2020
+कमी	shortage	1216	5295	noun	0	0.0	345	1	261	cv_rank>100			5295
+फैसला	verdict	1218	4836	noun	0	0.0	346	1	2				4836
+प्रशिक्षण	training	1219	735	noun	0	0.36	347	1	1				735
+अभिनय	acting	1221	2526	noun	0	0.29	348	1	681	cv_rank>100			2526
+परिणाम	result	1223	610	noun	0	0.25	349	1	12				610
+शीर्ष	top	1224	213	noun	0	0.0	350	1	2				213
+विधि	method	1225	4075	noun	0	0.4	351	1	1				4075
+आलोचना	criticism	1228	2911	noun	0	0.0	352	1	1				2911
+साहित्य	literature	1230	7609	noun	0	0.22	353	1	3				7609
+खबर	news	1231	303	noun	0	0.0	57	2	2				303
+कृष्ण	Krishna	1233	22183	name	0	0.86	354	1	48				22183
+जनसंख्या	population	1237	1381	noun	0	0.2	355	1	1				1381
+प्रेस	press	1238	1262	noun	1	0.86	356	1	5				1262
+मार्ग	route	1243	3097	noun	0	0.4	357	1	2				3097
+हिजो	yesterday	1246	616	other	0	0.0	358	1	150	cv_rank>100			616
+हस्ताक्षर	signature	1248	5207	noun	0	0.55	359	1	2184	cv_rank>100			5207
+प्रकृति	nature	1252	1963	noun	0	0.29	360	1	1				1963
+श्रीमती	Mrs	1256	5544	name	0	0.29	361	1	1244	cv_rank>100	review	title token; Mrs / Mrs. variants	5544
+मतदान	voting	1258	2345	noun	0	0.5	362	1	3				2345
+गोली	bullet	1260	8867	noun	0	0.33	363	1	33				8867
+उपन्यास	novel	1267	4098	noun	0	0.29	364	1	5				4098
+सन्देश	message	1268	1237	noun	0	0.5	365	1	1				1237
+परम्परा	tradition	1276	3542	noun	0	0.2	366	1	1				3542
+जलविद्युत	hydropower	3411	31135	noun	0	0.17	367	1	2				31135
+व्यापारी	businessman	1280	6306	noun	0	0.0	66	2	14	ne_multi_translation			6306
+नगद	cash	1282	812	noun	0	0.0	11	3	1				812
+फोहोर	garbage	1283	7856	noun	0	0.29	368	1	2				7856
+सिद्धान्त	theory	1284	5003	noun	0	0.29	369	1	49				5003
+सजाय	punishment	1285	5517	noun	0	0.22	67	2	4				5517
+आपूर्ति	supply	1297	1465	noun	0	0.29	370	1	1				1465
+पूजा	worship	1298	8045	noun	0	0.33	371	1	10				8045
+कला	art	1299	1451	noun	0	0.0	372	1	1				1451
+पीडा	pain	1300	2202	noun	0	0.5	373	1	35				2202
+द्वन्द्व	conflict	1301	2358	noun	0	0.18	374	1	2				2358
+चिया	tea	1302	4658	noun	0	0.0	375	1	5				4658
+प्रकाश	light	1303	1056	adjective	0	0.0	68	2	809	cv_rank>100			1056
+कविता	poem	1305	14674	noun	0	0.0	376	1	3				14674
+उपत्यका	valley	1306	9137	noun	0	0.0	377	1	39	en_spelling_collapsed_to_other_case			9137
+प्रगति	progress	1307	1463	noun	0	0.6	378	1	1				1463
+आधुनिक	modern	1311	2360	adjective	0	0.57	379	1	1				2360
+स्वतन्त्रता	freedom	1312	2431	noun	0	0.18	380	1	3				2431
+राजदूत	ambassador	1313	5150	noun	0	0.2	381	1	1				5150
+ग्रामीण	rural	1316	2524	adjective	0	0.29	382	1	1				2524
+हित	interest	1318	558	noun	0	0.29	69	2	1008	cv_rank>100			558
+उद्धार	rescue	1322	2381	noun	0	0.33	383	1	1				2381
+ग्राहक	customer	1326	1270	noun	0	0.22	384	1	2				1270
+दरबार	palace	1335	13099	noun	0	0.0	385	1	1				13099
+जंगल	jungle	1337	13890	noun	0	0.86	10	3	23	ne_multi_translation			13890
+तेल	oil	1338	481	noun	0	0.0	386	1	5				481
+माया	love	1340	746	noun	0	0.0	60	2	1				746
+हिमाल	Himalayas	1349	35589	name	0	0.86	20	3	3	ne_multi_translation			35589
+संकेत	signal	1354	3724	noun	0	0.29	387	1	5				3724
+जेल	jail	1357	1762	noun	1	1.0	388	1	2				1762
+बहुमत	majority	1364	1368	noun	0	0.5	389	1	3				1368
+दूध	milk	1371	4806	noun	0	0.0	70	2	1				4806
+सन्तान	offspring	1374	17519	noun	0	0.36	390	1	18				17519
+गुगल	Google	1373	1641	name	0	1.0	391	1	64				1641
+माटो	soil	1383	4699	noun	0	0.0	21	3	2	ne_multi_translation			4699
+बिदा	leave	1391	785	noun	0	0.0	392	1	1287	cv_rank>100			785
+बम	bomb	1393	2851	noun	1	0.8	393	1	12				2851
+मौसम	weather	1408	1390	noun	0	0.0	394	1	1				1390
+युद्ध	war	1412	556	noun	0	0.0	395	1	1				556
+सैनिक	soldier	1413	3639	noun	0	0.29	396	1	14				3639
+अनुहार	face	1421	501	noun	0	0.0	71	2	97				501
+डर	fear	1422	1898	noun	0	0.5	72	2	2				1898
+मुख	mouth	1428	4316	noun	0	0.5	397	1	1				4316
+मानसिक	mental	1433	5129	adjective	0	0.5	398	1	1				5129
+कठिन	difficult	1439	808	adjective	0	0.44	65	2	2				808
+तथ्य	fact	1440	593	noun	0	0.33	399	1	117	cv_rank>100			593
+बिजुली	electricity	1449	2460	noun	0	0.22	56	2	1				2460
+पहाडी	hilly	1448	30824	adjective	0	0.33	400	1	5				30824
+पोखरी	pond	1458	10274	noun	0	0.33	401	1	2				10274
+सगरमाथा	Everest	1462	21027	name	0	0.44	402	1	4				21027
+प्रमाण	evidence	1465	985	noun	0	0.25	403	1	1				985
+टिकट	ticket	1477	2467	noun	1	1.0	404	1	1				2467
+पहाड	mountain	1479	4890	noun	0	0.0	20	3	8				4890
+ग्यास	gas	1475	979	noun	1	0.8	405	1	1				979
+दूतावास	embassy	1491	6578	noun	0	0.25	406	1	2				6578
+खतरा	danger	1494	3149	noun	0	0.29	407	1	2				3149
+राणा	Rana	1495	26208	name	0	1.0	408	1	776	cv_rank>100			26208
+इन्जिनियर	engineer	1498	4982	noun	1	0.67	409	1	1				4982
+निष्कर्ष	conclusion	1499	4523	noun	0	0.36	410	1	14				4523
+गोरखा	Gorkha	1500	-1	name	0	1.0	411	1		en_not_in_top100k;en_in_top200k_only			123450
+हार	defeat	1503	2106	noun	0	0.0	73	2	3				2106
+आगो	fire	1509	544	noun	0	0.0	74	2	5				544
+गरिब	poor	1524	1268	adjective	0	0.4	412	1	9				1268
+क्यान्सर	cancer	1540	1653	noun	1	0.67	413	1	3				1653
+कपडा	cloth	1577	15209	noun	0	0.33	22	3	13	ne_multi_translation			15209
+दुख	sorrow	1576	19606	noun	0	0.0	414	1	13				19606
+संकट	crisis	1572	990	noun	0	0.29	415	1	1				990
+कार्ड	card	1536	2042	noun	1	1.0	416	1	1				2042
+घाटा	deficit	1535	1792	noun	0	0.33	417	1	3				1792
+प्रतिबन्ध	ban	1539	1839	noun	0	0.5	418	1	126	cv_rank>100			1839
+चोरी	theft	1568	4045	noun	0	0.0	419	1	1				4045
+दृश्य	scene	1565	1304	noun	0	0.33	420	1	39				1304
+पदक	medal	1564	6872	noun	0	0.33	421	1	1				6872
+निकुञ्ज	park	1567	1696	noun	0	0.29	422	1	68				1696
+माछा	fish	1616	2388	noun	0	0.0	423	1	1				2388
+सत्य	truth	1618	2787	noun	0	0.33	424	1	1				2787
+गरिबी	poverty	1622	3555	noun	0	0.29	425	1	1				3555
+किलो	kilogram	1623	20157	noun	0	0.57	426	1	1				20157
+निवास	residence	1635	3976	noun	0	0.25	427	1	1				3976
+रगत	blood	1650	1574	noun	0	0.0	75	2	1				1574
+मेसिन	machine	1666	3192	noun	1	0.67	76	2	2				3192
+चामल	rice	1680	6012	noun	0	0.0	6	4	3				6012
+जागिर	job	1691	372	noun	0	0.4	428	1	4				372
+किताब	book	1702	829	noun	0	0.4	14	3	1				829
+रात	night	1724	221	other	0	0.4	77	2	1				221
+चिनी	sugar	1725	5505	noun	0	0.0	429	1	2				5505
+मासु	meat	1737	4223	noun	0	0.5	430	1	1				4223
+सिमेन्ट	cement	1743	7433	noun	1	0.75	431	1	3				7433
+हतियार	weapon	1716	4145	noun	0	0.0	432	1	3				4145
+कार	car	1752	385	noun	1	1.0	12	3	1				385
+काठ	wood	1765	4975	noun	0	0.0	433	1	2				4975
+रातो	red	1772	1618	adjective	0	0.5	78	2	2				1618
+कालो	black	1777	987	adjective	0	0.4	434	1	2				987
+ढुंगा	stone	1806	6128	noun	0	0.0	79	2	11	ne_multi_translation			6128
+खेत	field	1811	434	noun	0	0.0	4	4	525	cv_rank>100;ne_multi_translation			434
+हिउँ	snow	1856	2387	noun	0	0.0	435	1	1				2387
+हप्ता	week	1873	116	noun	0	0.0	436	1	2				116
+फूल	flower	1906	11289	noun	0	0.67	437	1	1				11289
+रेडियो	radio	1942	1691	noun	1	0.8	438	1	1				1691
+युवती	girl	1953	1408	noun	0	0.0	23	3	1				1408
+बुबा	father	1995	913	noun	0	0.0	80	2	1				913
+टेलिभिजन	television	1997	1078	noun	1	0.6	439	1	1				1078
+गायक	singer	2001	3076	noun	0	0.29	440	1	3				3076
+शून्य	zero	2005	4200	number	0	0.0	441	1	75				4200
+साउदी	Saudi	2006	5969	name	0	1.0	442	1	5				5969
+जन्म	birth	2034	3242	noun	0	0.0	443	1	1				3242
+रिपोर्ट	report	2035	243	noun	1	1.0	444	1	1				243
+नोट	note	2040	1734	noun	1	1.0	445	1	628	cv_rank>100			1734
+धनी	rich	2046	2242	adjective	0	0.0	446	1	4				2242
+कवि	poet	2151	12709	noun	0	0.0	447	1	1				12709
+गाई	cow	2161	11276	noun	0	0.0	448	1	2				11276
+कुखुरा	chicken	2165	6108	noun	0	0.67	81	2	2	ne_multi_translation			6108
+बालुवा	sand	2168	6131	noun	0	0.0	449	1	1				6131
+युरोप	Europe	2181	778	name	0	0.8	450	1	1				778
+आकाश	sky	2184	5699	noun	0	0.5	451	1	2				5699
+हात्ती	elephant	2205	13033	noun	0	0.29	452	1	7				13033
+हिन्दु	Hindu	2223	11716	name	0	1.0	82	2	3				11716
+रूख	tree	2225	3150	noun	0	0.5	453	1	2				3150
+पेट्रोल	petrol	2233	9394	noun	1	1.0	454	1	3				9394
+रेशम	silk	2246	19068	noun	0	0.33	455	1	5727	cv_rank>100	exclude_train	corpus sense is a personal name: neighbours रेशमलाल तेजुलाल	19068
+कागज	paper	2272	1475	noun	0	0.0	456	1	5				1475
+प्रदूषण	pollution	2274	5652	noun	0	0.4	457	1	1				5652
+हङकङ	Hong_Kong	2276	2833	name	0	0.8	458	1	5	en_candidate_rejected:phrase	phrase	gold is a phrase token; rejected by the English candidate filter	2833
+मकै	maize	2343	21577	noun	0	0.5	83	2	27	ne_multi_translation			21577
+दिदी	sister	2347	2407	noun	0	0.0	84	2	5				2407
+ब्राजिल	Brazil	2349	2568	name	0	1.0	459	1	2				2568
+हावा	wind	2375	2298	noun	0	0.4	85	2	13	ne_multi_translation			2298
+फलफूल	fruit	2378	5169	noun	0	0.29	86	2	3				5169
+छाला	skin	2382	3518	noun	0	0.0	460	1	1				3518
+सूर्य	sun	2313	4128	noun	0	0.4	461	1	2				4128
+शिव	Shiva	2317	59388	name	0	1.0	462	1	1				59388
+पति	husband	2323	1292	noun	0	0.0	87	2	4				1292
+पत्नी	wife	2085	783	noun	0	0.0	463	1	2				783
+रंग	color	2331	2689	noun	0	0.4	464	1	1				2689
+मुद्रा	currency	2338	2325	noun	0	0.25	465	1	2				2325
+अफगानिस्तान	Afghanistan	2340	1196	name	0	1.0	466	1	4				1196
+मुस्लिम	Muslim	2401	2501	name	0	1.0	467	1	1				2501
+अस्ट्रेलिया	Australia	2031	904	name	0	0.89	468	1	2				904
+साइकल	bicycle	2097	9020	noun	1	0.57	88	2	2	ne_multi_translation			9020
+पशु	animal	2109	2801	noun	0	0.0	89	2	1				2801
+मृतक	deceased	2117	9895	adjective	0	0.29	469	1	1				9895
+क्षेत्रफल	area	2128	272	noun	0	0.0	28	2	15				272
+भिसा	visa	2140	7920	noun	0	0.5	470	1	2				7920
+भाषण	speech	2145	1682	noun	0	0.33	471	1	2				1682
+ब्याज	interest	2157	558	noun	0	0.0	69	2	110	cv_rank>100			558
+चेतना	consciousness	2154	11700	noun	0	0.18	472	1	9				11700
+फ्रान्स	France	1607	1251	name	0	0.75	473	1	1				1251
+जर्मनी	Germany	1833	1420	name	0	0.75	474	1	4				1420
+कतार	Qatar	1926	6521	name	0	1.0	475	1	4				6521
+ट्रक	truck	1936	2084	noun	1	1.0	476	1	1				2084
+भाइ	brother	1935	1722	noun	0	0.0	90	2	1				1722
+शहर	city	1966	219	noun	0	0.0	64	2	3				219
+सम्झना	memory	1983	2654	noun	0	0.29	477	1	55				2654
+टन	ton	1971	6653	noun	1	1.0	478	1	119	cv_rank>100			6653
+कुमार	Kumar	1334	14305	name	0	1.0	479	1	111	cv_rank>100			14305
+तेस्रो	third	421	194	number	0	0.67	480	1	3				194
+चौथो	fourth	1099	425	number	0	0.4	481	1	6				425
+नौ	nine	1611	595	number	0	0.0	482	1	6				595
+कात्तिक	Kartik	1292	-1	name	0	0.75	483	1		en_not_in_top100k;en_in_top200k_only			104155
+कम्प्युटर	computer	2419	1279	noun	1	0.91	484	1	1				1279
+भुटान	Bhutan	2433	26106	name	0	1.0	485	1	4				26106
+फाइल	file	2436	2281	noun	1	1.0	486	1	107	cv_rank>100			2281
+सर्वेक्षण	survey	2439	1480	noun	0	0.67	487	1	1				1480
+घाम	sunshine	2444	12816	noun	0	0.0	488	1	5				12816
+मूर्ति	statue	2447	9791	noun	0	0.33	489	1	3				9791
+आपत्ति	objection	2450	13932	noun	0	0.25	490	1	54				13932
+आदिवासी	indigenous	2454	9968	adjective	0	0.5	491	1	8				9968
+राजकुमार	prince	2456	15743	noun	0	0.44	492	1	96				15743
+नहर	canal	2459	12848	noun	0	0.33	493	1	3				12848
+भ्रम	confusion	2460	6583	noun	0	0.0	494	1	62				6583
+विभाजन	division	2463	1440	noun	0	0.5	495	1	177	cv_rank>100			1440
+घोषणापत्र	manifesto	2469	19078	noun	0	0.36	496	1	4				19078
+हल्ला	noise	2481	4701	noun	0	0.0	497	1	260	cv_rank>100			4701
+गर्मी	heat	2488	2349	noun	0	0.0	91	2	26	ne_multi_translation			2349
+कुकुर	dog	2496	2043	noun	0	0.0	498	1	8				2043
+कर्तव्य	duty	2498	2493	noun	0	0.29	499	1	22				2493
+आत्महत्या	suicide	2509	3921	noun	0	0.0	500	1	3				3921
+बन्दरगाह	port	2512	3705	noun	0	0.22	501	1	26				3705
+सागर	ocean	2514	5738	noun	0	0.0	24	3	1963	cv_rank>100			5738
+धन्यवाद	thanks	2521	2243	other	0	0.22	502	1	517	cv_rank>100			2243
+रेलमार्ग	railway	2533	9144	noun	0	0.5	18	3	1				9144
+अभिनेता	actor	2542	2668	noun	0	0.33	503	1	2				2668
+शताब्दी	century	2544	3343	noun	0	0.25	504	1	12				3343
+योग्यता	qualification	2546	10211	noun	0	0.18	505	1	3				10211
+नृत्य	dance	2552	2676	noun	0	0.33	92	2	2				2676
+आलु	potato	2556	18712	noun	0	0.0	506	1	2				18712
+नायक	hero	2557	4536	noun	0	0.0	507	1	131	cv_rank>100			4536
+सीमा	border	2561	1522	noun	0	0.0	508	1	2				1522
+सुरुङ	tunnel	2567	7018	noun	0	0.29	509	1	6				7018
+एयरलाइन्स	airlines	2568	4380	noun	1	0.89	510	1	6				4380
+पार्किङ	parking	2572	2284	noun	1	0.89	511	1	1				2284
+किशोर	teenager	2573	5212	noun	0	0.29	512	1	2				5212
+समानता	equality	2576	10729	noun	0	0.25	513	1	1				10729
+बिरुवा	plant	2581	1076	noun	0	0.0	514	1	143	cv_rank>100			1076
+सुन्तला	orange	2583	7442	noun	0	0.29	515	1	689	cv_rank>100			7442
+सर	sir	2586	22744	noun	1	1.0	516	1	59				22744
+करार	contract	2597	680	noun	0	0.44	517	1	3				680
+जाडो	cold	2614	2312	adjective	0	0.4	7	4	5	ne_multi_translation			2312
+जिप	jeep	2616	30811	noun	1	1.0	518	1	14				30811
+होली	Holi	2619	62221	name	0	1.0	519	1	6				62221
+अवकाश	retirement	2621	2320	noun	0	0.0	520	1	6		keep_note	corpus-correct: neighbours निवृत्तिभरण पेन्सन सेवानिवृत्त; dictionary sense leave/holiday	2320
+बहाना	excuse	2622	6664	noun	0	0.0	521	1	7				6664
+पण्डित	scholar	2635	13042	noun	0	0.0	522	1	302	cv_rank>100	review	also priest	13042
+शिशु	infant	2650	8553	noun	0	0.0	523	1	4				8553
+भूभाग	territory	2656	3224	noun	0	0.0	524	1	5				3224
+पृथ्वी	earth	2661	4877	noun	0	0.4	21	3	4				4877
+गुरु	teacher	2696	1984	noun	0	0.4	13	3	44				1984
+सतह	surface	2709	2782	noun	0	0.29	525	1	11				2782
+अपहरण	kidnapping	2733	6339	noun	0	0.36	526	1	2				6339
+उपहार	gift	2741	3155	noun	0	0.0	527	1	1				3155
+सेतो	white	2748	1191	adjective	0	0.4	528	1	3				1191
+सिंगापुर	Singapore	2749	3019	name	0	0.89	529	1	1				3019
+जलवायु	climate	2759	3212	noun	0	0.25	530	1	5				3212
+नेटवर्क	network	2768	751	noun	1	1.0	531	1	1				751
+झोला	bag	2769	3621	noun	0	0.0	93	2	2	ne_multi_translation			3621
+प्रजाति	species	2776	4105	noun	0	0.25	532	1	1				4105
+गहिरो	deep	2786	1561	adjective	0	0.0	533	1	1				1561
+पाइप	pipe	2787	7067	noun	1	1.0	534	1	1				7067
+सभ्यता	civilization	2789	14393	noun	0	0.2	535	1	1				14393
+बत्ती	lamp	2794	17684	noun	0	0.0	536	1	9				17684
+कपाल	forehead	2810	17911	noun	0	0.0	94	2	18	ne_multi_translation	drop	wrong: neighbours दाह्री केश रौं (beard, hair); कपाल=hair is also in the file	17911
+पाहुना	guest	2813	3812	noun	0	0.0	537	1	65				3812
+लुगा	clothes	2815	3874	noun	0	0.33	22	3	1				3874
+लन्डन	London	2819	791	name	0	1.0	538	1	1				791
+बाघ	tiger	2830	14452	noun	0	0.4	539	1	1				14452
+संस्कृत	Sanskrit	2834	53874	name	0	0.8	540	1	1				53874
+ओलम्पिक	Olympic	2839	2393	name	0	1.0	541	1	5				2393
+मालिक	owner	2842	1140	noun	0	0.0	542	1	5				1140
+नारी	woman	2851	641	noun	0	0.4	8	3	10				641
+घन्टा	hour	2856	957	noun	0	0.0	543	1	1				957
+कान	ear	2881	8461	noun	0	0.0	544	1	1				8461
+जिन्दगी	life	2889	258	noun	0	0.0	50	2	1				258
+नाच	dance	2902	2676	noun	0	0.4	92	2	159	cv_rank>100			2676
+रक्सी	alcohol	2915	2330	noun	0	0.29	545	1	19				2330
+कारखाना	factory	2918	3970	noun	0	0.5	546	1	1				3970
+अनुशासन	discipline	2922	5531	noun	0	0.2	547	1	1				5531
+अरब	Arab	2931	2658	name	0	1.0	548	1	8				2658
+प्रयोगशाला	laboratory	2937	6284	noun	0	0.18	549	1	1				6284
+ट्याक्सी	taxi	2944	10122	noun	1	0.86	550	1	1				10122
+नक्सा	map	2949	4005	noun	0	0.0	551	1	72				4005
+मुस्ताङ	Mustang	2950	18333	name	0	0.89	552	1	8956	cv_rank>100			18333
+वकिल	lawyer	2952	1855	noun	0	0.33	553	1	3				1855
+अर्जेन्टिना	Argentina	2953	4558	name	0	0.8	554	1	1				4558
+क्यामेरा	camera	2955	2652	noun	1	0.86	555	1	1				2652
+पुस्तकालय	library	3006	2870	noun	0	0.2	556	1	1				2870
+विद्रोह	rebellion	3004	13683	noun	0	0.22	557	1	3				13683
+ज्याला	wages	3019	5111	noun	0	0.0	558	1	1				5111
+छात्रवृत्ति	scholarship	3021	5406	noun	0	0.17	559	1	2				5406
+झगडा	quarrel	3053	35400	noun	0	0.0	560	1	1				35400
+साग	vegetable	3070	11484	noun	0	0.29	15	3	144	cv_rank>100	review	mixed: neighbours एसियाड गेम्स ओलम्पिक (SAG games) and मुला गाँजर (greens)	11484
+एम्बुलेन्स	ambulance	3075	5979	noun	1	0.8	561	1	1				5979
+खाडी	gulf	3101	20193	noun	0	0.0	95	2	103	en_spelling_collapsed_to_other_case;cv_rank>100			20193
+अन्तर्वार्ता	interview	3105	1152	noun	0	0.73	562	1	2				1152
+स्वाद	taste	3118	4386	noun	0	0.33	563	1	8				4386
+मुम्बई	Mumbai	3120	3495	name	0	1.0	564	1	1				3495
+थाइल्यान्ड	Thailand	3126	4120	name	0	0.89	565	1	1				4120
+जनावर	animal	3128	2801	noun	0	0.29	89	2	2				2801
+हिउँद	winter	3130	1887	noun	0	0.0	7	4	1				1887
+हिन्दी	Hindi	3137	16258	name	0	1.0	566	1	1				16258
+अन्याय	injustice	3140	13813	noun	0	0.25	567	1	1				13813
+बाख्रा	goat	3148	20625	noun	0	0.0	96	2	2				20625
+कफी	coffee	3150	4126	noun	1	0.8	568	1	2				4126
+दुबई	Dubai	3151	3142	name	0	1.0	569	1	5				3142
+भूगोल	geography	3152	14424	noun	0	0.29	570	1	1				14424
+इंग्ल्यान्ड	England	3153	863	name	0	0.8	571	1	16				863
+सम्पादक	editor	3160	2929	noun	0	0.25	572	1	2				2929
+डाँडा	hill	3174	7313	noun	0	0.0	573	1	7				7313
+राजतन्त्र	monarchy	3181	19159	noun	0	0.2	574	1	5				19159
+उपराष्ट्रपति	vice_president	3186	1537	name	0	0.53	575	1	2912	en_candidate_rejected:phrase;cv_rank>100	phrase	gold is a phrase token	1537
+प्लास्टिक	plastic	3210	4471	noun	1	1.0	576	1	1				4471
+संवाददाता	correspondent	3217	8183	noun	0	0.43	577	1	132	cv_rank>100			8183
+हरियो	green	3224	1516	adjective	0	0.33	578	1	4				1516
+बेइजिङ	Beijing	3229	2364	name	0	0.86	579	1	1				2364
+केटी	girl	3238	1408	noun	0	0.0	23	3	1				1408
+रेखा	line	3241	318	noun	0	0.0	580	1	385	cv_rank>100			318
+अप्रिल	April	3249	394	name	0	1.0	581	1	11				394
+श्रीलंका	Sri_Lanka	3262	4171	name	0	0.89	582	1	3	en_candidate_rejected:phrase	phrase	gold is a phrase token	4171
+तापक्रम	temperature	3263	4360	noun	0	0.55	583	1	2				4360
+नर्स	nurse	3286	6397	noun	1	1.0	584	1	1				6397
+घाँस	grass	3306	5376	noun	0	0.67	585	1	2				5376
+पाइलट	pilot	3310	3128	noun	1	1.0	586	1	1				3128
+संग्रहालय	museum	3320	3454	noun	0	0.22	587	1	1				3454
+पत्रिका	magazine	3335	2504	noun	0	0.0	588	1	38				2504
+मित्र	friend	3336	1269	noun	0	0.29	63	2	1				1269
+जनवरी	January	3339	606	name	0	0.86	589	1	4				606
+तिब्बत	Tibet	3340	8753	name	0	0.86	590	1	1				8753
+चन्द्र	moon	3348	6026	noun	0	0.33	97	2	39				6026
+डिसेम्बर	December	3350	596	name	0	0.8	591	1	7				596
+नुन	salt	3358	6539	noun	0	0.0	592	1	16				6539
+इँटा	brick	3368	9404	noun	0	0.0	593	1	6				9404
+दिमाग	brain	3378	2760	noun	0	0.0	25	3	1	ne_multi_translation			2760
+बेल्जियम	Belgium	3379	7393	name	0	0.67	594	1	6				7393
+जुत्ता	shoes	3393	4272	noun	0	0.0	98	2	4	ne_multi_translation			4272
+रोगी	patient	3402	1939	noun	0	0.0	595	1	12				1939
+गहुँ	wheat	3432	6782	noun	0	0.4	596	1	4				6782
+धूलो	dust	3442	6417	noun	0	0.4	597	1	6				6417
+गैंडा	rhinoceros	3453	-1	noun	0	0.0	598	1		en_not_in_top100k;en_in_top200k_only			105016
+सुनार	goldsmith	3483	-1	noun	0	0.22	599	1		en_not_in_top100k;en_in_top200k_only			158917
+मिलियन	million	3506	81	number	1	0.75	600	1	1				81
+माल्दिभ्स	Maldives	3517	23048	name	0	0.8	601	1	17				23048
+रसिया	Russia	3520	1188	name	0	0.67	99	2	11				1188
+म्यानमार	Myanmar	3523	7070	name	0	0.89	602	1	4				7070
+इरान	Iran	3537	961	name	0	1.0	603	1	1				961
+दाजु	brother	3538	1722	noun	0	0.0	90	2	1				1722
+भगवान	God	3555	1674	name	0	0.33	604	1	2				1674
+डुंगा	boat	3567	2776	noun	0	0.0	605	1	1				2776
+क्यानडा	Canada	3575	732	name	0	0.86	606	1	21				732
+बादल	cloud	3576	5202	noun	0	0.33	607	1	1183	cv_rank>100			5202
+स्नातक	graduate	3603	2716	noun	0	0.25	608	1	4				2716
+जवान	young	3610	533	adjective	0	0.4	100	2	1227	cv_rank>100;ne_multi_translation	exclude_train	corpus sense is security personnel: neighbours हवल्दार असई निरिक्षक; maybe soldier	533
+फल	fruit	3609	5169	noun	0	0.4	86	2	3				5169
+प्रसिद्ध	famous	3621	2566	adjective	0	0.25	609	1	3				2566
+गर्भ	womb	3634	23840	noun	0	0.33	610	1	22				23840
+वृद्ध	old	3645	154	adjective	0	0.4	26	3	125	cv_rank>100			154
+शोषण	exploitation	3670	12458	noun	0	0.4	611	1	13				12458
+डिग्री	degree	3677	1871	noun	1	1.0	612	1	4				1871
+रानी	queen	3691	10291	noun	0	0.4	613	1	10				10291
+बाँदर	monkey	3711	17100	noun	0	0.0	614	1	23				17100
+पञ्चायत	panchayat	3718	47718	noun	0	0.67	615	1	450	cv_rank>100			47718
+मार्च	March	2690	351	name	0	0.67	616	1	8				351
+स्पेन	Spain	2691	2282	name	0	1.0	617	1	4				2282
+तिहार	festival	2692	2598	noun	0	0.25	19	3	72		review	Tihar is a specific festival (neighbours दशैं चाडपर्व), not the generic word	2598
+स्याउ	apple	2699	13467	noun	0	0.0	101	2	13	en_spelling_collapsed_to_other_case			13467
+कोरियाली	Korean	2711	4100	name	0	0.57	618	1	1				4100
+चरा	bird	2721	6510	noun	0	0.4	619	1	2				6510
+सिमाना	boundary	2816	10523	noun	0	0.29	620	1	19				10523
+बाबा	father	2970	913	noun	0	0.0	80	2	5				913
+इन्स्योरेन्स	insurance	3722	974	noun	1	0.73	102	2	95				974
+अन्न	grain	3723	7407	noun	0	0.4	621	1	9				7407
+वेबसाइट	website	3728	1042	noun	1	1.0	622	1	1				1042
+पसिना	sweat	3730	11441	noun	0	0.33	623	1	2				11441
+ग्यारेन्टी	guarantee	3736	3503	noun	1	0.89	624	1	1				3503
+बक्स	box	3741	1646	noun	1	1.0	625	1	1				1646
+एयरपोर्ट	airport	3742	1991	noun	1	0.89	626	1	1				1991
+डिजेल	diesel	3745	7497	noun	1	0.67	627	1	3				7497
+राहदानी	passport	3749	8108	noun	0	0.2	103	2	1				8108
+बेरोजगार	unemployed	3756	7068	adjective	0	0.0	628	1	2				7068
+ढाँचा	structure	3759	2351	noun	0	0.0	629	1	1				2351
+युरो	euro	3762	2754	noun	0	0.0	630	1	4				2754
+बाजा	instrument	3764	7466	noun	0	0.0	631	1	203	cv_rank>100	review	musical instrument; 'instrument' is vague	7466
+किनारा	edge	3767	2300	noun	0	0.0	632	1	417	cv_rank>100			2300
+छात्रा	student	3769	930	noun	0	0.25	46	2	2				930
+डाटा	data	3772	440	noun	1	1.0	633	1	14				440
+घोडा	horse	3774	3267	noun	0	0.0	634	1	14				3267
+लोप	extinction	3781	16422	noun	0	0.0	635	1	2				16422
+आराम	rest	3782	859	noun	0	0.4	636	1	2667	cv_rank>100			859
+उर्जा	energy	3783	575	noun	0	0.4	637	1	2				575
+पराजय	defeat	3785	2106	noun	0	0.0	73	2	1				2106
+पेशा	profession	3797	7602	noun	0	0.5	638	1	1				7602
+शुक्रवार	Friday	3801	210	name	0	0.25	54	2	5				210
+स्मारक	monument	3814	11966	noun	0	0.22	639	1	1				11966
+पोर्चुगल	Portugal	3820	5577	name	0	0.8	640	1	5				5577
+छिमेकी	neighbor	3821	4143	noun	0	0.0	641	1	2				4143
+देवता	deity	3824	45473	noun	0	0.8	642	1	3				45473
+काग	crow	3829	40425	noun	0	0.4	643	1	22				40425
+टिभी	TV	3836	722	name	0	0.5	644	1	1				722
+दाँत	tooth	3845	17803	noun	0	0.5	645	1	2				17803
+बन्दुक	gun	3848	2184	noun	0	0.33	646	1	1				2184
+दान	donation	3851	5005	noun	0	0.67	647	1	3				5005
+म्याड्रिड	Madrid	3860	6233	name	0	0.89	648	1	9				6233
+महसुल	fee	3866	2222	noun	0	0.0	649	1	16				2222
+रिहा	released	3876	582	adjective	0	0.33	650	1	307	cv_rank>100			582
+एजेन्ट	agent	3878	1922	noun	1	0.67	651	1	48				1922
+ग्राम	village	3886	2255	noun	0	0.29	45	2	814	cv_rank>100			2255
+लडाइँ	fight	3899	821	noun	0	0.0	652	1	5				821
+केटाकेटी	children	3900	270	noun	0	0.22	653	1	6				270
+निराशा	disappointment	3902	5905	noun	0	0.17	654	1	26				5905
+मोटर	motor	3907	6135	noun	1	1.0	655	1	18				6135
+आँसु	tears	3914	5355	noun	0	0.0	656	1	1				5355
+गल्फ	Gulf	3915	2642	name	0	1.0	95	2	16492	cv_rank>100			2642
+गणित	mathematics	3922	14961	noun	0	0.22	657	1	1				14961
+एल्बम	album	3923	2067	noun	1	1.0	658	1	1				2067
+घडी	watch	3930	1228	noun	0	0.0	104	2	41	ne_multi_translation			1228
+थिएटर	Theatre	3936	4242	name	0	1.0	659	1	6		fix	capitalised; suggest theatre	4242
+छाती	chest	3943	5204	noun	0	0.4	660	1	2				5204
+पेन्सन	pension	3945	3422	noun	1	1.0	661	1	4				3422
+चाइना	China	3948	367	name	0	0.5	48	2	1		review	transliteration duplicate of चीन	367
+पोसाक	dress	3959	4914	noun	0	0.29	662	1	18				4914
+घाउ	wound	3972	5794	noun	0	0.0	663	1	55				5794
+हत्यारा	murderer	3974	20264	noun	0	0.22	664	1	1				20264
+वनस्पति	vegetation	3988	16510	noun	0	0.4	665	1	32				16510
+स्टेसन	station	3989	1314	noun	1	0.75	666	1	1				1314
+कोलकाता	Kolkata	4000	11711	name	0	1.0	667	1	2				11711
+हमला	attack	4007	700	noun	0	0.0	668	1	7				700
+मस्तिष्क	brain	4010	2760	noun	0	0.0	25	3	2				2760
+सिरिया	Syria	4027	4084	name	0	0.8	669	1	2				4084
+दस्तावेज	document	4050	2630	noun	0	0.4	670	1	1				2630
+गंगा	Ganges	4054	75188	name	0	0.67	671	1	42				75188
+केटा	boy	4061	1556	noun	0	0.0	105	2	2				1556
+सेप्टेम्बर	September	4069	612	name	0	1.0	672	1	3				612
+फलाम	iron	4076	6436	noun	0	0.0	673	1	50				6436
+पेरिस	Paris	4087	2575	name	0	1.0	674	1	1				2575
+चुरोट	cigarette	4091	9222	noun	0	0.5	675	1	12				9222
+कलम	pen	4100	9526	noun	0	0.0	676	1	167	cv_rank>100			9526
+झण्डा	flag	4101	3494	noun	0	0.0	677	1	2				3494
+बिमा	insurance	4110	974	noun	0	0.0	102	2	3				974
+नाक	nose	4125	6001	noun	0	0.5	678	1	4				6001
+भात	rice	4129	6012	noun	0	0.0	6	4	25				6012
+नोभेम्बर	November	4133	670	name	0	0.8	679	1	7				670
+उपकरण	equipment	4134	1065	noun	0	0.4	680	1	1				1065
+केरा	banana	4152	19166	noun	0	0.0	681	1	36				19166
+माला	garland	4147	73401	noun	0	0.29	682	1	2				73401
+पुँजी	capital	4169	652	noun	0	0.33	51	2	112	cv_rank>100			652
+रेस्टुरेन्ट	restaurant	4173	1986	noun	1	1.0	683	1	1				1986
+च्यानल	channel	4181	2759	noun	0	0.5	684	1	3				2759
+ज्वरो	fever	4192	10756	noun	0	0.67	685	1	19				10756
+पौडी	swimming	4197	5887	noun	0	0.0	686	1	1				5887
+क्याफे	cafe	4205	12351	noun	1	0.8	687	1	1				12351
+भोक	hunger	4221	8710	noun	0	0.0	688	1	1				8710
+अदुवा	ginger	4234	29233	noun	0	0.0	689	1	31				29233
+निद्रा	sleep	4242	3629	noun	0	0.0	690	1	1				3629
+अक्टोबर	October	4247	709	name	0	1.0	691	1	4				709
+भियतनाम	Vietnam	4281	3610	name	0	0.67	692	1	8				3610
+दाउरा	firewood	4275	32962	noun	0	0.33	693	1	1				32962
+विनाश	destruction	4287	5485	noun	0	0.2	694	1	3				5485
+फेसन	fashion	4301	2622	noun	1	1.0	695	1	1				2622
+भैंसी	buffalo	4345	28233	noun	0	0.33	696	1	25	en_spelling_collapsed_to_other_case			28233
+इटाली	Italy	4346	2328	name	0	1.0	697	1	2				2328
+हस्पिटल	hospital	4353	825	noun	1	1.0	2	4	1				825
+भाग्य	fortune	4369	7930	noun	0	0.0	698	1	216	cv_rank>100			7930
+गोरु	ox	4374	70085	noun	0	0.0	699	1	73				70085
+टाउको	head	4422	374	noun	0	0.0	27	3	395	cv_rank>100			374
+जर्सी	jersey	4426	7964	noun	1	1.0	700	1	2				7964
+दाल	lentils	4466	57916	noun	0	0.29	106	2	7	ne_multi_translation			57916
+आँगन	courtyard	4491	18527	noun	0	0.0	701	1	12				18527
+सिनेमा	cinema	4503	8502	noun	1	0.67	107	2	3	ne_multi_translation			8502
+एसिड	acid	4513	15146	noun	0	0.5	702	1	2				15146
+बाइक	bike	4546	4280	noun	1	1.0	703	1	4				4280
+सर्प	snake	4573	14786	noun	0	0.33	704	1	26				14786
+पासपोर्ट	passport	4588	8108	noun	1	0.91	103	2	1				8108
+अफ्रिका	Africa	4596	1931	name	0	1.0	705	1	4				1931
+गुफा	cave	4613	13558	noun	0	0.0	706	1	2				13558
+फिलिपिन्स	Philippines	4617	4907	name	0	0.91	707	1	37				4907
+तातो	hot	4618	1705	adjective	0	0.5	108	2	19	ne_multi_translation			1705
+इन्जिन	engine	4644	2861	noun	1	0.67	708	1	1				2861
+अण्डा	egg	4671	9757	noun	0	0.0	709	1	2				9757
+भित्ता	wall	4697	2334	noun	0	0.0	710	1	1				2334
+बंगाल	Bengal	4701	16816	name	0	0.86	711	1	16				16816
+टेबल	table	4719	1757	noun	1	1.0	109	2	5	ne_multi_translation			1757
+अनुवाद	translation	4720	11763	noun	0	0.2	712	1	3				11763
+आयुर्वेद	Ayurveda	4727	81648	name	0	0.86	713	1	2				81648
+समुद्र	sea	4810	2854	noun	0	0.0	24	3	2	ne_multi_translation			2854
+न्युयोर्क	New_York	4858	300	name	0	0.67	714	1	4	en_candidate_rejected:phrase	phrase	gold is a phrase token	300
+शिर	head	4876	374	noun	0	0.0	27	3	2815	cv_rank>100			374
+एप्पल	Apple	4905	1814	name	0	1.0	101	2	22				1814
+फेब्रुअरी	February	4459	782	name	0	1.0	715	1	3				782
+खोप	vaccine	4569	4963	noun	0	0.33	716	1	7				4963
+पवित्र	holy	4579	9047	adjective	0	0.0	717	1	4				9047
+हिन्दू	Hindu	4590	11716	name	0	1.0	82	2	4				11716
+स्टोर	store	4612	1001	noun	1	1.0	16	3	1				1001
+झरना	waterfall	4640	30253	noun	0	0.22	718	1	2				30253
+मौरी	bee	4698	21990	noun	0	0.0	719	1	139	cv_rank>100			21990
+च्याउ	mushroom	4992	31208	noun	0	0.0	720	1	22				31208
+गुराँस	rhododendron	5023	-1	noun	0	0.18	721	1		en_not_in_top100k;en_in_top200k_only			155435
+गहना	jewelry	4978	6291	noun	0	0.0	722	1	5				6291
+औजार	tool	4999	2984	noun	0	0.0	723	1	8				2984
+भोज	feast	4669	15239	noun	0	0.0	724	1	14				15239
+ब्रिटिस	British	4419	882	name	0	1.0	725	1	1				882
+भय	fear	4846	1898	noun	0	0.0	72	2	1				1898
+पिसाब	urine	4843	15713	noun	0	0.0	726	1	3				15713
+झ्याल	window	4897	2829	noun	0	0.0	727	1	1				2829
+वस्ती	settlement	4893	2439	noun	0	0.4	728	1	3666	cv_rank>100			2439
+मोही	tenant	4901	11729	noun	0	0.0	729	1	28				11729
+बाँस	bamboo	4837	23098	noun	0	0.4	730	1	12				23098
+सिनेमा	movie	4503	1121	noun	1	0.4	107	2	2	ne_multi_translation			1121
+लहर	wave	4800	3512	noun	0	0.0	731	1	2				3512
+संगीतकार	musician	4879	8064	noun	0	0.44	732	1	2				8064
+यात्री	passenger	5005	2993	noun	0	0.22	733	1	3				2993
+हलो	hello	6200	20397	other	1	0.8	734	1	48668	cv_rank>100	drop	corpus sense is plough: neighbours जोत्ने जोते (ploughing)	20397
+नानी	child	5029	795	noun	0	0.0	5	4	8				795
+हुलाक	post	5037	731	noun	0	0.0	735	1	1647	cv_rank>100			731
+निर्दोष	innocent	5043	5017	adjective	0	0.22	736	1	4				5017
+त्याग	sacrifice	5047	7204	noun	0	0.0	737	1	6				7204
+टोपी	cap	5049	2822	noun	0	0.5	110	2	1212	cv_rank>100;ne_multi_translation			2822
+ट्रेलर	trailer	5051	5732	noun	1	1.0	738	1	152	cv_rank>100			5732
+व्यायाम	exercise	5054	2437	noun	0	0.0	739	1	10				2437
+ठेगाना	address	5057	991	noun	0	0.0	740	1	4351	cv_rank>100			991
+व्रत	fast	5060	1289	noun	0	0.33	741	1	30032	cv_rank>100	fix	meaning right (neighbours उपवास निराहार) but English 'fast' is the speed sense; suggest fasting	1289
+कांस्य	bronze	5069	9266	noun	0	0.0	742	1	4				9266
+छाता	umbrella	5081	10781	noun	0	0.0	743	1	1				10781
+भण्डार	storage	5089	2398	noun	0	0.25	744	1	100				2398
+छायाँ	shadow	5093	8060	noun	0	0.0	111	2	2				8060
+छाया	shadow	5114	8060	noun	0	0.0	111	2	31				8060
+सुनसान	deserted	5094	16319	adjective	0	0.22	745	1	60				16319
+हलिउड	Hollywood	5106	2593	name	0	0.75	746	1	4				2593
+फारम	form	5110	815	noun	1	1.0	747	1	14408	cv_rank>100	keep_note	corpus-correct: neighbours आवेदक दरखास्त आवेदन (application form), not farm	815
+कोर्ट	court	5112	344	noun	1	1.0	47	2	10				344
+मीठो	sweet	5116	5115	adjective	0	0.4	748	1	1				5115
+ट्याक्टर	tractor	5119	15372	noun	1	0.8	749	1	1				15372
+टेनिस	tennis	5120	3751	noun	1	0.86	750	1	1				3751
+तालिका	schedule	5121	1836	noun	0	0.29	751	1	111	cv_rank>100			1836
+लाल	red	5122	1618	adjective	0	0.0	78	2	22325	cv_rank>100	exclude_train	corpus sense is a personal name: neighbours गिरिशचन्द्र झा ठाकुर	1618
+इजरायल	Israel	5123	864	name	0	0.57	752	1	29				864
+साक्षी	witness	5129	3271	noun	0	0.5	753	1	5				3271
+योगी	yogi	5131	-1	noun	0	0.0	754	1		en_not_in_top100k;en_in_top200k_only			168808
+कलेजो	liver	5137	10599	noun	0	0.33	755	1	2				10599
+चित्रकार	painter	5138	16372	noun	0	0.44	756	1	2				16372
+दाइजो	dowry	5141	48138	noun	0	0.4	757	1	1				48138
+साहस	courage	5147	6819	noun	0	0.0	758	1	2				6819
+आणविक	nuclear	5152	1208	adjective	0	0.57	759	1	1				1208
+ढोका	door	5164	1329	noun	0	0.5	760	1	3				1329
+पुजारी	priest	5166	8696	noun	0	0.57	761	1	8				8696
+कोण	angle	5170	8888	noun	0	0.4	762	1	90				8888
+जन्मदिन	birthday	5171	3944	noun	0	0.22	763	1	1				3944
+निजी	private	5186	679	adjective	0	0.0	764	1	18				679
+घाट	ghat	5192	-1	noun	0	1.0	765	1		en_not_in_top100k;en_in_top200k_only			175135
+बुक	book	5195	829	noun	1	1.0	14	3	3				829
+कक्षाकोठा	classroom	5208	4742	noun	0	0.36	766	1	1				4742
+इज्जत	honor	5211	1815	noun	0	0.0	767	1	79				1815
+स्टेडियम	stadium	5222	3122	noun	1	0.89	768	1	1				3122
+शिकार	hunting	5229	5074	noun	0	0.0	769	1	77				5074
+इंग्लिस	English	5230	1577	name	0	0.86	112	2	181	cv_rank>100			1577
+अंग्रेजी	English	5262	1577	name	0	0.29	112	2	2				1577
+शहीद	martyr	5250	29232	noun	0	0.0	770	1	14				29232
+कुवेत	Kuwait	5251	6572	name	0	1.0	771	1	1				6572
+बास्केटबल	basketball	5258	1375	noun	1	0.92	772	1	2				1375
+ठाडो	vertical	5266	9758	adjective	0	0.29	773	1	2978	cv_rank>100			9758
+फर्निचर	furniture	5291	5278	noun	1	0.8	774	1	1				5278
+इराक	Iraq	5293	477	name	0	1.0	775	1	4				477
+राशि	amount	5300	907	noun	0	0.0	42	2	3				907
+मंगलवार	Tuesday	5302	215	name	0	0.0	53	2	4				215
+सूत्र	formula	5308	5827	noun	0	0.29	776	1	6				5827
+हाँसो	laughter	5317	11133	noun	0	0.0	777	1	5				11133
+भेडा	sheep	5334	10690	noun	0	0.0	778	1	3				10690
+खाडल	pit	5343	6431	noun	0	0.0	779	1	239	cv_rank>100			6431
+बोतल	bottle	5358	5578	noun	1	0.86	780	1	1				5578
+औंला	finger	5378	5777	noun	0	0.0	781	1	3				5777
+क्लिनिक	clinic	5380	4733	noun	1	1.0	2	4	1				4733
+खसी	goat	5384	20625	noun	0	0.0	96	2	3				20625
+टर्की	Turkey	5392	2679	name	0	1.0	782	1	15	en_spelling_collapsed_to_other_case			2679
+ताला	lock	5393	5718	noun	0	0.5	113	2	532	cv_rank>100;ne_multi_translation			5718
+आँधी	storm	5397	1896	noun	0	0.0	114	2	5				1896
+भोजन	meal	5398	4866	noun	0	0.0	17	3	1				4866
+भाँडा	pot	5404	7145	noun	0	0.0	783	1	1082	cv_rank>100			7145
+सिमसार	wetland	5409	29011	noun	0	0.0	784	1	1				29011
+भिक्षु	monk	5437	31691	noun	0	0.33	785	1	10				31691
+अक्सिजन	oxygen	5500	8699	noun	1	0.75	786	1	1				8699
+चर्च	church	5485	1411	noun	1	0.33	787	1	5				1411
+जिब्रो	tongue	5520	11069	noun	0	0.0	788	1	18				11069
+बुद्धिजीवी	intellectual	5521	10046	noun	0	0.0	789	1	145	cv_rank>100			10046
+फौज	army	5542	2077	noun	0	0.0	52	2	2				2077
+अग्नि	fire	5549	544	noun	0	0.0	74	2	41				544
+दुग्ध	milk	5553	4806	noun	0	0.0	70	2	2				4806
+रूस	Russia	5555	1188	name	0	0.8	99	2	5				1188
+भान्सा	kitchen	5561	4326	noun	0	0.29	790	1	1				4326
+मुसा	mouse	5573	9647	noun	0	1.0	791	1	144	cv_rank>100			9647
+दण्ड	punishment	5576	5517	noun	0	0.22	67	2	57				5517
+बक्सिङ	boxing	5588	6626	noun	1	0.89	792	1	13				6626
+बाजे	grandfather	5601	7286	noun	0	0.0	115	2	2				7286
+चितुवा	leopard	5682	44786	noun	0	0.0	793	1	4				44786
+रोटी	bread	5683	7430	noun	0	0.4	794	1	47				7430
+यन्त्र	machine	5692	3192	noun	0	0.29	76	2	47				3192
+रोबोट	robot	5624	10535	noun	1	1.0	795	1	2				10535
+भिटामिन	vitamin	5661	22469	noun	1	0.75	796	1	19				22469
+नाला	drain	5703	9918	noun	0	0.4	797	1	82				9918
+चाँदी	silver	5887	3739	noun	0	0.0	798	1	3				3739
+गाइड	guide	5928	3624	noun	1	1.0	799	1	18				3624
+विष	poison	5879	14957	noun	0	0.4	800	1	1				14957
+फुटपाथ	pavement	5937	13150	noun	0	0.22	801	1	23				13150
+प्राणी	creature	5940	15952	noun	0	0.29	802	1	8				15952
+अन्तरिक्ष	space	5955	935	noun	0	0.25	803	1	48				935
+मसला	spice	5971	18388	noun	0	0.33	804	1	123	cv_rank>100			18388
+डिएनए	DNA	5999	4409	name	0	1.0	805	1	1				4409
+भाइरस	virus	5845	3849	noun	1	0.67	806	1	2				3849
+फाइबर	fiber	5846	8336	noun	1	1.0	807	1	14				8336
+गोल्ड	gold	5851	1422	noun	1	1.0	116	2	2				1422
+खडेरी	drought	5840	5711	noun	0	0.57	808	1	1				5711
+डोरी	rope	5841	11397	noun	0	0.5	809	1	1				11397
+हृदय	heart	5805	1089	noun	0	0.33	117	2	14				1089
+मेक्सिको	Mexico	5812	1236	name	0	1.0	810	1	45				1236
+पोस्टर	poster	5824	8349	noun	1	1.0	811	1	2				8349
+रिक्सा	rickshaw	5964	71989	noun	1	0.86	812	1	4				71989
+ट्वीट	tweet	5984	18509	noun	1	1.0	813	1	2				18509
+ढाड	back	5834	95	noun	0	0.0	118	2	707	cv_rank>100			95
+चोर	thief	5739	14059	noun	0	0.0	814	1	1				14059
+स्नान	bath	5792	11893	noun	0	0.0	815	1	86				11893
+पुर्खा	ancestors	5799	15892	noun	0	0.22	816	1	1				15892
+ग्रन्थ	scripture	5724	38413	noun	0	0.4	817	1	7				38413
+फेस्टिभल	festival	5649	2598	noun	1	0.8	19	3	2				2598
+हैरान	astonished	5622	27830	adjective	0	0.25	818	1	9783	cv_rank>100			27830
+फ्रान्सेली	French	5699	1209	name	0	0.67	819	1	4				1209
+इटालियन	Italian	5863	2507	name	0	0.86	820	1	4				2507
+बोझ	burden	5755	4443	noun	0	0.33	821	1	6				4443
+रक्त	blood	9994	1574	noun	0	0.0	75	2	33				1574
+मुहार	face	5212	501	noun	0	0.0	71	2	1562	cv_rank>100			501
+मौसमी	seasonal	5160	7471	adjective	0	0.29	822	1	17				7471
+गर्भपतन	abortion	4304	3993	noun	0	0.6	823	1	100				3993
+चिज	thing	4285	493	noun	0	0.0	30	2	4				493
+हेड	head	4282	374	noun	1	1.0	27	3	11394	cv_rank>100	review	neighbours ट्रेभिस क्रस टेल कर्नर: sports/names, sense unclear	374
+फिचर	feature	5136	1504	noun	1	0.67	824	1	559	cv_rank>100			1504
+ट्वान्टी	twenty	5189	7535	number	1	1.0	119	2	9265	cv_rank>100	review	English number in Devanagari; rare in real Nepali	7535
+फाइभ	five	5450	161	number	1	0.5	62	2	7228	cv_rank>100	review	English number in Devanagari; rare in real Nepali	161
+बाबु	dad	1595	3924	noun	0	0.0	825	1	6				3924
+दाजुभाइ	brothers	3980	3709	noun	0	0.25	826	1	2				3709
+दिदीबहिनी	sisters	4693	5919	noun	0	0.0	827	1	2				5919
+बहिनी	sister	3173	2407	noun	0	0.0	84	2	3				2407
+श्रीमान	husband	3068	1292	noun	0	0.44	87	2	9		review	also Mr/sir; low confidence	1292
+काका	uncle	13203	8185	noun	0	0.4	120	2	2				8185
+काकी	aunt	33775	11159	noun	0	0.0	828	1	5				11159
+मामा	uncle	11223	8185	noun	0	0.0	120	2	3				8185
+हजुरबुबा	grandfather	10590	7286	noun	0	0.17	115	2	3				7286
+हजुरआमा	grandmother	7790	6547	noun	0	0.36	829	1	2				6547
+शिक्षिका	teacher	19498	1984	noun	0	0.29	13	3	1				1984
+मजदुर	laborer	1870	28805	noun	0	0.25	830	1	12				28805
+व्यापारी	merchant	1280	12739	noun	0	0.22	66	2	6	ne_multi_translation			12739
+डाक्टर	physician	941	5800	noun	1	0.25	61	2	5	ne_multi_translation			5800
+पुलिस	police	1165	188	noun	1	0.67	29	2	115	cv_rank>100			188
+मान्छे	man	468	251	noun	0	0.8	0	7	9	ne_multi_translation			251
+मानिस	human	361	1275	noun	0	0.67	831	1	17				1275
+बालक	boy	1923	1556	noun	0	0.0	105	2	1				1556
+बालिका	girl	2698	1408	noun	0	0.33	23	3	2				1408
+महिला	woman	100	641	noun	0	0.33	8	3	2	ne_multi_translation			641
+पुरुष	man	524	251	noun	0	0.0	0	7	15	ne_multi_translation			251
+बच्चा	baby	944	2083	noun	0	0.4	5	4	2	ne_multi_translation			2083
+जवान	youth	3610	2002	noun	0	0.0	100	2	7604	cv_rank>100;ne_multi_translation	exclude_train	corpus sense is security personnel: neighbours हवल्दार असई निरिक्षक; maybe soldier	2002
+बुढा	old	2376	154	adjective	0	0.5	26	3	4326	cv_rank>100	exclude_train	corpus sense is a surname: neighbours बुढामगर खत्री रावत	154
+कपाल	hair	2810	3227	noun	0	0.0	94	2	1	ne_multi_translation			3227
+आँखा	eye	827	2050	noun	0	0.0	58	2	25	ne_multi_translation			2050
+घाँटी	neck	3558	4064	noun	0	0.0	832	1	4				4064
+काँध	shoulder	4067	2845	noun	0	0.33	833	1	8				2845
+खुट्टा	leg	1794	2373	noun	0	0.0	834	1	1				2373
+पाखुरा	arm	11508	2430	noun	0	0.4	835	1	9				2430
+नङ	nail	13243	12373	noun	0	0.5	836	1	524	cv_rank>100			12373
+पेट	stomach	2364	7024	noun	0	0.33	837	1	1				7024
+पिठ्यूँ	back	37866	95	noun	0	0.0	118	2	187	cv_rank>100			95
+मुटु	heart	2064	1089	noun	0	0.4	117	2	1				1089
+हड्डी	bone	7501	6606	noun	0	0.0	838	1	1				6606
+दिमाग	mind	3378	1252	noun	0	0.33	25	3	2	ne_multi_translation			1252
+रङ	Colour	3325	45633	name	0	0.4	839	1	96		fix	capitalised British spelling; suggest colour (रंग=color exists)	45633
+निलो	blue	9454	2836	adjective	0	0.5	840	1	4				2836
+पहेंलो	yellow	9499	5043	adjective	0	0.33	841	1	3				5043
+खैरो	brown	10860	7773	adjective	0	0.33	842	1	1	en_spelling_collapsed_to_other_case			7773
+ठूलो	large	178	557	adjective	0	0.4	43	2	3	ne_multi_translation			557
+सानो	small	879	428	adjective	0	0.33	843	1	1				428
+लामो	long	344	180	adjective	0	0.4	844	1	2				180
+छोटो	short	1801	585	adjective	0	0.4	121	2	2				585
+अग्लो	tall	2966	6063	adjective	0	0.4	845	1	12				6063
+होचो	short	12153	585	adjective	0	0.0	121	2	687	cv_rank>100			585
+गह्रौं	heavy	22012	1701	adjective	0	0.4	846	1	14				1701
+हल्का	light	21212	1056	adjective	0	0.33	68	2	1137	cv_rank>100			1056
+पुरानो	old	854	154	adjective	0	0.0	26	3	155	cv_rank>100			154
+राम्रो	beautiful	215	2814	adjective	0	0.0	3	4	92	ne_multi_translation			2814
+नराम्रो	bad	2724	706	adjective	0	0.0	122	2	2				706
+सुन्दर	beautiful	1489	2814	adjective	0	0.0	3	4	1				2814
+खराब	bad	2091	706	adjective	0	0.4	122	2	2				706
+असल	good	2682	127	adjective	0	0.0	3	4	6				127
+तातो	warm	4618	3157	adjective	0	0.0	108	2	2	ne_multi_translation			3157
+चिसो	cold	1596	2312	adjective	0	0.0	7	4	3				2312
+तीतो	bitter	9125	6740	adjective	0	0.67	847	1	41				6740
+नुनिलो	salty	29927	27959	adjective	0	0.33	848	1	1				27959
+धेरै	much	62	150	other	0	0.0	31	2	77	ne_multi_translation			150
+थोरै	few	1247	278	other	0	0.0	849	1	30				278
+सबै	all	38	52	other	0	0.0	850	1	1				52
+कुनै	any	8612	101	other	0	0.0	851	1	1057	cv_rank>100			101
+केही	some	41	78	other	0	0.0	852	1	3				78
+हावा	air	2375	844	noun	0	0.0	85	2	7	ne_multi_translation			844
+माटो	earth	1383	4877	noun	0	0.5	21	3	61	ne_multi_translation			4877
+चन्द्रमा	moon	9940	6026	noun	0	0.29	97	2	3				6026
+तारा	star	3479	948	noun	0	0.8	853	1	264	cv_rank>100			948
+हावाहुरी	storm	3183	1896	noun	0	0.25	114	2	2				1896
+खोला	stream	818	5493	noun	0	0.0	854	1	305	cv_rank>100			5493
+ताल	lake	1446	5140	noun	0	0.5	855	1	1				5140
+समुद्र	ocean	4810	5738	noun	0	0.0	24	3	3	ne_multi_translation			5738
+हिमाल	mountain	1349	4890	noun	0	0.29	20	3	1	ne_multi_translation			4890
+जंगल	forest	1337	5201	noun	0	0.0	10	3	2	ne_multi_translation			5201
+बारी	field	3362	434	noun	0	0.0	4	4	1672	cv_rank>100			434
+खेत	farm	1811	2563	noun	0	0.0	4	4	13	ne_multi_translation			2563
+घर	home	69	124	noun	0	0.0	32	2	13	ne_multi_translation			124
+छत	roof	6459	3746	noun	0	0.0	856	1	2				3746
+भर्याङ	stairs	40781	12326	noun	0	0.25	857	1	12				12326
+सडक	street	78	1482	noun	0	0.29	1	5	93	ne_multi_translation			1482
+बाटो	path	299	2667	noun	0	0.5	1	5	2	ne_multi_translation			2667
+देश	nation	90	603	noun	0	0.0	34	2	3	ne_multi_translation			603
+अस्पताल	clinic	182	4733	noun	0	0.25	2	4	2	ne_multi_translation			4733
+पसल	store	1094	1001	noun	0	0.33	16	3	2	ne_multi_translation			1001
+बजार	bazaar	141	29017	noun	0	1.0	38	2	19	ne_multi_translation			29017
+गुम्बा	monastery	3674	28208	noun	0	0.25	858	1	2				28208
+मस्जिद	mosque	10369	6803	noun	0	0.5	859	1	1				6803
+खाना	meal	893	4866	noun	0	0.0	17	3	1	ne_multi_translation			4866
+दाल	dal	4466	-1	noun	0	1.0	106	2		en_not_in_top100k;en_in_top200k_only;ne_multi_translation			108029
+तरकारी	vegetable	773	11484	noun	0	0.22	15	3	1	ne_multi_translation			11484
+दही	yogurt	7084	24867	noun	0	0.0	860	1	30				24867
+घिउ	ghee	7612	-1	noun	0	0.0	861	1		en_not_in_top100k;en_in_top200k_only			105471
+आँप	mango	6251	37549	noun	0	0.0	862	1	3				37549
+प्याज	onion	8481	20716	noun	0	0.0	863	1	3				20716
+लसुन	garlic	9728	17728	noun	0	0.29	864	1	4				17728
+खुर्सानी	chili	7697	22419	noun	0	0.33	865	1	160	cv_rank>100			22419
+मकै	corn	2343	5402	noun	0	0.4	83	2	2	ne_multi_translation			5402
+धान	paddy	1142	45254	noun	0	0.4	6	4	24	ne_multi_translation			45254
+कपडा	clothes	1577	3874	noun	0	0.29	22	3	1	ne_multi_translation			3874
+जुत्ता	shoe	3393	9069	noun	0	0.0	98	2	7	ne_multi_translation			9069
+टोपी	hat	5049	6755	noun	0	0.5	110	2	42	ne_multi_translation			6755
+झोला	sack	2769	9179	noun	0	0.0	93	2	2115	cv_rank>100;ne_multi_translation			9179
+कापी	notebook	8222	11006	noun	1	0.33	866	1	50				11006
+टेबल	desk	4719	5999	noun	1	0.0	109	2	4	ne_multi_translation			5999
+कुर्सी	chair	3708	3459	noun	0	0.8	867	1	18				3459
+ओछ्यान	bed	8204	3126	noun	0	0.0	868	1	2				3126
+ऐना	mirror	8004	8627	noun	0	0.0	869	1	2				8627
+घडी	clock	3930	4090	noun	0	0.0	104	2	34	ne_multi_translation			4090
+चाबी	key	15474	562	noun	0	0.0	870	1	28788	cv_rank>100			562
+ताला	padlock	5393	72333	noun	0	0.33	113	2	32	ne_multi_translation			72333
+गाडी	car	438	385	noun	0	0.0	12	3	3	ne_multi_translation			385
+बस	bus	669	1731	noun	1	1.0	871	1	1				1731
+मोटरसाइकल	motorcycle	815	6042	noun	1	0.83	872	1	4				6042
+साइकल	cycle	2097	3910	noun	1	0.67	88	2	2162	cv_rank>100;ne_multi_translation			3910
+रेल	railway	1176	9144	noun	1	0.8	18	3	1	ne_multi_translation			9144
+विमान	airplane	898	8792	noun	0	0.29	59	2	6	ne_multi_translation			8792
+सडक	highway	78	3628	noun	0	0.0	1	5	2	ne_multi_translation			3628
+पैसा	cash	387	812	noun	0	0.5	11	3	3	ne_multi_translation			812
+रुपैयाँ	rupee	96	15176	noun	0	0.8	35	2	55	ne_multi_translation			15176
+सुन	gold	786	1422	noun	0	0.0	116	2	3				1422
+कोइला	coal	7933	3877	noun	0	1.0	873	1	6				3877
+ढुंगा	rock	1806	2453	noun	0	0.0	79	2	166	cv_rank>100;ne_multi_translation			2453
+बिरालो	cat	7321	5947	noun	0	0.0	874	1	8				5947
+कुखुरा	hen	2165	36835	noun	0	0.0	81	2	34	ne_multi_translation			36835
+सिंह	lion	615	14223	noun	0	0.0	875	1	10207	cv_rank>100	exclude_train	corpus sense is the surname Singh: neighbours गुप्ता शाह श्रेष्ठ	14223
+कीरा	insect	8429	22140	noun	0	0.33	876	1	1				22140
+एक	one	23	45	number	0	0.0	877	1	13				45
+दस	ten	2927	2411	number	0	0.0	878	1	7				2411
+बीस	twenty	6870	7535	number	0	0.0	119	2	3				7535
+तीस	thirty	7562	11138	number	0	0.4	879	1	17				11138
+पचास	fifty	5725	13957	number	0	0.0	880	1	4				13957
+अर्ब	billion	276	214	number	0	0.33	881	1	1				214
+दोस्रो	second	204	110	number	0	0.29	123	2	3				110
+आज	today	180	205	other	0	0.0	882	1	8				205
+भोलि	tomorrow	1365	1936	other	0	0.0	883	1	1				1936
+बिहान	morning	505	565	other	0	0.25	884	1	3				565
+दिउँसो	afternoon	1290	1023	other	0	0.0	885	1	2				1023
+राति	night	807	221	other	0	0.4	77	2	4				221
+मिनेट	minute	450	1029	noun	1	1.0	886	1	4				1029
+सेकेन्ड	second	1705	110	number	1	1.0	123	2	5				110
+जाडो	winter	2614	1887	noun	0	0.0	7	4	1	ne_multi_translation			1887
+गर्मी	summer	2488	715	noun	0	0.29	91	2	46	ne_multi_translation			715
+वसन्त	spring	3163	1312	noun	0	0.44	887	1	17463	cv_rank>100	exclude_train	corpus sense is a personal name: neighbours बसन्त रत्ननिधि विनोद	1312
+शरद	autumn	4047	9067	noun	0	0.0	888	1	4620	cv_rank>100	exclude_train	corpus sense is a personal name: neighbours बसन्त दीपेन्द्रसिंह	9067

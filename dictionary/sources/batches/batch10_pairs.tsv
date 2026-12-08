@@ -1,0 +1,198 @@
+ne	en_original	conf	status	en_final	note
+सहजीकरण	facilitation	h	ok	facilitation	
+अकाउन्ट	account	h	ok	account	
+नीजि	private	m	ok	private	
+विसर्जन	dissolution	m	ok	dissolution	fix reverted (ranked worse): neighbours सेलाउने पूजाआजा पूजाआराधना: ritual immersion
+सम्भाव्य	possible	h	ok	possible	
+पदस्थापन	posting	h	ok	posting	
+नेहरू	Nehru	h	ok	Nehru	
+बिदेश	abroad	h	ok	abroad	
+युनिभर्सल	universal	h	drop		organisation-name sense
+म्यूजिक	music	h	drop		company names
+गुलियो	sweet	h	ok	sweet	
+इञ्जिनियर	engineer	h	ok	engineer	
+साम्यवादी	communist	h	ok	communist	
+ठोकुवा	assertion	m	ok	assertion	
+महत्त्वाकांक्षा	ambition	h	ok	ambition	
+अमूल्य	priceless	h	ok	priceless	
+इतिहासकार	historian	h	ok	historian	
+सतही	superficial	h	ok	superficial	
+विभेदकारी	discriminatory	h	ok	discriminatory	
+पीडादायी	painful	h	ok	painful	
+विलासी	luxurious	h	ok	luxurious	
+सुट	suit	h	ok	suit	
+ल्होसार	Losar	m	drop		English target not in the top-200k vocabulary
+असजिलो	inconvenient	h	ok	inconvenient	
+अफिम	opium	h	ok	opium	
+भ्यालु	value	h	ok	value	
+ज्योतिष	astrology	h	ok	astrology	
+बीमा	insurance	h	ok	insurance	
+फाइदाजनक	profitable	h	ok	profitable	
+सत्तासीन	ruling	m	ok	ruling	
+नातागोता	relatives	h	ok	relatives	
+शोध	research	h	ok	research	
+बसोवास	residence	h	ok	residence	
+उपदेश	sermon	h	ok	sermon	
+अनपेक्षित	unexpected	h	ok	unexpected	
+एकपक्षीय	unilateral	h	ok	unilateral	
+तरल	liquid	h	ok	liquid	
+डिलर	dealer	h	ok	dealer	
+असमर्थ	unable	h	ok	unable	
+वृत्तचित्र	documentary	h	ok	documentary	
+कोशिस	attempt	h	ok	attempt	
+न्युरो	neuro	h	ok	neuro	
+अपार	immense	h	ok	immense	
+व्यवधान	disruption	h	ok	disruption	
+विषाक्त	toxic	h	ok	toxic	
+सुनामी	tsunami	h	ok	tsunami	
+टकराव	conflict	h	ok	conflict	
+क्यानभास	canvas	h	ok	canvas	
+फर्सी	pumpkin	h	ok	pumpkin	
+दुरूपयोग	misuse	h	ok	misuse	
+त्रुटिपूर्ण	flawed	h	ok	flawed	
+अखाद्य	inedible	h	fix	adulterated	neighbours मिसावट सडेगले: adulterated food
+वजन	weight	h	ok	weight	
+गोडा	leg	m	ok	leg	fix reverted (ranked worse): neighbours खुट्टा हातखुट्टा पाखुरा
+डच	Dutch	h	ok	Dutch	
+स्ट्रोक	stroke	h	ok	stroke	
+अतिक्रमित	encroached	m	ok	encroached	
+संकटकाल	emergency	h	ok	emergency	
+क्लस्टर	cluster	h	drop		reservation-cluster sense
+मार्मिक	poignant	h	ok	poignant	
+च्याट	chat	h	ok	chat	
+रकेट	rocket	h	ok	rocket	
+प्रतिविम्बित	reflected	h	ok	reflected	
+विमुख	averse	h	drop		neighbours mixed
+समुन्नत	advanced	h	ok	advanced	
+अकल्पनीय	unimaginable	h	ok	unimaginable	
+सशंकित	suspicious	h	fix	worried	neighbours चिन्तित त्रसित रुष्ट
+संभव	possible	h	ok	possible	
+आवर	hour	m	drop		neighbours unrelated (power units)
+रवैया	attitude	h	ok	attitude	
+कठघरा	dock	m	drop		neighbours unrelated
+आदर	respect	h	ok	respect	
+थेरापी	therapy	h	ok	therapy	
+ज्यादती	atrocity	m	ok	atrocity	
+खुबी	merit	m	fix	ability	neighbours सामर्थ्य कौशल ल्याकत
+हेतु	purpose	m	ok	purpose	
+अभिभारा	responsibility	m	ok	responsibility	
+उदासीनता	apathy	h	ok	apathy	
+प्राचार्य	principal	h	ok	principal	
+पेशागत	professional	h	ok	professional	
+फेद	foot	m	ok	foot	
+इलेक्ट्रोनिक	electronic	h	ok	electronic	
+क्यास	cash	h	ok	cash	
+वेवास्ता	neglect	h	ok	neglect	
+गरीबी	poverty	h	ok	poverty	
+जनादेश	mandate	h	ok	mandate	
+डम्पिङ	dumping	h	ok	dumping	
+ओहो	oh	h	drop		interjection
+गतिरोध	deadlock	h	ok	deadlock	
+कलह	quarrel	h	ok	quarrel	
+लोकार्पण	inauguration	m	fix	launch	neighbours विमोचन अनावरण: book/project launch
+स्वार्थी	selfish	h	ok	selfish	
+बतास	wind	h	ok	wind	
+द्वार	door	h	ok	door	
+स्विट्जरल्यान्ड	Switzerland	h	ok	Switzerland	
+मंगोलिया	Mongolia	h	ok	Mongolia	
+सापेक्ष	relative	h	drop		neighbours unrelated
+पृथकतावादी	separatist	h	ok	separatist	
+जमानत	bail	h	ok	bail	
+माओवाद	Maoism	h	ok	Maoism	
+पिल्लर	pillar	h	ok	pillar	
+डिनर	dinner	h	ok	dinner	
+समस्त	entire	h	ok	entire	
+बजाज	Bajaj	h	ok	Bajaj	
+तागत	strength	h	ok	strength	
+प्लानिङ	planning	h	ok	planning	
+चार्ली	Charlie	h	drop		first-name sense
+बोक्रा	peel	h	ok	peel	
+धनाढ्य	wealthy	h	ok	wealthy	
+हिन्दुस्तान	Hindustan	m	drop		newspaper-name sense
+जेनेभा	Geneva	h	ok	Geneva	
+क्रिश्चियन	Christian	h	ok	Christian	
+खिल्ली	mockery	h	ok	mockery	
+टिसर्ट	T-shirt	h	drop		English target not in the top-200k vocabulary
+थकाइ	fatigue	h	ok	fatigue	
+आतिथ्य	hospitality	h	ok	hospitality	
+घाईते	injured	h	ok	injured	
+इन्टरपोल	Interpol	h	ok	Interpol	
+रोमान्स	romance	h	ok	romance	
+शहिद	martyr	h	ok	martyr	
+पहरा	guard	h	fix	cliff	neighbours भिर चट्टान फेद: cliff
+स्कटल्याण्ड	Scotland	h	ok	Scotland	
+हिल	hill	h	drop		names (Hill station...)
+ऐच्छिक	optional	h	ok	optional	
+उपन्यासकार	novelist	h	ok	novelist	
+डेथ	death	h	drop		names (Sudden Death...)
+निवृत्त	retired	h	ok	retired	
+पासवर्ड	password	h	ok	password	
+उपनाम	nickname	h	ok	nickname	
+ग्राउण्ड	ground	h	ok	ground	
+फूटबल	football	h	ok	football	
+फिलिप	Philip	h	drop		first name
+शेष	remaining	h	drop		neighbours unrelated (NRNA names)
+दुर्गन्धित	smelly	h	ok	smelly	
+उत्सुक	eager	h	ok	eager	
+अमिलो	sour	h	ok	sour	
+सल्ला	advice	m	fix	pine	neighbours सल्लो देवदार उत्तिस सिसौ: pine tree
+जग्गाजमिन	land	h	ok	land	
+गाग्री	pitcher	h	ok	pitcher	
+अतिवादी	extremist	h	ok	extremist	
+शिक्षाविद्	educationist	h	ok	educationist	
+मेडिसिन	medicine	h	ok	medicine	
+त्रैमास	quarter	m	ok	quarter	
+संयमित	restrained	h	ok	restrained	
+डेन्टल	dental	h	ok	dental	
+प्रतिभाशाली	talented	h	ok	talented	
+चेन्ज	change	h	drop		slogan names
+मार्ट	mart	h	drop		trade-fair names
+जोडदार	forceful	h	ok	forceful	
+धन्यबाद	thanks	m	ok	thanks	
+मेलबर्न	Melbourne	h	ok	Melbourne	
+तिब्र	intense	m	ok	intense	
+म्याराडोना	Maradona	h	ok	Maradona	
+ब्याट	bat	h	ok	bat	
+खिचातानी	tug-of-war	m	drop		English target not in the top-200k vocabulary
+उत्तराखण्ड	Uttarakhand	h	ok	Uttarakhand	
+साडी	sari	h	ok	sari	
+चरी	bird	m	drop		grazing-land sense unclear
+छटपटी	restlessness	h	ok	restlessness	
+कलिला	tender	m	drop		neighbours mixed (अबोध किशोरकिशोरी)
+अपमानित	insulted	h	ok	insulted	
+मोटोपन	obesity	h	ok	obesity	
+हाइवे	highway	h	ok	highway	
+सरदार	chief	m	drop		surname/title sense
+मितव्ययी	economical	h	ok	economical	
+बाथरुम	bathroom	h	ok	bathroom	
+साध्य	attainable	m	drop		neighbours mixed
+पुरातन	ancient	h	fix	conservative	neighbours परम्परावादी रुढीवादी पुरुषवादी
+फोटोकपी	photocopy	h	ok	photocopy	
+अग्र्यानिक	organic	h	ok	organic	
+मलेसियन	Malaysian	h	ok	Malaysian	
+डिभोर्स	divorce	h	ok	divorce	
+हाट	market	h	ok	market	
+खाद्यवस्तु	foodstuff	h	ok	foodstuff	
+कन्सल्टेन्ट	consultant	h	ok	consultant	
+सारंगी	sarangi	h	drop		English target not in the top-200k vocabulary
+यौनिक	sexual	h	ok	sexual	
+हेडर	header	h	ok	header	
+वार	war	h	drop		neighbours function words
+ऋणात्मक	negative	h	ok	negative	
+बहुभाषिक	multilingual	h	ok	multilingual	
+अचम्मित	amazed	h	ok	amazed	
+खुलेरै	openly	h	ok	openly	
+कन्टेन्ट	content	h	ok	content	
+साम्राज्यवाद	imperialism	h	ok	imperialism	
+नवीकरणीय	renewable	h	ok	renewable	
+लम्बाई	length	h	ok	length	
+साँढे	bull	m	ok	bull	
+चिस्यान	dampness	h	drop		neighbours unrelated (storage)
+विषालु	poisonous	h	ok	poisonous	
+यार	buddy	m	drop		colloquial filler
+रिपब्लिकन	Republican	h	ok	Republican	
+ट्याग	tag	h	ok	tag	
+आचार	conduct	m	ok	conduct	
+जौ	barley	h	ok	barley	
+फिनिसिङ	finishing	h	ok	finishing	
+कहिले	when	m	drop		function-like (when)

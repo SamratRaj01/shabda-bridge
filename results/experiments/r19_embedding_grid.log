@@ -1,0 +1,57 @@
+IEEE         + GoogleNews  : 4307 usable pairs
+IEEE         + fastText-en : 4298 usable pairs
+fastText-ne  + GoogleNews  : 4274 usable pairs
+fastText-ne  + fastText-en : 4265 usable pairs
+pairs usable in all four cells: 4265
+IEEE + GoogleNews: 4265 pairs, 492s
+IEEE + fastText-en: 4265 pairs, 560s
+fastText-ne + GoogleNews: 4265 pairs, 456s
+fastText-ne + fastText-en: 4265 pairs, 400s
+
+Cross-validated, alignment only (no re-ranker). lenient = word-form variants count (R17 rule).
+
+  ne->en
+    IEEE         + GoogleNews   n=4229  P@1  39.0 [37.5-40.5]  P@5  62.5  P@10  70.5  P@20  76.6  lenient P@1  48.8  | in-sample ceiling P@1  65.6
+    IEEE         + fastText-en  n=4229  P@1  39.7 [38.3-41.2]  P@5  61.1  P@10  68.7  P@20  75.3  lenient P@1  47.1  | in-sample ceiling P@1  67.2
+    fastText-ne  + GoogleNews   n=4229  P@1  29.2 [27.9-30.6]  P@5  49.2  P@10  57.1  P@20  64.3  lenient P@1  36.9  | in-sample ceiling P@1  72.9
+    fastText-ne  + fastText-en  n=4229  P@1  35.4 [34.0-36.9]  P@5  56.3  P@10  63.3  P@20  69.3  lenient P@1  42.9  | in-sample ceiling P@1  72.8
+
+  en->ne
+    IEEE         + GoogleNews   n=3049  P@1  51.3 [49.5-53.1]  P@5  72.5  P@10  78.3  P@20  83.3  lenient P@1  55.5  | in-sample ceiling P@1  76.5
+    IEEE         + fastText-en  n=3049  P@1  49.4 [47.6-51.2]  P@5  70.2  P@10  76.5  P@20  81.9  lenient P@1  52.9  | in-sample ceiling P@1  76.6
+    fastText-ne  + GoogleNews   n=3049  P@1  34.5 [32.9-36.2]  P@5  53.9  P@10  62.3  P@20  69.6  lenient P@1  43.2  | in-sample ceiling P@1  78.1
+    fastText-ne  + fastText-en  n=3049  P@1  39.5 [37.8-41.2]  P@5  60.9  P@10  69.0  P@20  75.4  lenient P@1  47.9  | in-sample ceiling P@1  78.8
+  paired ne->en P@1, IEEE + fastText-en minus current: +0.8 (95% CI -0.6 to +2.1), n=4229
+  paired ne->en P@1, fastText-ne + GoogleNews minus current: -9.8 (95% CI -11.3 to -8.2), n=4229
+  paired ne->en P@1, fastText-ne + fastText-en minus current: -3.6 (95% CI -5.2 to -2.0), n=4229
+  paired en->ne P@1, IEEE + fastText-en minus current: -1.9 (95% CI -3.5 to -0.4), n=3049
+  paired en->ne P@1, fastText-ne + GoogleNews minus current: -16.8 (95% CI -18.7 to -14.8), n=3049
+  paired en->ne P@1, fastText-ne + fastText-en minus current: -11.8 (95% CI -13.8 to -9.8), n=3049
+
+Examples (ne->en top-1 per cell):
+  न्यायोचित      gold=justified        IEEE+Goog=equitable       IEEE+fast=equitable       fast+Goog=equitable       fast+fast=equitable     
+  गेट            gold=gate             IEEE+Goog=entrance        IEEE+fast=entrance        fast+Goog=grille          fast+fast=stairway      
+  यसबीच          gold=meanwhile        IEEE+Goog=since           IEEE+fast=since           fast+Goog=lebedev         fast+fast=petered       
+  सार्वजनिक      gold=public           IEEE+Goog=released        IEEE+fast=unannounced     fast+Goog=announcements   fast+fast=unveiled      
+  उपस्थित        gold=present          IEEE+Goog=seated          IEEE+fast=summoned        fast+Goog=present         fast+fast=attended      
+  अन्तत          gold=finally          IEEE+Goog=ultimately      IEEE+fast=eventually      fast+Goog=ended           fast+fast=whim          
+  साटो           gold=instead          IEEE+Goog=instead         IEEE+fast=instead         fast+Goog=instead         fast+fast=instead       
+  पुनर्विचार     gold=reconsideration  IEEE+Goog=reconsider      IEEE+fast=reconsider      fast+Goog=reconsider      fast+fast=reconsideration
+  निष्कासन       gold=issuance         IEEE+Goog=issuance        IEEE+fast=repurchase      fast+Goog=remissions      fast+fast=solicitation  
+  तापक्रम        gold=temperature      IEEE+Goog=temperature     IEEE+fast=temperature     fast+Goog=temperatures    fast+fast=temperatures  
+  सानदार         gold=splendid         IEEE+Goog=scintillating   IEEE+fast=gutsy           fast+Goog=spectacular     fast+fast=impressive    
+  सिक्वेल        gold=sequel           IEEE+Goog=sequel          IEEE+fast=sequel          fast+Goog=plotline        fast+fast=sequel        
+  लिलामी         gold=auction          IEEE+Goog=sale            IEEE+fast=auction         fast+Goog=sale            fast+fast=auction       
+  छानो           gold=roof             IEEE+Goog=roof            IEEE+fast=roof            fast+Goog=bleachers       fast+fast=shed          
+  निर्भर         gold=dependent        IEEE+Goog=dependent       IEEE+fast=dependent       fast+Goog=dependent       fast+fast=dependent     
+  छिमेकी         gold=neighbor         IEEE+Goog=neighbors       IEEE+fast=neighbours      fast+Goog=neighboring     fast+fast=neighboring   
+  रोयल्टी        gold=royalty          IEEE+Goog=royalties       IEEE+fast=royalties       fast+Goog=royalties       fast+fast=sums          
+  अन्याय         gold=injustice        IEEE+Goog=injustice       IEEE+fast=injustice       fast+Goog=injustice       fast+fast=injustice     
+  उपन्यास        gold=novel            IEEE+Goog=novels          IEEE+fast=novel           fast+Goog=novels          fast+fast=novel         
+  जवाफदेहिता     gold=accountability   IEEE+Goog=accountability  IEEE+fast=accountability  fast+Goog=accountability  fast+fast=accountability
+  आमा            gold=mother           IEEE+Goog=mother          IEEE+fast=mother          fast+Goog=mother          fast+fast=mother        
+  बनावट          gold=structure        IEEE+Goog=characteristics  IEEE+fast=characteristics  fast+Goog=shape           fast+fast=characteristics
+  अस्थिरता       gold=instability      IEEE+Goog=instability     IEEE+fast=instability     fast+Goog=instability     fast+fast=instability   
+  प्रगतिशील      gold=progressive      IEEE+Goog=progressive     IEEE+fast=individualist   fast+Goog=progressive     fast+fast=feminist      
+  सामान्यत       gold=generally        IEEE+Goog=typically       IEEE+fast=usually         fast+Goog=normally        fast+fast=preferably    
+exit 0

@@ -1,0 +1,22 @@
+fold 0: 269 queries, 6090 induced pairs, MLP stopped at epoch 140, 241s
+fold 1: 250 queries, 6120 induced pairs, MLP stopped at epoch 140, 238s
+fold 2: 250 queries, 6165 induced pairs, MLP stopped at epoch 150, 240s
+fold 3: 244 queries, 6132 induced pairs, MLP stopped at epoch 160, 241s
+fold 4: 250 queries, 6117 induced pairs, MLP stopped at epoch 140, 241s
+
+training pairs per fold at each fraction (mean): {25: 261, 50: 516, 75: 777, 100: 1039}
+
+ne->en, 5-fold cross-fitted, hubness pool 20k for all rows (so numbers differ slightly from the 50k-pool results):
+  Procrustes+refine, 25% of training pairs                       n=1263  P@1 39.7% (+/-2.7)  P@5 63.9%  P@10 70.9%
+  Procrustes+refine, 50% of training pairs                       n=1263  P@1 43.4% (+/-2.7)  P@5 66.0%  P@10 72.8%
+  Procrustes+refine, 75% of training pairs                       n=1263  P@1 43.7% (+/-2.7)  P@5 67.7%  P@10 73.3%
+  Procrustes+refine, 100% of training pairs (current)            n=1263  P@1 44.8% (+/-2.7)  P@5 67.5%  P@10 74.3%
+  unconstrained least squares (ridge 1), same pairs              n=1263  P@1 45.8% (+/-2.7)  P@5 70.0%  P@10 76.6%
+  unconstrained least squares (ridge 10), same pairs             n=1263  P@1 45.5% (+/-2.7)  P@5 69.4%  P@10 75.9%
+  small MLP correction on top of Procrustes (256 hidden)         n=1263  P@1 45.7% (+/-2.7)  P@5 68.3%  P@10 75.1%
+  P@1 vs current: Procrustes+refine, 25% of training pairs                     -5.1 pts (paired se 1.1)
+  P@1 vs current: Procrustes+refine, 50% of training pairs                     -1.4 pts (paired se 1.0)
+  P@1 vs current: Procrustes+refine, 75% of training pairs                     -1.1 pts (paired se 0.9)
+  P@1 vs current: unconstrained least squares (ridge 1), same pairs            +1.0 pts (paired se 0.6)
+  P@1 vs current: unconstrained least squares (ridge 10), same pairs           +0.7 pts (paired se 0.7)
+  P@1 vs current: small MLP correction on top of Procrustes (256 hidden)       +0.9 pts (paired se 0.4)

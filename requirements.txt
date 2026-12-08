@@ -1,0 +1,5 @@
+# Python 3.13. Install with:  python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+numpy==2.5.4
+scipy==1.18.1
+# Only needed to convert the original GoogleNews .bin download to text (data/embeddings/en_news.vec), not to run anything:
+# gensim==4.4.0

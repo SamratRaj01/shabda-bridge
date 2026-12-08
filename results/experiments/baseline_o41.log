@@ -1,0 +1,9 @@
+loaded 100,000 words x 300 dims from nepali_embeddings_word2vec.txt
+loaded 100,000 words x 300 dims from en_news.vec
+seed pairs: 833 train / 208 held out
+refinement 1: 5072 induced pairs
+refinement 2: 5765 induced pairs
+refinement 3: 6026 induced pairs
+held-out precision@1 (ne->en): 43.2%
+type a Nepali word, or en:word for English -> Nepali (blank line quits)
+> .venv/bin/python align_ne_en.py --ne nepali_embeddings_word2vec.txt --en    <  44.33s user 0.46s system 104% cpu 42.869 total

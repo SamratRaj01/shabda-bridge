@@ -1,0 +1,14 @@
+fold 0: 3425 train + 5906 induced pairs, 249s
+fold 1: 3470 train + 5981 induced pairs, 282s
+fold 2: 3433 train + 6025 induced pairs, 290s
+fold 3: 3449 train + 6015 induced pairs, 294s
+fold 4: 3451 train + 5995 induced pairs, 299s
+ne2en alignment only  P@1: Procrustes  38.7  least squares  41.6  change +2.9 (95% CI +2.1 to +3.7)  n=4271
+ne2en alignment only  P@5: Procrustes  62.7  least squares  65.8  change +3.1 (95% CI +2.4 to +3.9)  n=4271
+ne2en with re-ranker  P@1: Procrustes  48.2  least squares  49.6  change +1.5 (95% CI +0.6 to +2.3)  n=4271
+ne2en with re-ranker  P@5: Procrustes  70.5  least squares  71.8  change +1.3 (95% CI +0.6 to +2.0)  n=4271
+en2ne alignment only  P@1: Procrustes  50.5  least squares  51.7  change +1.2 (95% CI +0.0 to +2.4)  n=3080
+en2ne alignment only  P@5: Procrustes  72.0  least squares  72.6  change +0.6 (95% CI -0.4 to +1.6)  n=3080
+en2ne with re-ranker  P@1: Procrustes  55.4  least squares  57.4  change +2.1 (95% CI +1.0 to +3.1)  n=3080
+en2ne with re-ranker  P@5: Procrustes  76.9  least squares  77.5  change +0.6 (95% CI -0.3 to +1.5)  n=3080
+exit 0

@@ -1,0 +1,21 @@
+loaded model/ (trained on splits train,dev, 4310 pairs)
+mapping: lstsq
+re-ranker: on
+
+split=test (752 pairs, 0 skipped)
+  ne->en (exact word)                n= 737  P@1 52.5% [ 49%- 56%]  P@5 75.7%  P@10 80.3%  unreachable 0
+     word forms merged (as shown)    n= 737  P@1 56.4%  P@5 76.8% [ 74%- 80%]  P@10 80.5%
+     source=seed                     n= 146  P@1 60.3% [ 52%- 68%]  P@5 82.9%  P@10 87.0%  unreachable 0
+     source=verb                     n=  17  P@1 58.8% [ 36%- 78%]  P@5 70.6%  P@10 82.4%  unreachable 0
+     source=pilot                    n=  57  P@1 49.1% [ 37%- 62%]  P@5 75.4%  P@10 78.9%  unreachable 0
+     source=expand                   n= 517  P@1 50.5% [ 46%- 55%]  P@5 73.9%  P@10 78.5%  unreachable 0
+     seed loanwords                  n=  15  P@1 93.3% [ 70%- 99%]  P@5 93.3%  P@10 93.3%  unreachable 0
+     seed native words               n= 131  P@1 56.5% [ 48%- 65%]  P@5 81.7%  P@10 86.3%  unreachable 0
+  ne->en (via normalizer)            n= 737  P@1 52.5% [ 49%- 56%]  P@5 75.7%  P@10 80.3%  unreachable 0
+     word forms merged (as shown)    n= 737  P@1 56.4%  P@5 76.8% [ 74%- 80%]  P@10 80.5%
+  en->ne                             n= 550  P@1 58.9% [ 55%- 63%]  P@5 79.3%  P@10 83.1%  unreachable 1
+     word forms merged (as shown)    n= 550  P@1 59.3%  P@5 79.6% [ 76%- 83%]  P@10 83.5%
+     source=seed                     n= 145  P@1 62.8% [ 55%- 70%]  P@5 85.5%  P@10 89.7%  unreachable 0
+     source=verb                     n=  16  P@1 62.5% [ 39%- 82%]  P@5 75.0%  P@10 75.0%  unreachable 1
+     source=pilot                    n=  51  P@1 54.9% [ 41%- 68%]  P@5 72.5%  P@10 74.5%  unreachable 0
+     source=expand                   n= 338  P@1 57.7% [ 52%- 63%]  P@5 77.8%  P@10 82.0%  unreachable 0

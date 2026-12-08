@@ -1,0 +1,11 @@
+pairs: 4307
+fold 0: 882 pairs, 82s
+fold 1: 837 pairs, 81s
+fold 2: 874 pairs, 83s
+fold 3: 858 pairs, 82s
+fold 4: 856 pairs, 82s
+ne2en: n=4271  P@1 38.7%  P@5 62.7%  P@10 69.7%  P@20 76.2%
+en2ne: n=3080  P@1 50.5%  P@5 72.0%  P@10 78.1%  P@20 83.3%
+ne2en: fitted on 4271 queries (85420 candidate rows)
+en2ne: fitted on 3080 queries (61600 candidate rows)
+saved model/rerank.json

@@ -1,0 +1,6 @@
+  rotation fitted ON the scored pairs          ne->en  n=4274  P@1  65.3  P@5  85.3  P@20  92.2
+  rotation fitted ON the scored pairs          en->ne  n=3083  P@1  76.3  P@5  90.9  P@20  95.7
+  any linear map fitted ON the scored pairs    ne->en  n=4274  P@1  69.4  P@5  90.0  P@20  95.3
+.venv/bin/python   127.80s user 0.73s system 104% cpu 2:03.30 total
+
+[exited with code 0]

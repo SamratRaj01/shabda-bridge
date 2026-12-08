@@ -1,0 +1,43 @@
+# ---- Large data (over GitHub's 100 MB file limit) ----
+# Original embeddings, 6.4 GB. Sources are listed in CLAUDE.md and README.md.
+/data/embeddings/
+# Binary vector caches, 928 MB. Rebuild with `python -m core.cache_vectors` (README section 5).
+/cache/
+
+# ---- Intermediate results ----
+# Pickles from experiments. Kept: the cross-fitted candidates that train_reranker.py reads (7-25 min to recompute).
+*.pkl
+!/results/crossfit/r21_crossfit_lstsq.pkl
+!/results/crossfit/o7_crossfit.pkl
+*.flag
+
+# ---- Report ----
+# Old copies of the slides, and Office / LibreOffice lock files
+/report/backup_*/
+~$*
+.~lock.*#
+
+# ---- Python ----
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# ---- Node ----
+# web/frontend/dist/ is committed on purpose: the web demo runs from it without Node.
+node_modules/
+npm-debug.log*
+
+# ---- Secrets and local settings ----
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
+
+# ---- OS / editor ----
+.DS_Store
+.vscode/
+.idea/
+*.swp

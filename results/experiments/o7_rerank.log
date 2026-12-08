@@ -1,0 +1,12 @@
+
+=== ne2en: 1263 held-out queries (5-fold, cross-fitted)
+  baseline (alignment order)     P@1 44.9%  P@5 68.5%  P@10 74.5%  | top-20 contains gold: 80.2% (ceiling for a re-ranker)
+  re-ranked (LR, l2=1.0 )      P@1 54.8%  P@5 76.2%  P@10 79.5%  | P@1 change +9.9 pts, 95% CI [+8.1, +11.6]
+  strongest features (standardized weight): csls +1.20, log cand freq rank -1.14, plural -1.14, cos -0.92, csls gap +0.73, loan sim +0.54
+  re-ranked (LR, l2=10.0)      P@1 53.9%  P@5 76.1%  P@10 79.5%  | P@1 change +9.0 pts, 95% CI [+7.3, +10.8]
+
+=== en2ne: 1163 held-out queries (5-fold, cross-fitted)
+  baseline (alignment order)     P@1 47.1%  P@5 70.4%  P@10 77.3%  | top-20 contains gold: 82.0% (ceiling for a re-ranker)
+  re-ranked (LR, l2=1.0 )      P@1 52.7%  P@5 75.0%  P@10 80.1%  | P@1 change +5.6 pts, 95% CI [+4.1, +7.1]
+  strongest features (standardized weight): log cand freq rank -0.92, csls +0.85, cos -0.59, cos gap +0.49, loan sim +0.41, log query freq rank +0.40
+  re-ranked (LR, l2=10.0)      P@1 52.5%  P@5 75.1%  P@10 80.0%  | P@1 change +5.3 pts, 95% CI [+4.0, +6.8]

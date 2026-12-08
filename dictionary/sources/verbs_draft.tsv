@@ -1,0 +1,211 @@
+verb	form	ne	en	ne_rank	in_top100k	use	note
+do	inf	गर्न	do	6	1	ok	light verb 'do'; English top-5 is be/avoid/instead, gold 'do' unlikely to be retrieved
+do	prog	गर्दै	doing	3076	1	eval_only	weak vector (median rank ~42k); evaluation bucket, not for training
+do	part	गरेको	done	2695	1	eval_only	weak vector (median rank ~83k); evaluation bucket, not for training
+do	past	गर्यो	did	2551	1	ok	
+go	inf	जान	go	480	1	ok	homograph: जान also means 'life'; check before use
+go	prog	जाँदै	going	11137	1	eval_only	weak vector (median rank ~42k); evaluation bucket, not for training
+go	part	गएको	gone	9524	1	eval_only	weak vector (median rank ~83k); evaluation bucket, not for training
+go	past	गयो	went	1277	1	ok	
+come	inf	आउन	come	608	1	ok	
+come	prog	आउँदै	coming	8005	1	eval_only	weak vector (median rank ~42k); evaluation bucket, not for training
+come	part	आएको	come	5659	1	eval_only	weak vector (median rank ~83k); evaluation bucket, not for training
+come	past	आयो	came	799	1	ok	
+eat	inf	खान	eat	774	1	ok	
+eat	prog	खाँदै	eating	17065	1	eval_only	weak vector (median rank ~42k); evaluation bucket, not for training
+eat	part	खाएको	eaten	64782	1	eval_only	weak vector (median rank ~83k); evaluation bucket, not for training
+eat	past	खायो	ate	8377	1	ok	
+give	inf	दिन	give	35	1	exclude_train	homograph: दिन also means 'day' (in the seed as day); vector is 'day'; exclude from training
+give	prog	दिँदै	giving	8003	1	eval_only	weak vector (median rank ~42k); evaluation bucket, not for training
+give	part	दिएको	given	9741	1	eval_only	weak vector (median rank ~83k); evaluation bucket, not for training
+give	past	दियो	gave	1818	1	ok	
+take	inf	लिन	take	368	1	ok	
+take	prog	लिँदै	taking	26791	1	eval_only	weak vector (median rank ~42k); evaluation bucket, not for training
+take	part	लिएको	taken	16973	1	eval_only	weak vector (median rank ~83k); evaluation bucket, not for training
+take	past	लियो	took	3628	1	ok	
+say	inf	भन्न	say	709	1	ok	
+say	prog	भन्दै	saying	4481	1	eval_only	weak vector (median rank ~42k); evaluation bucket, not for training
+say	part	भनेको	said	22207	1	eval_only	weak vector (median rank ~83k); evaluation bucket, not for training
+say	past	भन्यो	said	1723	1	ok	
+see	inf	देख्न	see	1701	1	ok	
+see	prog	देख्दै	seeing	19869	1	eval_only	weak vector (median rank ~42k); evaluation bucket, not for training
+see	part	देखेको	seen	85864	1	eval_only	weak vector (median rank ~83k); evaluation bucket, not for training
+see	past	देख्यो	saw	10808	1	ok	
+watch	inf	हेर्न	watch	871	1	ok	
+watch	prog	हेर्दै	watching	20647	1	eval_only	weak vector (median rank ~42k); evaluation bucket, not for training
+watch	part	हेरेको	watched	137446	0	eval_only	weak vector (median rank ~83k); evaluation bucket, not for training
+watch	past	हेर्यो	watched	37440	1	ok	
+sit	inf	बस्न	sit	1009	1	ok	बस्नु = sit / stay / live; 'sit' chosen
+sit	prog	बस्दै	sitting	15353	1	eval_only	weak vector (median rank ~42k); evaluation bucket, not for training
+sit	part	बसेको	sat	35414	1	eval_only	weak vector (median rank ~83k); evaluation bucket, not for training
+sit	past	बस्यो	sat	5908	1	ok	
+read	inf	पढ्न	read	1296	1	ok	
+read	prog	पढ्दै	reading	28136	1	eval_only	weak vector (median rank ~42k); evaluation bucket, not for training
+read	part	पढेको	read	96053	1	eval_only	weak vector (median rank ~83k); evaluation bucket, not for training
+read	past	पढ्यो	read	24148	1	ok	
+write	inf	लेख्न	write	2655	1	ok	
+write	prog	लेख्दै	writing	34104	1	eval_only	weak vector (median rank ~42k); evaluation bucket, not for training
+write	part	लेखेको	written	60251	1	eval_only	weak vector (median rank ~83k); evaluation bucket, not for training
+write	past	लेख्यो	wrote	16008	1	ok	
+hear	inf	सुन्न	hear	2746	1	ok	
+hear	prog	सुन्दै	hearing	28024	1	eval_only	weak vector (median rank ~42k); evaluation bucket, not for training
+hear	part	सुनेको	heard	110162	0	eval_only	weak vector (median rank ~83k); evaluation bucket, not for training
+hear	past	सुन्यो	heard	31731	1	ok	
+speak	inf	बोल्न	speak	2008	1	ok	
+speak	prog	बोल्दै	speaking	14382	1	eval_only	weak vector (median rank ~42k); evaluation bucket, not for training
+speak	part	बोलेको	spoken	82321	1	eval_only	weak vector (median rank ~83k); evaluation bucket, not for training
+speak	past	बोल्यो	spoke	12585	1	ok	
+play	inf	खेल्न	play	1109	1	ok	
+play	prog	खेल्दै	playing	51322	1	eval_only	weak vector (median rank ~42k); evaluation bucket, not for training
+play	part	खेलेको	played	42275	1	eval_only	weak vector (median rank ~83k); evaluation bucket, not for training
+play	past	खेल्यो	played	9521	1	ok	
+buy	inf	किन्न	buy	2222	1	ok	
+buy	prog	किन्दै	buying	48502	1	eval_only	weak vector (median rank ~42k); evaluation bucket, not for training
+buy	part	किनेको	bought	107899	0	eval_only	weak vector (median rank ~83k); evaluation bucket, not for training
+buy	past	किन्यो	bought	21374	1	ok	
+sell	inf	बेच्न	sell	3375	1	ok	
+sell	prog	बेच्दै	selling	135939	0	eval_only	weak vector (median rank ~42k); evaluation bucket, not for training
+sell	part	बेचेको	sold	121702	0	eval_only	weak vector (median rank ~83k); evaluation bucket, not for training
+sell	past	बेच्यो	sold	27912	1	ok	
+kill	inf	मार्न	kill	3911	1	ok	
+kill	prog	मार्दै	killing	120565	0	eval_only	weak vector (median rank ~42k); evaluation bucket, not for training
+kill	part	मारेको	killed	95355	1	eval_only	weak vector (median rank ~83k); evaluation bucket, not for training
+kill	past	मार्यो	killed	51910	1	ok	
+get	inf	पाउन	get	946	1	ok	
+get	prog	पाउँदै	getting	4258	1	eval_only	weak vector (median rank ~42k); evaluation bucket, not for training
+get	part	पाएको	got	8418	1	eval_only	weak vector (median rank ~83k); evaluation bucket, not for training
+get	past	पायो	got	2757	1	ok	
+be	inf	हुन	be	2623	1	ok	copula 'be'; also 'हुन्' variants; vector is a function-like word
+be	prog	हुँदै	being	3147	1	eval_only	weak vector (median rank ~42k); evaluation bucket, not for training
+be	part	भएको	been	1105	1	eval_only	weak vector (median rank ~83k); evaluation bucket, not for training
+be	past	भयो	became	97	1	ok	
+rise	inf	उठ्न	rise	4025	1	ok	उठ्नु = get up / rise / arise; sense spread
+rise	prog	उठ्दै	rising	69540	1	eval_only	weak vector (median rank ~42k); evaluation bucket, not for training
+rise	part	उठेको	risen	97673	1	eval_only	weak vector (median rank ~83k); evaluation bucket, not for training
+rise	past	उठ्यो	rose	7233	1	ok	
+fall	inf	झर्न	fall	10449	1	ok	
+fall	prog	झर्दै	falling	79805	1	eval_only	weak vector (median rank ~42k); evaluation bucket, not for training
+fall	part	झरेको	fallen	151343	0	eval_only	weak vector (median rank ~83k); evaluation bucket, not for training
+fall	past	झर्यो	fell	42635	1	ok	
+die	inf	मर्न	die	5847	1	ok	
+die	prog	मर्दै	dying	78258	1	eval_only	weak vector (median rank ~42k); evaluation bucket, not for training
+die	part	मरेको	died	138752	0	eval_only	weak vector (median rank ~83k); evaluation bucket, not for training
+die	past	मर्यो	died	50523	1	ok	
+live	inf	बाँच्न	live	3396	1	ok	
+live	prog	बाँच्दै	living	89685	1	eval_only	weak vector (median rank ~42k); evaluation bucket, not for training
+live	part	बाँचेको	lived	112080	0	eval_only	weak vector (median rank ~83k); evaluation bucket, not for training
+live	past	बाँच्यो	lived	44254	1	ok	
+sleep	inf	सुत्न	sleep	6505	1	ok	
+sleep	prog	सुत्दै	sleeping	95837	1	eval_only	weak vector (median rank ~42k); evaluation bucket, not for training
+sleep	past	सुत्यो	slept	44041	1	ok	
+open	inf	खोल्न	open	2267	1	ok	
+open	prog	खोल्दै	opening	58360	1	eval_only	weak vector (median rank ~42k); evaluation bucket, not for training
+open	part	खोलेको	opened	138270	0	eval_only	weak vector (median rank ~83k); evaluation bucket, not for training
+open	past	खोल्यो	opened	18566	1	ok	
+bring	inf	ल्याउन	bring	701	1	ok	
+bring	prog	ल्याउँदै	bringing	42234	1	eval_only	weak vector (median rank ~42k); evaluation bucket, not for training
+bring	part	ल्याएको	brought	25693	1	eval_only	weak vector (median rank ~83k); evaluation bucket, not for training
+bring	past	ल्यायो	brought	5313	1	ok	
+send	inf	पठाउन	send	2110	1	ok	
+send	prog	पठाउँदै	sending	37344	1	eval_only	weak vector (median rank ~42k); evaluation bucket, not for training
+send	part	पठाएको	sent	30130	1	eval_only	weak vector (median rank ~83k); evaluation bucket, not for training
+send	past	पठायो	sent	8904	1	ok	
+call	inf	बोलाउन	call	7281	1	ok	
+call	prog	बोलाउँदै	calling	77864	1	eval_only	weak vector (median rank ~42k); evaluation bucket, not for training
+call	part	बोलाएको	called	67081	1	eval_only	weak vector (median rank ~83k); evaluation bucket, not for training
+call	past	बोलायो	called	14049	1	ok	
+ask	inf	सोध्न	ask	6698	1	ok	
+ask	prog	सोध्दै	asking	80673	1	eval_only	weak vector (median rank ~42k); evaluation bucket, not for training
+ask	part	सोधेको	asked	192074	0	eval_only	weak vector (median rank ~83k); evaluation bucket, not for training
+ask	past	सोध्यो	asked	9103	1	ok	
+learn	inf	सिक्न	learn	3407	1	ok	
+learn	prog	सिक्दै	learning	81563	1	eval_only	weak vector (median rank ~42k); evaluation bucket, not for training
+learn	past	सिक्यो	learned	38050	1	ok	
+win	inf	जित्न	win	2164	1	ok	
+win	prog	जित्दै	winning	70584	1	eval_only	weak vector (median rank ~42k); evaluation bucket, not for training
+win	part	जितेको	won	44794	1	eval_only	weak vector (median rank ~83k); evaluation bucket, not for training
+win	past	जित्यो	won	4717	1	ok	
+lose	inf	हार्न	lose	18616	1	ok	
+lose	prog	हार्दै	losing	37239	1	eval_only	weak vector (median rank ~42k); evaluation bucket, not for training
+lose	part	हारेको	lost	83272	1	eval_only	weak vector (median rank ~83k); evaluation bucket, not for training
+lose	past	हार्यो	lost	48804	1	ok	
+make	inf	बनाउन	make	184	1	ok	
+make	prog	बनाउँदै	making	26011	1	eval_only	weak vector (median rank ~42k); evaluation bucket, not for training
+make	part	बनाएको	made	21120	1	eval_only	weak vector (median rank ~83k); evaluation bucket, not for training
+make	past	बनायो	made	1849	1	ok	
+walk	inf	हिँड्न	walk	3625	1	ok	
+walk	prog	हिँड्दै	walking	60694	1	eval_only	weak vector (median rank ~42k); evaluation bucket, not for training
+walk	part	हिँडेको	walked	95023	1	eval_only	weak vector (median rank ~83k); evaluation bucket, not for training
+walk	past	हिँड्यो	walked	23050	1	ok	
+run	inf	दौड्न	run	46267	1	ok	
+run	past	दौड्यो	ran	171343	0	ok	
+fly	inf	उड्न	fly	7410	1	ok	
+fly	past	उड्यो	flew	14232	1	ok	
+drink	inf	पिउन	drink	5997	1	ok	
+drink	prog	पिउँदै	drinking	69147	1	eval_only	weak vector (median rank ~42k); evaluation bucket, not for training
+drink	part	पिएको	drunk	164288	0	eval_only	weak vector (median rank ~83k); evaluation bucket, not for training
+drink	past	पियो	drank	60981	1	ok	
+pay	inf	तिर्न	pay	2308	1	ok	
+pay	prog	तिर्दै	paying	32884	1	eval_only	weak vector (median rank ~42k); evaluation bucket, not for training
+pay	past	तिर्यो	paid	106071	0	ok	
+meet	inf	भेट्न	meet	2353	1	ok	
+meet	prog	भेट्दै	meeting	49096	1	eval_only	weak vector (median rank ~42k); evaluation bucket, not for training
+meet	part	भेटेको	met	123557	0	eval_only	weak vector (median rank ~83k); evaluation bucket, not for training
+meet	past	भेट्यो	met	22234	1	ok	
+keep	inf	राख्न	keep	658	1	ok	
+keep	prog	राख्दै	keeping	13770	1	eval_only	weak vector (median rank ~42k); evaluation bucket, not for training
+keep	part	राखेको	kept	18320	1	eval_only	weak vector (median rank ~83k); evaluation bucket, not for training
+keep	past	राख्यो	kept	6495	1	ok	
+think	inf	सोच्न	think	4764	1	ok	
+think	prog	सोच्दै	thinking	41438	1	eval_only	weak vector (median rank ~42k); evaluation bucket, not for training
+think	part	सोचेको	thought	137630	0	eval_only	weak vector (median rank ~83k); evaluation bucket, not for training
+think	past	सोच्यो	thought	21887	1	ok	
+understand	inf	बुझ्न	understand	1333	1	ok	
+understand	prog	बुझ्दै	understanding	17736	1	eval_only	weak vector (median rank ~42k); evaluation bucket, not for training
+understand	part	बुझेको	understood	95292	1	eval_only	weak vector (median rank ~83k); evaluation bucket, not for training
+understand	past	बुझ्यो	understood	22918	1	ok	
+break	inf	भाँच्न	break	37190	1	ok	
+break	prog	भाँच्दै	breaking	164794	0	eval_only	weak vector (median rank ~42k); evaluation bucket, not for training
+break	past	भाँच्यो	broke	162136	0	ok	
+cut	inf	काट्न	cut	3826	1	ok	
+cut	prog	काट्दै	cutting	79266	1	eval_only	weak vector (median rank ~42k); evaluation bucket, not for training
+cut	part	काटेको	cut	99906	1	eval_only	weak vector (median rank ~83k); evaluation bucket, not for training
+cut	past	काट्यो	cut	27027	1	ok	
+catch	inf	समात्न	catch	9705	1	ok	
+catch	past	समात्यो	caught	19378	1	ok	
+throw	inf	फाल्न	throw	8399	1	ok	
+throw	prog	फाल्दै	throwing	95296	1	eval_only	weak vector (median rank ~42k); evaluation bucket, not for training
+throw	part	फालेको	thrown	180199	0	eval_only	weak vector (median rank ~83k); evaluation bucket, not for training
+throw	past	फाल्यो	threw	32606	1	ok	
+pull	inf	तान्न	pull	6471	1	ok	
+pull	prog	तान्दै	pulling	92618	1	eval_only	weak vector (median rank ~42k); evaluation bucket, not for training
+pull	past	तान्यो	pulled	16907	1	ok	
+wait	inf	पर्खन	wait	20980	1	ok	
+remain	inf	रहन	remain	2137	1	ok	
+remain	prog	रहँदै	remaining	27562	1	eval_only	weak vector (median rank ~42k); evaluation bucket, not for training
+remain	part	रहेको	remained	2665	1	eval_only	weak vector (median rank ~83k); evaluation bucket, not for training
+remain	past	रह्यो	remained	1232	1	ok	
+return	inf	फर्कन	return	4049	1	ok	
+return	prog	फर्कदै	returning	133141	0	eval_only	weak vector (median rank ~42k); evaluation bucket, not for training
+return	part	फर्केको	returned	131102	0	eval_only	weak vector (median rank ~83k); evaluation bucket, not for training
+return	past	फर्कियो	returned	9514	1	ok	
+reach	inf	पुग्न	reach	924	1	ok	
+reach	prog	पुग्दै	reaching	19487	1	eval_only	weak vector (median rank ~42k); evaluation bucket, not for training
+reach	part	पुगेको	reached	22055	1	eval_only	weak vector (median rank ~83k); evaluation bucket, not for training
+reach	past	पुग्यो	reached	1493	1	ok	
+laugh	inf	हाँस्न	laugh	13088	1	ok	
+laugh	past	हाँस्यो	laughed	27881	1	ok	
+cry	inf	रुन	cry	8996	1	ok	
+cry	past	रोयो	cried	30273	1	ok	
+sing	inf	गाउन	sing	5382	1	ok	
+sing	prog	गाउँदै	singing	88924	1	eval_only	weak vector (median rank ~42k); evaluation bucket, not for training
+sing	past	गायो	sang	41202	1	ok	
+dance	inf	नाच्न	dance	8875	1	ok	
+dance	past	नाच्यो	danced	71029	1	ok	
+fight	inf	लड्न	fight	5632	1	ok	
+fight	prog	लड्दै	fighting	147562	0	eval_only	weak vector (median rank ~42k); evaluation bucket, not for training
+fight	past	लड्यो	fought	32050	1	ok	
+increase	inf	बढ्न	increase	1110	1	ok	
+increase	prog	बढ्दै	increasing	43412	1	eval_only	weak vector (median rank ~42k); evaluation bucket, not for training
+increase	part	बढेको	increased	16300	1	eval_only	weak vector (median rank ~83k); evaluation bucket, not for training
+increase	past	बढ्यो	increased	2739	1	ok	

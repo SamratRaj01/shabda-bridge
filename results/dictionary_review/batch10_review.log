@@ -1,0 +1,87 @@
+/Users/samratrajsharma/Documents/School/Sem-3/Advance Algorithm/Nepali-English-NN/.venv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py:3862: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/Users/samratrajsharma/Documents/School/Sem-3/Advance Algorithm/Nepali-English-NN/.venv/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+trained on 4894 existing pairs
+usable 193 unusable 4 [('ल्होसार', 'Losar', 'en not in vocab'), ('टिसर्ट', 'T-shirt', 'en not in vocab'), ('खिचातानी', 'tug-of-war', 'en not in vocab'), ('सारंगी', 'sarangi', 'en not in vocab')]
+  all                    n=193 P@1 29.0% P@5 52.8% P@10 57.5% rank>5: 91 rank>20: 72 rank>100: 45
+  high                   n=166 P@1 30.7% P@5 57.2% P@10 62.0% rank>5: 71 rank>20: 54 rank>100: 32
+  medium                 n= 27 P@1 18.5% P@5 25.9% P@10 29.6% rank>5: 20 rank>20: 18 rank>100: 13
+  ne rank 0-1000         n=  0 P@1  nan% P@5  nan% P@10  nan% rank>5: 0 rank>20: 0 rank>100: 0
+  ne rank 1000-3000      n=  0 P@1  nan% P@5  nan% P@10  nan% rank>5: 0 rank>20: 0 rank>100: 0
+  ne rank 3000-6000      n=  0 P@1  nan% P@5  nan% P@10  nan% rank>5: 0 rank>20: 0 rank>100: 0
+  ne rank 6000-10000     n=  0 P@1  nan% P@5  nan% P@10  nan% rank>5: 0 rank>20: 0 rank>100: 0
+
+=== REVIEW: rank > 20, worst first. word=english[conf,rank] top3 | Nepali neighbours
+सल्ला=advice[m,99095] hardwoods,juniper,cedar | सल्लो धुपी सिसौ लौठ देवदार उत्तिस खयर
+फिलिप=Philip[h,93791] Monaco,Brazilian,Enke | डेभिड सिल्भा फर्नान्डो केभिन थोमस कार्लोस डेनिस
+चार्ली=Charlie[h,66259] Blimey,wow,oooh | सुदिप्ती कनिका चार्लीसँग कनि कनिकासँग केटो अनिकेत
+शेष=remaining[h,64804] Wycliffe,Montagu,BRDC | एनआरएनए एनआरएन घले भद्रकुमारी मिया युके मियाँ
+कलिला=tender[m,48072] prepubescent,impressionable,young | अबोध स्कु वृद्धसम्म वृद्धवृद्धासम्म बुढाबुढी किशोरकिशोरी कलिलो
+गाग्री=pitcher[h,37900] quarts,buckets,jugs | गाग्रो बाल्टी लोटा गिलास जर्किन बाल्टिन कुवा
+सरदार=chief[m,34604] Rajah,Tope,farmhand | पाँडे देवान जेठा मुखिया पासवान सिंह कालु
+युनिभर्सल=universal[h,29015] Intl,TCA,GBC | फेडरेसन पिस पीस इन्टरनेसनल फेडेरेसन इन्टरनेशनल एजुकेशन
+कठघरा=dock[m,27256] vindicate,upholds,reinstates | दायरा दायराभित्र अपराधी कार्वाही भ्रष्टाचारी जनसमक्ष छिद्र
+पदस्थापन=posting[h,23347] demote,reassign,reassignments | पदस्थापना सरुवा बढुवा पदोन्नति नियुक्त पदपूर्ति सरूवा
+खुबी=merit[m,10871] abilities,skill,qualities | सामथ्र्य ल्याकत कौशल सामर्थ्य खुवी स्वभाव कौशलता
+हाट=market[h,10172] marts,shopping,mart | हाटबजार हटिया बिहीबारे शुक्रबारे बेल्टार पशुहाट सोमबारे
+वार=war[h,8477] Spectre,virtual,EPR | इट देम इन्ड वाच योर विथ अन
+चिस्यान=dampness[h,5797] digester,pyrolysis,storages | प्रशोधन प्रसोधन भण्डारण वीउ जलमापन भारप्रेषण शीतभण्डार
+पहरा=guard[h,4128] ledges,sandy,grassy | भिर भीर चट्टान चट्टाने फेद झाडी माथिपट्टि
+पुरातन=ancient[h,3851] outmoded,modernism,archaic | परम्परावादी पितृसत्तात्मक रुढीवादी सामन्ती पुरुषवादी आत्मकेन्द्रित पुरातनवादी
+कहिले=when[m,3036] officially,unofficially,unclear | कतिबेला कसरी केकति कहाँ कस्तो केकस्तो कुन
+डेथ=death[h,2435] PK,ender,SV | सडन सडेन ब्रेन हर्ट किक हार्ट मिड
+लोकार्पण=inauguration[m,1744] titled,excerpted,penned | विमोचन बिमोचन विमोचित वाचन लोकापर्ण अनावरण संस्मरण
+समुन्नत=advanced[h,1415] prosperous,prosperity,vibrant | समृद्ध स्वाधीन समतामूलक सम्बृद्ध भ्रष्टाचारमुक्त सम्वृद्ध सवल
+सापेक्ष=relative[h,1218] practicable,formulated,dictates | पछिलो परिस्थितिअनुसार बर्बादी छोटै निर्धारीत बताउनेछ इन्ज्युरी
+सत्तासीन=ruling[m,1192] politicians,populists,politicans | सत्ताधारी सत्तासिन सत्तारुढ सत्तारूढ मधेशवादी मधेसवादी संसदवादी
+समस्त=entire[h,1017] everlasting,beneficent,untiring | दुःखमुक्त तमाम मानवता सम्पूर्ण सदैव अमूल्य भयवाद
+फेद=foot[m,1015] ridge,clump,knoll | टुप्पा टुप्पो हाँगा धुपी सल्ला झाडी उत्तिस
+चेन्ज=change[h,980] EQ,WFA,reorder | क्लाइमेट योर युज अन बिल्ड मेक पोलिटिक्स
+चरी=bird[m,835] Bambi,monster,canary | शिरै कोइली शिरफूल चट्ट पिँजडा छेक्यो सुरती
+यार=buddy[m,799] huh,freaking,Ahhh | क्या अँ तँ भन्या तेरो अरे है
+आवर=hour[m,643] MWh,standby,recharges | पिक गिगावाट योर अन इट्स ड्रप इट
+ऐच्छिक=optional[h,589] mathematics,syllabus,maths | गणित कक्षा प्रयोगात्मक पढाइने पाठ्यक्रम पूर्णाङ्क पढाइन्छ
+संकटकाल=emergency[h,517] nationalize,quarantines,seceding | प्रतिवन्ध प्रतिबन्ध आपत्काल कर्फ्यु सङ्कटकाल युद्धविराम कफ्र्यु
+डम्पिङ=dumping[h,465] developer,BMP,developers | ल्यान्डफिल ल्यान्डफिल्ड ल्याण्डफिल ल्याण्डफिल्ड बन्चरेडाँडा सिसडोल पोर्न
+सशंकित=suspicious[h,394] uneasy,ambivalent,unhappy | रुष्ट चिन्तित त्रसित आलोचित आक्रोशित उत्साही संशकित
+माओवाद=Maoism[h,348] Marxism,communists,radical | जबज लेनिनवाद माक्र्सवाद जनवाद मार्क्सवाद प्रचण्डपथ साम्यवाद
+विसर्जन=dissolution[m,290] cleansing,incineration,abandonment | विर्सजन बिसर्जन फाल्ने सेलाउने पूजाआजा पूजाआराधना बध
+हिल=hill[h,229] gondola,Chateaux,Tuscany | ट्रेक लभर्स ट्रेल हर्स भिलेज हाई स्पोर्ट
+बजाज=Bajaj[h,227] Powersports,Chevrolet,Mazda | टिभिएस एचएच सुजुकी यामाहा टीभीएस सुजु मोटर्स
+मार्ट=mart[h,220] roadshow,roadshows,tradeshow | एक्स्पो टुरिज्म फेस्टिभल फेस्टिवल ट्राभल एक्सपो फेस्टिबल
+बोक्रा=peel[h,198] berries,leaf,suet | दालचिनी मेथी काउलो पिसेर कटुस पुदिना सुकमेल
+अखाद्य=inedible[h,191] adulterated,adulteration,mislabeling | मिसावट खाद्यवस्तु मदिराजन्य सडेगले प्लाष्टिकजन्य खानेतेल दुग्धजन्य
+पिल्लर=pillar[h,153] bulkhead,pilings,roadbed | पिलर बिम स्ल्याब थाम ग्याबिन कजवे कल्भर्ट
+फाइदाजनक=profitable[h,151] beneficial,advantageous,problematical | लाभदायक उपयोगी लाभकारी लाभदायी हानिकारक गुणकारी हानीकारक
+तागत=strength[h,134] wherewithal,guts,firepower | ताकत सामथ्र्य सामर्थ्य ल्याकत वश लालसा अहंकार
+बसोवास=residence[h,118] residing,inhabited,habitation | बसोबास वसोवास भोगचलन बासोबास स्थानान्तरण बसाइसराइ विस्थापित
+विमुख=averse[h,108] devoid,uninterested,bereft | विचलित च्युत च्यूत अग्रसर बञ्चित एकाकार समाहित
+वेवास्ता=neglect[h,102] disregard,rejection,rebuff | बेवास्ता उपेक्षा अटेर नजरअन्दाज अटेरी अवज्ञा असहयोग
+फर्सी=pumpkin[h,99] turnips,radish,bananas | करेला बोडी काँक्रो काँक्रा घिरौला मूला मुन्टा
+थकाइ=fatigue[h,93] tedium,boredom,monotony | थकाई थकान निन्द्रा भोक प्यास तलतल बात
+क्लस्टर=cluster[h,80] category,subcategory,division | खसआर्य क्लष्टर आरक्षण आरक्षित समावेशी समानुपातिक कोटा
+अकाउन्ट=account[h,65] Facebook,webpage,Twitter | एकाउन्ट फेसबुक ट्वीटर फेसबूक युजर ट्विटर ह्याकर
+प्लानिङ=planning[h,65] zoning,condos,residential | प्लटिङ नक्सापास टाउन हाउजिङ पुलिङ नापजाँच कित्ताकाट
+ऋणात्मक=negative[h,61] laggard,anemic,underperformer | शोधनान्तर आप्रवाह सञ्चिति मुद्रास्फीति मुद्रास्फिति निराशाजनक घाटा
+ग्राउण्ड=ground[h,54] field,floodlit,indoor | ग्राउन्ड इन्डोर स्पोर्ट ह्यान्डलिङ स्टेडियम अण्डर टर्फ
+कलह=quarrel[h,45] strife,disharmony,discord | किचलो बेमेल मनमुटाव विग्रह झगडा टकराव अन्तरविरोध
+म्यूजिक=music[h,45] studios,studio,productions | म्युजिक लिरिकल गीती कोरियोग्राफ युट्युव कार्टुन्ज म्युजिकल्ली
+संभव=possible[h,40] feasible,done,workable | सम्भव सम्भवै असम्भव सक्नुभ विकल्पै असंभव सम्भब
+न्युरो=neuro[h,39] neurosurgery,neurosurgeon,neurosurgical | न्यूरो अर्थोपेडिक टिचिङ सर्जन ग्रान्डी नर्भिक पेडियाट्रिक
+हिन्दुस्तान=Hindustan[m,38] astrologer,TNN,spoilsport | हिन्दूस्तान नवभारत ठग्स इण्डिया इन्डिया टाइम्स हिन्दोस्तान
+हेडर=header[h,33] goalbound,lob,dribbled | फ्रिकिक बक्सभित्र हेडिङ गोललाइन भली फ्लिक फ्रीकिक
+तिब्र=intense[m,31] rapid,accelerated,accelerating | तिव्र तीब्र तीव्र द्रुत धि दु्रत द्रूत
+शिक्षाविद्=educationist[h,28] educator,professor,deans | विद्यानाथ मनप्रसाद केदारभक्त शिक्षाविद पूर्वउपकुलपति प्रा प्राडा
+मितव्ययी=economical[h,27] efficient,effective,predictable | पारदर्शी जनउत्तरदायी जवाफदेही छिटोछरितो उत्तरदायी छरितो मितव्ययिता
+ज्यादती=atrocity[m,25] brutality,invasions,brutalities | दमन अत्याचार धरपकड ज्यादति हिंसा नरसंहार अन्याय
+गोडा=leg[m,25] forehead,legs,hands | खुट्टा हातखुट्टा पाखुरा दाहिने हत्केला गर्दन तिघ्रा
+साध्य=attainable[m,24] comprehended,nirvana,quantifiable | साध्यै सम्भवै सुखै गरिसाध्य संभव दुइमत चल्नेवाला
+उपदेश=sermon[h,22] admonition,exhortation,preach | अर्ति वचन प्रवचन अर्ती श्राप देशना बचन
+गुलियो=sweet[h,22] sugary,yummy,greasy | झोल पिरो स्वादिलो बदाम नुनिलो मटन स्वादिष्ट
+छटपटी=restlessness[h,22] ache,anguish,sadness | छट्पटी बेचैनी पीडा उकुसमुकुस एक्लोपन असह्य छटपटाहट
+अमिलो=sour[h,21] nuts,salty,rancid | पिरो गुलियो बेसन पिसेर ज्वानो बोक्रा भुटे
+टकराव=conflict[h,21] tussles,stalemate,rift | मतभेद बेमेल तिक्तता असमझदारी मनमुटाव अन्तरविरोध खटपट
+असजिलो=inconvenient[h,21] uncomfortable,stressful,awkward | अप्ठ्यारो अफ्ठ्यारो असहज अप्ठेरो अप्ठयारो गाह्रो कठिन
+हाइवे=highway[h,21] corridor,rail,expressways | वे रिङरोड हाईवे कोरिडोर रेलवे रोड सुरुङमार्ग
+ओहो=oh[h,21] huh,yeah,Ohhh | अँ रैछ क्या थ्यो भन यार भन्नुभो

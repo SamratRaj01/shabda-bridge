@@ -1,0 +1,19 @@
+{
+  "ne_n": 100000,
+  "en_n": 200000,
+  "k": 10,
+  "pool": 50000,
+  "csls": true,
+  "use_filters": true,
+  "allow_phrases": false,
+  "good_rank": 50000,
+  "ne_cache": "cache/ne",
+  "en_cache": "cache/en",
+  "mapping": "lstsq",
+  "ridge": 1.0,
+  "saved": "2026-11-14 21:45:05",
+  "train_splits": "train,dev",
+  "train_pairs": 4310,
+  "rounds": 3,
+  "last_refinement_pairs": 5844
+}

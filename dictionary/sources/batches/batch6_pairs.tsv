@@ -1,0 +1,510 @@
+ne	en_original	conf	status	en_final	note
+भिडियो	video	h	ok	video	
+आयोग	commission	h	ok	commission	
+जारी	issued	m	ok	issued	
+मुख्य	main	h	ok	main	
+युवा	youth	h	ok	youth	
+प्रणाली	system	h	ok	system	
+वितरण	distribution	h	ok	distribution	
+प्रवेश	entry	h	ok	entry	
+कमजोर	weak	h	ok	weak	
+अवधि	period	h	ok	period	
+सभापति	chairman	h	ok	chairman	
+चिनियाँ	Chinese	h	ok	Chinese	
+साधन	means	h	ok	means	
+तामाङ	Tamang	h	ok	Tamang	
+पत्र	letter	h	ok	letter	
+शान्ति	peace	h	ok	peace	
+न्याय	justice	h	ok	justice	
+पूर्ण	complete	h	ok	complete	
+सहभागिता	participation	h	ok	participation	
+वार्ता	talks	h	ok	talks	
+उम्मेदवार	candidate	h	ok	candidate	
+मान्यता	recognition	h	ok	recognition	
+विकल्प	alternative	h	ok	alternative	
+कार्यकर्ता	worker	h	fix	activist	neighbours नेताकार्यकर्ता आसेपासे
+चालक	driver	h	ok	driver	
+मेडिकल	medical	h	ok	medical	
+घरेलु	domestic	h	ok	domestic	
+व्यावसायिक	commercial	h	ok	commercial	
+राहत	relief	h	ok	relief	
+लोकतान्त्रिक	democratic	h	ok	democratic	
+आशा	hope	h	ok	hope	
+समग्र	overall	h	ok	overall	
+झापा	Jhapa	m	drop		English target not in the top-200k vocabulary
+बलात्कार	rape	h	ok	rape	
+शैली	style	h	ok	style	
+मामिला	matter	h	fix	affairs	neighbours मामिलामन्त्री मामिलासम्बन्धी
+पर्याप्त	sufficient	h	ok	sufficient	
+मूल	main	m	ok	main	
+ठेकेदार	contractor	h	ok	contractor	
+उदाहरण	example	h	ok	example	
+परिचालन	mobilization	m	ok	mobilization	
+बुटवल	Butwal	m	drop		English target not in the top-200k vocabulary
+आधारभूत	basic	h	ok	basic	
+नियमावली	regulations	h	ok	regulations	
+सुर्खेत	Surkhet	m	drop		English target not in the top-200k vocabulary
+अवरोध	obstruction	h	ok	obstruction	
+पेश	presented	m	ok	presented	
+उपस्थित	present	h	ok	present	
+संस्थान	institution	m	ok	institution	
+खास	special	m	ok	special	
+दायित्व	liability	h	ok	liability	
+गन्तव्य	destination	h	ok	destination	
+सीप	skill	h	ok	skill	
+स्थित	located	m	ok	located	
+आवास	housing	h	ok	housing	
+लक्षित	targeted	h	ok	targeted	
+ठीक	fine	m	fix	correct	neighbours सही गलत ठिक
+सरुवा	transfer	h	ok	transfer	
+भेला	gathering	m	ok	gathering	
+जरिवाना	fine	h	ok	fine	
+मौलिक	original	h	ok	original	
+स्वीकृत	approved	h	ok	approved	
+नाफा	profit	h	ok	profit	
+सहरी	urban	h	ok	urban	
+उपरीक्षक	superintendent	h	ok	superintendent	
+बैंकिङ	banking	h	ok	banking	
+जोडी	pair	h	ok	pair	
+आह्वान	appeal	h	ok	appeal	
+रुकुम	Rukum	m	drop		English target not in the top-200k vocabulary
+न्यायिक	judicial	h	ok	judicial	
+अवधारणा	concept	h	ok	concept	
+कैद	imprisonment	h	ok	imprisonment	
+विभेद	discrimination	h	ok	discrimination	
+शिक्षण	teaching	h	ok	teaching	
+हाराहारी	around	m	ok	around	
+रमाइलो	enjoyable	h	ok	enjoyable	
+बचत	savings	h	ok	savings	
+एनसेल	Ncell	h	drop		English target not in the top-200k vocabulary
+प्रोत्साहन	encouragement	h	ok	encouragement	
+नकारात्मक	negative	h	ok	negative	
+उम्मेदवारी	candidacy	h	ok	candidacy	
+क्षतिपूर्ति	compensation	h	ok	compensation	
+सुनसरी	Sunsari	m	drop		English target not in the top-200k vocabulary
+स्कुटर	scooter	h	ok	scooter	
+नीतिगत	policy	m	ok	policy	
+विज्ञापन	advertisement	h	ok	advertisement	
+अन्तरिम	interim	h	ok	interim	
+युनाइटेड	United	h	ok	United	
+नियमन	regulation	h	ok	regulation	
+कित्ता	plot	m	ok	plot	
+साधारण	ordinary	h	ok	ordinary	
+सजिलै	easily	h	ok	easily	
+निकट	near	h	drop		'close to a party' sense
+चित्त	mind	m	drop		neighbours typos
+रोनाल्डो	Ronaldo	h	ok	Ronaldo	
+प्रचलन	practice	m	ok	practice	
+पेट्रोलियम	petroleum	h	ok	petroleum	
+मुस्किल	difficult	h	ok	difficult	
+पशुपति	Pashupati	m	drop		English target not in the top-200k vocabulary
+अन्नपूर्ण	Annapurna	h	ok	Annapurna	
+औसत	average	h	ok	average	
+प्रस्तुति	presentation	h	ok	presentation	
+बीउ	seed	h	ok	seed	
+श्रीमान्	Mr	m	fix	husband	neighbours श्रीमान पति श्रीमती
+निक्षेप	deposit	h	ok	deposit	
+ठोस	solid	h	fix	concrete	neighbours परिणाममुखी दीर्घकालीन नीतिगत
+स्वस्थ	healthy	h	ok	healthy	
+बारम्बार	repeatedly	h	ok	repeatedly	
+धादिङ	Dhading	m	drop		English target not in the top-200k vocabulary
+सिकार	hunting	m	ok	hunting	
+बेलु	evening	m	ok	evening	
+रुख	tree	h	ok	tree	
+काभ्रे	Kavre	m	drop		English target not in the top-200k vocabulary
+प्रयोजन	purpose	h	ok	purpose	
+तपाईँ	you	h	ok	you	
+संघसंस्था	organizations	m	ok	organizations	
+योग	yoga	m	ok	yoga	
+योग्य	eligible	h	ok	eligible	
+पुँजीगत	capital	m	ok	capital	
+रुचि	interest	h	ok	interest	
+अनुपात	ratio	h	ok	ratio	
+कूल	total	h	ok	total	
+चेक	check	h	ok	check	
+मनोनयन	nomination	h	ok	nomination	
+हालत	condition	h	drop		neighbours unrelated
+दोब्बर	double	h	ok	double	
+आयुक्त	commissioner	h	ok	commissioner	
+रारा	Rara	m	drop		English target not in the top-200k vocabulary
+घरपरिवार	family	m	ok	family	
+पावर	power	h	ok	power	
+रुस	Russia	h	ok	Russia	
+विरोधी	opposing	h	ok	opposing	
+बढुवा	promotion	h	ok	promotion	
+अप्ठ्यारो	awkward	h	ok	awkward	
+भित्री	inner	h	ok	inner	
+अवलम्बन	reliance	m	fix	adoption	neighbours अंगिकार अनुसरण
+रजत	silver	h	ok	silver	
+भोजपुर	Bhojpur	m	drop		English target not in the top-200k vocabulary
+वरपर	nearby	h	ok	nearby	
+ट्विटर	Twitter	h	ok	Twitter	
+सहुलियत	facility	m	fix	concession	neighbours छुट अनुदान बिनाधितो
+लोक	folk	m	ok	folk	
+समुह	group	h	ok	group	
+कच्चा	raw	h	ok	raw	
+सङ्ख्या	number	h	ok	number	
+आखिर	after_all	m	drop		English target not in the top-200k vocabulary
+धन	wealth	h	ok	wealth	
+संहिता	code	h	ok	code	
+लक्षण	symptom	h	ok	symptom	
+आपसी	mutual	h	ok	mutual	
+कमिसन	commission	h	ok	commission	
+मुगु	Mugu	m	drop		English target not in the top-200k vocabulary
+कठिनाइ	difficulty	h	ok	difficulty	
+गुण	quality	h	ok	quality	
+युएई	UAE	h	ok	UAE	
+गृहकार्य	homework	h	fix	preparation	neighbours तयारी छलफल पहल
+गुल्मी	Gulmi	m	drop		English target not in the top-200k vocabulary
+भाव	price	m	fix	feeling	neighbours भावना मनोभाव भावुकता
+पाँचौं	fifth	h	ok	fifth	
+डीपीआर	DPR	h	ok	DPR	
+स्थिर	stable	h	ok	stable	
+व्यवसायिक	commercial	h	ok	commercial	
+जिज्ञासा	curiosity	h	ok	curiosity	
+चिन्तित	worried	h	ok	worried	
+मेहनत	effort	m	ok	effort	
+जिकिर	mention	m	fix	claim	neighbours दाबी तर्क ठहर
+निधि	fund	h	drop		personal-name sense (neighbours विमलेन्द्र देउवा)
+तार	wire	h	ok	wire	
+अछाम	Achham	m	drop		English target not in the top-200k vocabulary
+टेस्ट	test	h	ok	test	
+बुधवार	Wednesday	h	ok	Wednesday	
+परिसूचक	indicator	h	ok	indicator	
+विन्दु	point	h	ok	point	
+दार्चुला	Darchula	m	drop		English target not in the top-200k vocabulary
+वामपन्थी	leftist	h	ok	leftist	
+लाइफ	life	h	drop		company-name sense (Life insurance)
+बधाई	congratulations	h	ok	congratulations	
+महिनावारी	menstruation	h	ok	menstruation	
+इन	in	h	drop		function word
+आक्रामक	aggressive	h	ok	aggressive	
+हिमालय	Himalaya	h	ok	Himalaya	
+बलर	bowler	h	ok	bowler	
+ट्रफी	trophy	h	ok	trophy	
+सम्बद्ध	related	h	ok	related	
+ट्रेड	trade	h	drop		names (Trade Union)
+निर्मित	built	m	ok	built	
+इन्डोनेसिया	Indonesia	h	ok	Indonesia	
+उकालो	uphill	h	ok	uphill	
+भावी	future	h	ok	future	
+दक्षिणी	southern	h	ok	southern	
+प्रतिकूल	adverse	h	ok	adverse	
+टाइम	time	h	drop		names (Time Out, Extra Time)
+प्यूठान	Pyuthan	m	drop		English target not in the top-200k vocabulary
+म्यानपावर	manpower	h	ok	manpower	
+लेग	leg	h	ok	leg	
+सोमवार	Monday	h	ok	Monday	
+अप्ठेरो	difficult	h	ok	difficult	
+सधैँ	always	h	ok	always	
+कैलाश	Kailash	h	ok	Kailash	
+घोराही	Ghorahi	m	drop		English target not in the top-200k vocabulary
+असहज	uncomfortable	h	ok	uncomfortable	
+वायुसेवा	airline	m	ok	airline	
+अवस्थित	located	m	ok	located	
+एनआरएनए	NRNA	h	drop		English target not in the top-200k vocabulary
+जाहेरी	complaint	m	ok	complaint	
+अफर	offer	h	ok	offer	
+स्थानान्तरण	transfer	h	ok	transfer	
+क्रोएसिया	Croatia	h	ok	Croatia	
+अर्घाखाँची	Arghakhanchi	m	drop		English target not in the top-200k vocabulary
+ह्याट्रिक	hat-trick	h	drop		English target not in the top-200k vocabulary
+तेश्रो	third	h	ok	third	
+असम्भव	impossible	h	ok	impossible	
+ल्याब	lab	h	ok	lab	
+प्रतिस्थापन	replacement	h	ok	replacement	
+महादेव	Shiva	m	ok	Shiva	
+चहलपहल	bustle	h	ok	bustle	
+जंगली	wild	h	ok	wild	
+टिपर	tipper	m	ok	tipper	
+अपुग	insufficient	h	ok	insufficient	
+मधुमेह	diabetes	h	ok	diabetes	
+भेनेजुएला	Venezuela	h	ok	Venezuela	
+स्कूल	school	h	ok	school	
+बिजनेस	business	h	ok	business	
+चिह्न	symbol	h	ok	symbol	
+भेदभाव	discrimination	h	ok	discrimination	
+करिअर	career	h	ok	career	
+विवादास्पद	controversial	h	ok	controversial	
+असमानता	inequality	h	ok	inequality	
+बक्यौता	arrears	h	ok	arrears	
+सर्भिस	service	h	ok	service	
+प्रसूति	childbirth	h	ok	childbirth	
+पोष्ट	post	h	ok	post	
+विद्या	learning	m	ok	learning	
+पृष्ठ	page	h	ok	page	
+हिंसात्मक	violent	h	ok	violent	
+कंग्रेस	Congress	h	ok	Congress	
+सर्वसम्मत	unanimous	h	ok	unanimous	
+टाइम्स	Times	h	ok	Times	
+दुर्लभ	rare	h	ok	rare	
+भक्तजन	devotees	h	ok	devotees	
+आईसीसी	ICC	h	ok	ICC	
+बर्खा	rain	h	ok	rain	
+लाज	shame	h	ok	shame	
+बदला	revenge	h	ok	revenge	
+खेतीपाती	farming	h	ok	farming	
+संक्रमित	infected	h	ok	infected	
+पोषण	nutrition	h	ok	nutrition	
+अपराह्न	afternoon	h	ok	afternoon	
+चाड	festival	m	ok	festival	
+उल्लेखनीय	notable	h	ok	notable	
+पाल	tent	m	ok	tent	
+रेखदेख	supervision	h	ok	supervision	
+मैथिली	Maithili	h	drop		English target not in the top-200k vocabulary
+फाइनान्स	finance	h	ok	finance	
+खुद्रा	retail	h	ok	retail	
+बदनाम	notorious	h	ok	notorious	
+होड	competition	h	ok	competition	
+कालखण्ड	period	h	ok	period	
+थर	surname	h	ok	surname	
+नियामक	regulator	h	ok	regulator	
+भागबन्डा	sharing	m	ok	sharing	
+आवरण	cover	h	ok	cover	fix reverted (ranked worse): neighbours आड तथाकथित नामधारी
+साक्षरता	literacy	h	ok	literacy	
+मित्रता	friendship	h	ok	friendship	
+कोशी	Koshi	m	drop		English target not in the top-200k vocabulary
+जवाफदेही	accountable	h	ok	accountable	
+मोटो	fat	h	drop		sense unclear
+आश	hope	h	ok	hope	
+करियर	career	h	ok	career	
+कागजपत्र	documents	m	ok	documents	
+आवधिक	periodic	h	ok	periodic	
+कन्टेनर	container	h	ok	container	
+राजनीतिज्ञ	politician	h	ok	politician	
+पुरातात्त्विक	archaeological	m	ok	archaeological	
+साइन्स	science	h	ok	science	
+विनिमय	exchange	h	ok	exchange	
+डबल	double	h	ok	double	
+उपेक्षा	neglect	h	ok	neglect	
+महान	great	h	ok	great	
+बिहार	Bihar	h	ok	Bihar	
+सान्दर्भिक	relevant	h	ok	relevant	
+श्रद्धाञ्जली	tribute	h	ok	tribute	
+स्रष्टा	creator	h	ok	creator	
+क्याच	catch	h	ok	catch	
+रिजल्ट	result	h	ok	result	
+अर्पण	offering	m	fix	tribute	neighbours माल्यार्पण पुष्पगुच्छा दिवङ्गत
+ब्वाइज	boys	h	ok	boys	
+अप्रत्यक्ष	indirect	h	ok	indirect	
+दाउ	chance	m	drop		scheme sense
+सूचकांक	index	h	ok	index	
+वाटर	water	h	ok	water	
+परिभाषित	defined	h	ok	defined	
+सटर	shutter	h	ok	shutter	
+हत्याकाण्ड	massacre	h	ok	massacre	
+पुष्प	flower	h	drop		first name sense
+सघन	intensive	h	ok	intensive	
+जीप	jeep	h	ok	jeep	
+माफिया	mafia	h	ok	mafia	
+अड्डा	den	m	fix	office	neighbours हाकिम जंगी गोश्वारा
+कुटनीतिक	diplomatic	h	ok	diplomatic	
+भयावह	terrible	h	ok	terrible	
+प्यालेस	palace	h	drop		hotel-name sense
+असिना	hail	h	ok	hail	
+क्षेत्राधिकार	jurisdiction	h	ok	jurisdiction	
+सहकर्मी	colleague	h	ok	colleague	
+दबाव	pressure	h	ok	pressure	
+रसिद	receipt	h	ok	receipt	
+माननीय	honorable	h	ok	honorable	
+फेरबदल	reshuffle	h	ok	reshuffle	
+आशंका	suspicion	h	ok	suspicion	
+स्वर्ग	heaven	h	ok	heaven	
+इन्जुरी	injury	h	ok	injury	
+अर्थपूर्ण	meaningful	h	ok	meaningful	
+नोबेल	Nobel	h	ok	Nobel	
+उद्घोष	announcement	m	fix	proclamation	neighbours प्रण घोषणा वाचा
+मूल्यमान्यता	values	h	ok	values	
+धर्मावलम्बी	follower	h	ok	follower	
+कर्पोरेसन	corporation	h	ok	corporation	
+नाट्य	drama	h	ok	drama	
+घुँडा	knee	h	ok	knee	
+दाम	price	h	fix	money	neighbours पैसा कमाइ कमाउने
+अनुबन्ध	contract	h	ok	contract	
+ट्रेनिङ	training	h	ok	training	
+उपयोगिता	utility	h	fix	usefulness	neighbours उपादेयता उपयोग महत्ता
+एक्कासी	suddenly	m	ok	suddenly	
+लापरवाही	negligence	h	ok	negligence	
+जनगणना	census	h	ok	census	
+भरिया	porter	h	ok	porter	
+भर्ती	recruitment	h	ok	recruitment	
+विस्फोटक	explosive	h	ok	explosive	
+फ्लाइट	flight	h	ok	flight	
+न्युनतम	minimum	h	ok	minimum	
+अहमद	Ahmed	h	ok	Ahmed	
+सञ्चित	accumulated	m	ok	accumulated	
+आमरण	lifelong	m	drop		hunger-strike sense; no single word
+हब	hub	h	ok	hub	
+स्पिनर	spinner	h	ok	spinner	
+रजिस्ट्रार	registrar	h	ok	registrar	
+अख्तियारी	authority	m	ok	authority	
+प्रयोगात्मक	experimental	h	fix	practical	neighbours प्राक्टिकल व्यावहारिक
+पतन	downfall	h	ok	downfall	
+सांगठनिक	organizational	h	ok	organizational	
+कित्ताकाट	subdivision	m	ok	subdivision	
+मेरुदण्ड	spine	h	ok	spine	
+क्यापिटल	capital	h	drop		company-name sense
+उत्पीडित	oppressed	h	ok	oppressed	
+किंग्स	Kings	h	drop		team name (neighbours रोयल्स वारियर्स)
+घृणा	hatred	h	ok	hatred	
+मिलापत्र	settlement	m	ok	settlement	
+सामुहिक	collective	h	ok	collective	
+हातहतियार	weapons	h	ok	weapons	
+गढी	fort	h	ok	fort	
+अस्थिर	unstable	h	ok	unstable	
+सम्प्रेषण	transmission	h	fix	communication	neighbours प्रेषित प्रवाह
+बसाइँसराइ	migration	h	ok	migration	
+नामिबिया	Namibia	h	ok	Namibia	
+ग्रह	planet	h	ok	planet	
+फोक्सो	lung	h	ok	lung	
+अधिनायकवाद	dictatorship	h	ok	dictatorship	
+बायर्न	Bayern	h	ok	Bayern	
+बिहिबार	Thursday	h	ok	Thursday	
+गुजरात	Gujarat	h	ok	Gujarat	
+बहिस्कार	boycott	h	ok	boycott	
+क्रिकेटर	cricketer	h	ok	cricketer	
+सीधा	direct	m	ok	direct	
+दुध	milk	h	ok	milk	
+प्रचुर	abundant	h	ok	abundant	
+स्वर्गीय	late	h	ok	late	
+छेउछाउ	nearby	m	ok	nearby	
+गन्ध	smell	h	ok	smell	
+विद्यावारिधि	doctorate	h	ok	doctorate	
+छायाँकन	filming	h	ok	filming	
+झैँ	like	m	ok	like	
+भूमिहीन	landless	h	ok	landless	
+अपाङ्गता	disability	h	ok	disability	
+अरेबिया	Arabia	h	ok	Arabia	
+प्वाइन्ट	point	h	drop		names (Point...)
+समुद्री	marine	h	ok	marine	
+पौराणिक	mythological	h	ok	mythological	
+कार्टुन	cartoon	h	ok	cartoon	
+बूढा	old	m	ok	old	
+जुवा	gambling	h	ok	gambling	
+एरिया	area	h	ok	area	
+कमीकमजोरी	shortcomings	h	ok	shortcomings	
+लियोनल	Lionel	h	drop		first name (Messi)
+लामखुट्टे	mosquito	h	ok	mosquito	
+एटीएम	ATM	h	ok	ATM	
+अग्रज	elder	m	drop		senior-writer sense
+अपलोड	upload	h	ok	upload	
+शास्त्रीय	classical	h	ok	classical	
+प्रिन्ट	print	h	ok	print	
+प्रोफाइल	profile	h	ok	profile	
+मानक	standard	h	ok	standard	
+कोसेली	gift	m	ok	gift	
+श्रद्धा	faith	h	ok	faith	
+एसएमएस	SMS	h	ok	SMS	
+मजा	fun	h	ok	fun	
+आङ	body	m	drop		Sherpa name sense
+दाहिने	right	m	ok	right	
+असुरक्षा	insecurity	h	ok	insecurity	
+स्त्री	woman	h	ok	woman	
+हतारो	hurry	h	ok	hurry	
+निधो	decision	m	ok	decision	
+गायब	missing	h	ok	missing	
+सुचना	information	m	ok	information	
+खर	thatch	m	ok	thatch	
+म्यासेज	message	h	ok	message	
+उत्पत्ति	origin	h	ok	origin	
+तेरो	your	m	ok	your	
+इलाका	area	m	ok	area	
+खालि	empty	h	drop		neighbours mean 'only'
+अभिन्न	inseparable	h	ok	inseparable	
+आलटाल	delay	m	ok	delay	
+मर्ज	merge	h	ok	merge	
+जमीन	land	h	ok	land	
+आसन्न	imminent	h	ok	imminent	
+अप	up	h	drop		sports sense (runner-up)
+सिकारी	hunter	h	ok	hunter	
+पूर्वतयारी	preparation	m	ok	preparation	
+मेनु	menu	h	drop		first names in neighbours
+टिन	tin	h	ok	tin	
+कोच	coach	h	ok	coach	
+तरंग	wave	h	ok	wave	
+रित्तो	empty	h	ok	empty	
+ग्रिन	green	h	ok	green	
+कालान्तर	eventually	m	ok	eventually	
+ट्रस्ट	trust	h	ok	trust	
+बहुमूल्य	valuable	h	ok	valuable	
+इयर	year	m	drop		award-title sense (Player of the Year)
+सिनेट	senate	h	ok	senate	
+सुनौलो	golden	h	ok	golden	
+सम्माननीय	respected	h	ok	respected	
+कसो	how	m	drop		function-like
+एकोहोरो	monotonous	m	drop		sense unclear
+सभाहल	hall	m	ok	hall	
+नमस्कार	greetings	h	ok	greetings	
+बहुपक्षीय	multilateral	h	ok	multilateral	
+प्रार्थना	prayer	h	ok	prayer	
+नियोजन	planning	h	ok	planning	
+अधिनायकवादी	authoritarian	h	ok	authoritarian	
+सुडान	Sudan	h	ok	Sudan	
+आमूल	radical	h	ok	radical	
+इमानदारी	honesty	h	ok	honesty	
+रूसी	Russian	h	ok	Russian	
+होल्ड	hold	h	drop		aviation sense
+अध्याय	chapter	h	ok	chapter	
+सफारी	safari	h	ok	safari	
+अकाल	famine	h	drop		neighbours mean premature death
+देवानी	civil	m	ok	civil	
+आँच	heat	m	drop		sense unclear (neighbours आघात ठेस)
+आँकडा	statistics	h	ok	statistics	
+ढाकछोप	cover-up	m	drop		English target not in the top-200k vocabulary
+ताइवान	Taiwan	h	ok	Taiwan	
+प्रोटोकल	protocol	h	ok	protocol	
+ऋणी	indebted	h	ok	indebted	
+ट्रष्ट	trust	h	ok	trust	
+ताल्चा	lock	h	ok	lock	
+सम्राट	emperor	h	ok	emperor	
+प्रभुत्व	dominance	h	ok	dominance	
+स्टोरी	story	h	ok	story	
+स्विस	Swiss	h	ok	Swiss	
+सपिङ	shopping	h	ok	shopping	
+आयरल्यान्ड	Ireland	h	ok	Ireland	
+रक	rock	h	ok	rock	
+सिक्वेल	sequel	h	ok	sequel	
+चर्पी	toilet	h	ok	toilet	
+दया	mercy	h	ok	mercy	
+अन्त्येष्टि	funeral	h	ok	funeral	
+सुई	needle	h	ok	needle	
+नोटिस	notice	h	ok	notice	
+परिप्रेक्ष्य	perspective	h	ok	perspective	
+जागरुक	aware	h	ok	aware	
+सत्कार	hospitality	h	ok	hospitality	
+प्राज्ञ	scholar	m	ok	scholar	
+अप्रिय	unpleasant	h	ok	unpleasant	
+यार्ड	yard	h	ok	yard	
+फाउण्डेशन	foundation	h	ok	foundation	
+जलाशय	reservoir	h	ok	reservoir	
+भरपुर	abundant	h	ok	abundant	
+बार्गेनिङ	bargaining	h	ok	bargaining	
+लायन्स	Lions	h	drop		Lions Club sense
+उपलक्ष्य	occasion	m	ok	occasion	
+प्रवचन	sermon	h	ok	sermon	
+बहिर्गमन	walkout	h	fix	exit	neighbours ब्रेक्जिट बाहिरिनु
+परिक्षा	exam	h	ok	exam	
+निन्द्रा	sleep	h	ok	sleep	
+गोबर	dung	h	ok	dung	
+निर्मम	ruthless	h	ok	ruthless	
+मंगल	Mars	m	ok	Mars	
+निरपेक्षता	neutrality	m	ok	neutrality	
+तटस्थ	neutral	h	ok	neutral	
+अपहरणकारी	kidnapper	h	ok	kidnapper	
+पिएसजी	PSG	h	ok	PSG	
+चमत्कार	miracle	h	ok	miracle	
+बनावट	structure	m	ok	structure	
+सप्लायर्स	suppliers	h	drop		company names
+जोर्डन	Jordan	h	ok	Jordan	
+बन्दोबस्त	arrangement	m	ok	arrangement	
+मदत	help	h	ok	help	
+म्युजियम	museum	h	ok	museum	
+काव्य	poetry	h	ok	poetry	
+ट्र्याक्टर	tractor	h	ok	tractor	
+दर्ज	registered	h	drop		neighbours unrelated
+जिउँदो	alive	h	ok	alive	
+अपाङ्ग	disabled	h	ok	disabled	
+उदासीन	indifferent	h	ok	indifferent	
+एकाउन्ट	account	h	ok	account	
+मिक्स	mix	h	drop		badminton mixed-doubles sense
+कम्पन	vibration	h	fix	tremor	neighbours परकम्प रिक्टर

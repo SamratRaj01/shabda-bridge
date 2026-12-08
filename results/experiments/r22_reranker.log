@@ -1,0 +1,4 @@
+model mapping: lstsq; candidates from results/r21_crossfit_lstsq.pkl
+ne2en: fitted on 4271 queries (85420 candidate rows)
+en2ne: fitted on 3080 queries (61600 candidate rows)
+saved model/rerank.json
